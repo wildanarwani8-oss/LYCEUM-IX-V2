@@ -12,6 +12,7 @@ LYCEUM | IX FABER LUDENS RENAISSANCE adalah ekosistem pembelajaran, kreativitas,
 
 ## Mulai membaca
 
+0. [Mulai di Sini — Panduan untuk Kolaborator](docs/START-HERE-FOR-COLLABORATORS.md)
 1. [Project Charter](docs/00-PROJECT-CHARTER.md)
 2. [Product & Experience](docs/01-PRODUCT-AND-EXPERIENCE.md)
 3. [Visual Design System](docs/02-VISUAL-DESIGN-SYSTEM.md)
