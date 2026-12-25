@@ -13,18 +13,20 @@ LYCEUM | IX FABER LUDENS RENAISSANCE adalah ekosistem pembelajaran, kreativitas,
 ## Mulai membaca
 
 0. [Mulai di Sini — Panduan untuk Kolaborator](docs/START-HERE-FOR-COLLABORATORS.md)
-1. [Project Charter](docs/00-PROJECT-CHARTER.md)
-2. [Product & Experience](docs/01-PRODUCT-AND-EXPERIENCE.md)
-3. [Visual Design System](docs/02-VISUAL-DESIGN-SYSTEM.md)
-4. [Master Architecture](docs/03-MASTER-ARCHITECTURE.md)
-5. [Engine Specifications](docs/04-ENGINE-SPECIFICATIONS.md)
-6. [AI, AINUN & Agent Governance](docs/05-AINUN-AI-ORCHESTRATION.md)
-7. [Data, Identity & Security](docs/06-DATA-IDENTITY-SECURITY.md)
-8. [Media Production Pipeline](docs/07-MEDIA-PRODUCTION-PIPELINE.md)
-9. [Integration Blueprint](docs/08-INTEGRATION-BLUEPRINT.md)
-10. [MVP 30-Day Plan](docs/09-MVP-30-DAY-PLAN.md)
-11. [Work Packages & Acceptance](docs/10-WORK-PACKAGES-ACCEPTANCE.md)
-12. [Verification & Decision Register](docs/11-VERIFICATION-DECISIONS.md)
+1. [ARUNIKA — Strategic Concept & Collaboration Brief](docs/ARUNIKA-STRATEGIC-CONCEPT.md)
+2. [Project Charter](docs/00-PROJECT-CHARTER.md)
+3. [Product & Experience](docs/01-PRODUCT-AND-EXPERIENCE.md)
+4. [Visual Design System](docs/02-VISUAL-DESIGN-SYSTEM.md)
+5. [Master Architecture](docs/03-MASTER-ARCHITECTURE.md)
+6. [Engine Specifications](docs/04-ENGINE-SPECIFICATIONS.md)
+7. [AI, AINUN & Agent Governance](docs/05-AINUN-AI-ORCHESTRATION.md)
+8. [Data, Identity & Security](docs/06-DATA-IDENTITY-SECURITY.md)
+9. [Media Production Pipeline](docs/07-MEDIA-PRODUCTION-PIPELINE.md)
+10. [Integration Blueprint](docs/08-INTEGRATION-BLUEPRINT.md)
+11. [MVP 30-Day Plan](docs/09-MVP-30-DAY-PLAN.md)
+12. [Work Packages & Acceptance](docs/10-WORK-PACKAGES-ACCEPTANCE.md)
+13. [Verification & Decision Register](docs/11-VERIFICATION-DECISIONS.md)
+14. [MVP 30 Hari — COME BACK STRONGER Architecture Map](docs/12-MVP-COME-BACK-STRONGER-ARCHITECTURE-MAP.md)
 
 ## Status vocabulary
 
