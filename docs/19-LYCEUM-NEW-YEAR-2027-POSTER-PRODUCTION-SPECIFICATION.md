@@ -91,7 +91,7 @@ The 17-agent roster below follows the latest LG-08C roster in document 18. The t
 
 ### 3.3 Remaining participants
 
-- Arrange the other 19 participants around the central leadership composition in balanced rows or a natural semi-formal grouping.
+- Arrange the other 20 participants around the central leadership composition in balanced rows or a natural semi-formal grouping.
 - Keep all faces visible and avoid covering or obscuring any participant.
 - The composition should feel like a real institutional group photo, with natural spacing and believable body positions.
 
