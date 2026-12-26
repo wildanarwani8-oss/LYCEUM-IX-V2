@@ -2,9 +2,9 @@
 
 ## 1. Architecture baseline
 
-The engineering repository currently documents a **Next.js App Router + TypeScript** application, **Node.js 26** runtime line, **PostgreSQL + Drizzle ORM + node-postgres**, and a **modular monolith with explicit module contracts**. This is the evidenced RENAISSANCE web engineering baseline.
+This document defines a **PROPOSED conceptual architecture for LYCEUM**. No external project's stack, source code, tests, deployment, or repository is treated as LYCEUM implementation evidence. The preferred starting shape is a modular system with explicit contracts; concrete frameworks, runtime versions, database technology, and client platforms remain subject to independent evaluation and approval.
 
-Android-first is the product experience priority. A native Android implementation strategy using Kotlin, Jetpack Compose, Room, DataStore, and WorkManager is a target direction from the product plan; its production integration and parity with the web backend must be treated as **PROPOSED / NOT VERIFIED** until source and tests demonstrate it.
+Android-first is a product-experience priority. Kotlin, Jetpack Compose, Room, DataStore, and WorkManager are candidate technologies only; their selection, implementation, integration, and test status remain **PROPOSED / NOT VERIFIED** until LYCEUM-owned source and evidence exist.
 
 ## 2. Context diagram
 
