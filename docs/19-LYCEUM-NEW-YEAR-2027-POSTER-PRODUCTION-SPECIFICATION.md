@@ -113,7 +113,7 @@ The following character identities/design directions are locked:
 
 - Trio Kelas Santai: Pak Guru Aidan, Kristoper si Oren, and Asep si Tengkorak.
 - Founder: use the established Pak Guru Aidan visual basis, adjusted only to appear older and more authoritative as specified above.
-- Official LYCEUM and AINUN logos/emblems: use the approved master files without recreating, retyping, substituting, or freely interpreting their artwork.
+- Official LYCEUM and AINUN logos/emblems: use the approved master files without recreating, retyping, substituting, or freely interpreting their artwork. The canonical files are recorded in the dedicated branch `assets/official-identity-masters-2026-12-26` and its `docs/19-OFFICIAL-IDENTITY-ASSET-REGISTER.md`: LYCEUM `file_0000000016448207b334b579e9206430.png`; AINUN CORE `file_000000006dec82078f4f2997912ab875.webp`. The asset register records these as CEO-confirmed official master assets. Do not rename, convert, recompress, crop, redraw, or overwrite them.
 
 If a locked master asset is not available in the production workspace, request/use the approved source asset. Do not fabricate a replacement and label it official.
 
@@ -127,12 +127,22 @@ If a locked master asset is not available in the production workspace, request/u
 
 ### 5.3 Repository asset evidence boundary
 
-At the time of this consolidation, the inspected `main` tree and the LG-08C consolidation branch did not expose a committed poster asset directory containing the final character portraits or canonical logo files. Document 18 records prior Library findings for logo/emblem variants and a separate Trio project reference, but Library assets and files in another repository are not automatically files in this repository.
+A separate dedicated branch was found during this consolidation:
+
+- **Branch:** `assets/official-identity-masters-2026-12-26`
+- **Register:** `docs/19-OFFICIAL-IDENTITY-ASSET-REGISTER.md`
+- **LYCEUM official master:** `file_0000000016448207b334b579e9206430.png`
+- **AINUN CORE official master:** `file_000000006dec82078f4f2997912ab875.webp`
+
+The asset register records explicit CEO confirmation that these two supplied images are the original official master identities. The repository tree confirms both binary files are present on that dedicated branch. Use these exact files as authoritative assets; do not alter them. This updates the older LG-08C audit note about the logo/emblem variants.
+
+The dedicated asset branch contains the two identity masters but does not contain the 17 individual Living Agent master portraits. Document 18's earlier finding of 0/17 verified portrait masters therefore remains applicable to the character roster. The Trio Kelas Santai source is referenced separately in document 18 and is not claimed to be committed as a portrait set in this repository.
 
 Therefore:
-- **Do not claim** that all 21 master portraits are present in this repository.
-- **Do not claim** that the canonical logo file has been technically verified in this repository.
-- Use approved assets supplied through the collaborator's accessible source workspace; keep provenance clear.
+- **VERIFIED:** official LYCEUM and AINUN CORE identity master files exist on the dedicated asset branch and are listed in its official asset register.
+- **NOT_VERIFIED:** 17 individual Living Agent master portraits are present in this repository.
+- Do not claim that all 21 master portraits are present.
+- The collaborator should use the dedicated asset branch for the two official identity masters and keep asset provenance clear.
 - Missing, unlocked character designs may be created for the poster under Section 5.2.
 
 ## 6. Group-photography integration standard
