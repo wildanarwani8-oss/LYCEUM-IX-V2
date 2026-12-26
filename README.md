@@ -37,7 +37,9 @@ LYCEUM | IX FABER LUDENS adalah ekosistem pengetahuan, pendidikan, penelitian, k
 13. [Verification & Decision Register](docs/11-VERIFICATION-DECISIONS.md)
 14. [MVP 30 Hari — COME BACK STRONGER Architecture Map](docs/12-MVP-COME-BACK-STRONGER-ARCHITECTURE-MAP.md)
 15. [Institutional Governance & Living Agents — LG-02 sampai LG-04G](docs/14-INSTITUTIONAL-GOVERNANCE-AND-LIVING-AGENTS.md)
-16. [Identity Separation & Repository Boundaries](docs/15-IDENTITY-SEPARATION-AND-REPOSITORY-BOUNDARIES.md)
+16. [LG-05 — Abstract & Institutional Identity Profile](docs/16-ABSTRACT-AND-INSTITUTIONAL-IDENTITY-PROFILE.md)
+17. [LG07-01 — Philosophy & Source Provenance Register](docs/17-PHILOSOPHY-AND-SOURCE-PROVENANCE-REGISTER.md)
+18. [Identity Separation & Repository Boundaries](docs/15-IDENTITY-SEPARATION-AND-REPOSITORY-BOUNDARIES.md)
 
 ## Status vocabulary
 
