@@ -2,15 +2,15 @@
 
 ## 1. Product map
 
-LYCEUM is the umbrella experience. RENAISSANCE is its evolving application and engineering foundation. The experience is organized into three broad spaces already represented in the RENAISSANCE preview shell:
+LYCEUM | IX FABER LUDENS is the identity of this ecosystem. Its proposed experience is organized into the following spaces; these are blueprint definitions, not claims about a particular external application's preview shell:
 
 | Space | Purpose | Candidate capabilities |
 |---|---|---|
-| Academic & Learning | Learn, practice, track progress | Learning catalog, lessons, exercises, progress |
+| Cordova / Knowledge & Civilization | Explore knowledge, learn, research, and preserve intellectual heritage | Knowledge collections, guided study, research notes, learning journeys |
 | Faber Ludens | Create, experiment, build | Creative projects, research, workflows, collaboration |
 | Studio & Virtual Classroom | Produce and deliver learning media | Script, audio, subtitles, video composition, publishing |
 
-The initial revenue path, Kelas Santai Pak Guru Aidan, belongs within Studio & Virtual Classroom and may connect to Academic & Learning.
+The initial revenue path, Kelas Santai Pak Guru Aidan, belongs within Studio & Virtual Classroom and may connect to Cordova / Knowledge & Civilization.
 
 ## 2. Main user journey
 
@@ -18,7 +18,7 @@ The initial revenue path, Kelas Santai Pak Guru Aidan, belongs within Studio & V
 flowchart TD
   A[Open LYCEUM] --> B[Choose or resume a space]
   B --> C{User goal}
-  C -->|Learn| D[Academic & Learning]
+  C -->|Explore knowledge| D[Cordova / Knowledge & Civilization]
   C -->|Create| E[Faber Ludens]
   C -->|Produce| F[Studio & Virtual Classroom]
   D --> G[Save progress when identity and storage are available]
@@ -40,7 +40,7 @@ flowchart TD
 ## 4. Screen inventory (proposed target)
 
 1. **Home / Command Center:** welcome, continue task, space shortcuts, system capability status.
-2. **Academic & Learning:** catalog, search/filter, lesson detail, learning player, progress.
+2. **Cordova / Knowledge & Civilization:** knowledge collections, study journeys, research notes, and progress.
 3. **Faber Ludens:** projects, idea/research workspace, task board, artifacts.
 4. **Studio:** project brief, script editor, voice/subtitle, timeline, preview, export.
 5. **AINUN activity:** task queue, agent run status, approvals awaiting CEO, execution history.
