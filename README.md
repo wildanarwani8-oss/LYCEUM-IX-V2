@@ -2,22 +2,23 @@
 
 > **Dokumen induk identitas, filosofi, tata kelola, pengalaman, arsitektur konseptual, dan roadmap LYCEUM | IX FABER LUDENS.**
 
-LYCEUM | IX FABER LUDENS adalah ekosistem pengetahuan, pendidikan, penelitian, kreativitas, dan penciptaan karya. Blueprint ini menjelaskan identitas, filosofi, tata kelola, pengalaman, rancangan arsitektur, serta tahapan pengembangannya. RENAISSANCE adalah proyek rekayasa perangkat lunak independen dan bukan nama, unit, fondasi teknis, atau identitas LYCEUM.
+LYCEUM | IX FABER LUDENS — RENAISSANCE adalah ekosistem pengetahuan, pendidikan, penelitian, kreativitas, dan penciptaan karya. RENAISSANCE merupakan identitas serta semangat pemersatu seluruh unsur LYCEUM. LYCEUM adalah ekosistem; IX merepresentasikan ideal LEGION terbaik sebagai simbol kehormatan, disiplin, keberanian, loyalitas, dan ketangguhan; FABER LUDENS adalah sintesis konseptual Homo Faber dan Homo Ludens; sedangkan RENAISSANCE adalah keseluruhan sintesis lintas disiplin dan peradaban. Blueprint ini menjelaskan identitas, filosofi, tata kelola, pengalaman, rancangan arsitektur, serta tahapan pengembangannya.
 
 ## Repository boundaries
 
 - **Repository ini:** pusat dokumentasi arsitektur, visual, keputusan, dan roadmap.
 - **LEGIUM IX CORPORATION:** payung organisasi induk yang ditetapkan Founder untuk seluruh proyek dan entitas LYCEUM.
-- **RENAISSANCE:** proyek rekayasa perangkat lunak independen di luar LYCEUM dan di luar struktur LEGIUM IX; repository serta jalur pengembangannya tetap terpisah.
+- **RENAISSANCE (identitas LYCEUM):** semangat dan sintesis pemersatu seluruh ekosistem LYCEUM.
+- **Repository teknis `wildanarwani8-oss/RENAISSANCE`:** proyek rekayasa perangkat lunak terpisah; tidak otomatis menjadi implementasi atau sumber bukti teknis LYCEUM. Pemisahan repository tidak mengubah makna RENAISSANCE sebagai identitas filosofis LYCEUM.
 - Blueprint tidak menggantikan source code, bukti pengujian, atau keputusan CEO.
 
 ## Aturan pemisahan identitas
 
 - Identitas resmi ekosistem: **LYCEUM | IX FABER LUDENS**.
-- **RENAISSANCE** adalah proyek perangkat lunak independen; bukan bagian dari nama, organisasi, produk, arsitektur, atau roadmap LYCEUM.
+- **RENAISSANCE** adalah identitas dan semangat pemersatu keseluruhan LYCEUM, bukan divisi atau tahap akhir. Repository teknis bernama `RENAISSANCE` tetap dipisahkan sebagai proyek rekayasa tersendiri sampai ada keputusan eksplisit mengenai hubungan implementasinya.
 - **LEGIUM IX CORPORATION** adalah payung organisasi induk yang ditetapkan Founder bagi seluruh proyek dan entitas LYCEUM. Status badan hukum/registrasi tetap perlu dibuktikan secara terpisah.
 - Bukti kode, pengujian, dan deployment dari proyek lain tidak dapat dipakai sebagai bukti implementasi LYCEUM.
-- Istilah **Cosmic Renaissance** pada dokumen visual hanya menyebut arah estetika, bukan proyek RENAISSANCE.
+- Istilah **Cosmic Renaissance** dapat digunakan sebagai arah estetika visual yang selaras dengan identitas RENAISSANCE LYCEUM; istilah tersebut tidak dengan sendirinya membuktikan hubungan teknis dengan repository `RENAISSANCE`.
 
 ## Mulai membaca
 
@@ -54,6 +55,6 @@ LYCEUM | IX FABER LUDENS adalah ekosistem pengetahuan, pendidikan, penelitian, k
 
 ## Governing principles
 
-Mobile-first; Indonesian-first; local-first where practical; FREE-FIRST; modular monolith with explicit contracts; secure by default; no fabricated live capability; no silent data overwrite; CEO approval for consequential scope and production actions.
+Mobile-first; Indonesian-first; local-first where practical; FREE-FIRST; modular monolith with explicit contracts; secure by default; no fabricated live capability; no silent data overwrite; Founder & Supreme Chairman approval for reserved institutional decisions; AINUN CORE serves as CEO, with explicit human approval for consequential scope and production actions.
 
 **Current document status:** consolidated institutional baseline 1.0 plus LG-08C visual and architectural master blueprint. These are living specifications, not claims that every described engine or visual asset is already implemented.
