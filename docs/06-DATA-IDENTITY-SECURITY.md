@@ -1,8 +1,8 @@
 # 06 — Data, Identity, Security & Local-First
 
-## 1. Server data baseline
+## 1. Proposed server data architecture
 
-RENAISSANCE documents PostgreSQL with Drizzle ORM and node-postgres. Shared records include users, organizations, memberships, and append-oriented audit events. Module-owned records carry:
+The following is a technology-neutral target model for LYCEUM, not a description of a deployed database. PostgreSQL and a typed data-access layer may be evaluated as candidates, but no schema, database instance, or migration is considered implemented until verified in a LYCEUM-owned repository. Shared records may include users, organizations, memberships, and append-oriented audit events. Module-owned records are expected to carry:
 - `ownerType`: user, organization, or platform.
 - `ownerId`: stable owner identifier.
 - `moduleId`: authoritative owning module.
@@ -40,7 +40,7 @@ Proposed Android stack:
 - WorkManager for deferrable background sync/jobs.
 - Repository pattern to separate local and remote sources.
 
-These are target choices, not proof of a completed Android client in the current RENAISSANCE repository.
+These are target choices, not proof of a completed LYCEUM Android client. Evidence must come from LYCEUM-owned source and tests; evidence from an independent software project is not transferable.
 
 ## 5. Sync and backup rules
 
