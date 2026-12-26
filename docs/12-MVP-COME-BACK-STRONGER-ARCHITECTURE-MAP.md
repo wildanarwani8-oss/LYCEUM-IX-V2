@@ -11,7 +11,7 @@
 
 ## 1. Executive summary
 
-MVP 30 Hari — COME BACK STRONGER is the first focused production use case for the LYCEUM | RENAISSANCE vision. It is designed to prove a practical workflow for turning a content idea into a reviewed, exportable short 2D video.
+MVP 30 Hari — COME BACK STRONGER is a focused early use case within the LYCEUM | IX FABER LUDENS initiative. It is designed to validate a practical workflow for turning a content idea into a reviewed, exportable short 2D video, without depending on or implying affiliation with any independent software project.
 
 The first showcase is **Kelas Santai Pak Guru Aidan**, beginning with a three-minute film titled **COME BACK STRONGER**. The MVP is not the complete LYCEUM product and does not imply that every engine, provider, or feature is already implemented.
 
@@ -19,12 +19,12 @@ The intended outcome is more important than a one-off film: establish a reusable
 
 ## 2. Product boundaries and relationship to LYCEUM
 
-- **LYCEUM | RENAISSANCE:** the broader product vision and master architecture.
+- **LYCEUM | IX FABER LUDENS:** the institutional identity and broader knowledge-and-creation ecosystem.
 - **MVP 30 Hari:** a narrow, outcome-driven prototype path that validates one useful end-to-end workflow.
 - **Kelas Santai Pak Guru Aidan:** the initial content/studio use case and first pilot direction.
 - **COME BACK STRONGER:** the first three-minute showcase production.
 
-The MVP is a focused proof of capability, not a separate replacement for LYCEUM and not a claim that all LYCEUM modules are complete.
+The MVP is a focused LYCEUM use case, not a separate institutional identity and not a claim that all LYCEUM capabilities are complete. Its implementation repository and technology stack must be explicitly designated; no external project's implementation is assumed.
 
 ## 3. High-level architecture
 
