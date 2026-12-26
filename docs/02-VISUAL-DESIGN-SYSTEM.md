@@ -60,7 +60,7 @@ Exact HEX values, typography, spacing units, and responsive breakpoints are **PR
 │ [ Current project / lesson ]    │
 ├────────────────────────────────┤
 │ YOUR SPACES                     │
-│ [ Academic & Learning       > ] │
+│ [ Cordova                   > ] │
 │ [ Faber Ludens              > ] │
 │ [ Studio & Virtual Classroom> ] │
 ├────────────────────────────────┤
