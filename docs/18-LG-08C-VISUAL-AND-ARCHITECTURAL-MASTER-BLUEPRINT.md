@@ -290,3 +290,23 @@ LG-08C-11 menyimpulkan bahwa aset belum siap untuk produksi visual final. Belum 
 ---
 
 **Batas perubahan:** konsolidasi ini hanya mengubah dokumentasi pada repository LYCEUM-IX-V2. Tidak ada perubahan pada RENAISSANCE, kode aplikasi, database, dependency, aset Library, atau deployment.
+
+
+---
+
+## 12. CEO-confirmed official identity master assets — 26 December 2026
+
+**Decision authority:** Explicit CEO confirmation dated 26 December 2026.
+
+The two image files supplied by the CEO and uploaded to the dedicated identity-assets branch are the **official original master identities**, not moodboards, preferences, or optional design references.
+
+- **LYCEUM | IX FABER LUDENS:** `file_0000000016448207b334b579e9206430.png` — Git blob SHA `4d8ccd332112d89e870eb62a99dec5e41f57d02d`.
+- **AINUN CORE INSIDE:** `file_000000006dec82078f4f2997912ab875.webp` — Git blob SHA `fff26d6a2ca2a2baaf3e989c696d3d88f5f23596`.
+
+Both binary files are present in the branch `assets/official-identity-masters-2026-12-26`. The original uploaded bytes are retained. Their upload-generated filenames are preserved to avoid accidental alteration; filename normalization is a separate housekeeping action and must not modify file contents.
+
+**Governance update:** These two files are authoritative master identity assets. Use them as-is in LYCEUM and AINUN CORE design work. Do not redraw, reinterpret, replace, crop, recolor, convert, or overwrite them without separate CEO approval. AINUN CORE remains a distinct identity and does not replace the LYCEUM institutional emblem.
+
+See `docs/19-OFFICIAL-IDENTITY-ASSET-REGISTER.md` for the dedicated provenance and governance register.
+
+**Change boundary:** This update and the assets are confined to the dedicated branch. No merge or deployment has been performed.
