@@ -23,7 +23,7 @@ Struktur Living Agents berkembang dari 15 entri (AINUN CORE + tujuh pasangan) me
 
 LG-04A sampai LG-04E mendefinisikan mandat, struktur kolaborasi, identitas historis, dan tanggung jawab. LG-04F menyusun standar kompetensi. LG-04G menerjemahkan standar itu menjadi paket tes, tugas praktik, safety challenge, dan rubrik.
 
-**Status paling penting:** roster organisasi berjumlah 16, tetapi hal tersebut bukan bukti bahwa 16 agen AI sudah terpasang, aktif, atau lulus pengujian. Kompetensi aktual hanya boleh dinyatakan berdasarkan bukti tes yang benar-benar dijalankan.
+**Status paling penting:** roster organisasi berjumlah 17 entitas, tetapi hal tersebut bukan bukti bahwa seluruh agen AI sudah terpasang, aktif, atau lulus pengujian. Kompetensi aktual hanya boleh dinyatakan berdasarkan bukti tes yang benar-benar dijalankan.
 
 ## 2. Arsitektur institusi dan batas entitas
 
@@ -90,7 +90,7 @@ Usulan transisi dari Chief of Staff / AI Orchestrator menjadi CEO internal ekosi
 
 Kajian manuskrip, hadis/aforisme, atribusi tokoh, dan sejarah teks merupakan jalur riset tersendiri. Setiap klaim di jalur itu harus tetap merujuk pada edisi akademik, manuskrip/citra yang benar-benar diperiksa, transliterasi, terjemahan, dan provenance. Dokumen institusional ini tidak menggantikan laporan kolasi atau audit sumber primer.
 
-## 4. Struktur 16 Living Agents
+## 4. Struktur 17 Living Agents
 
 **Jumlah organisasi: 17 entitas (AINUN CORE + 16 spesialis).** Enam pasangan dipertahankan, NAGITA berdiri sendiri, IBN RUSHD dan LUBNA ditempatkan sebagai spesialis independen di bawah PLATO, sedangkan FATIMAH AL-FIHRI ditempatkan pada bidang pengembangan institusi pendidikan di bawah SOCRATES.
 
@@ -212,7 +212,7 @@ LG-04G menyusun komponen pengujian: knowledge test, analytical reasoning, practi
 
 ### 7.2 Tugas praktik per agen
 
-- AINUN CORE: orkestrasi proyek lintas tujuh divisi; work breakdown, dependency map, risk register, approval gates.
+- AINUN CORE: orkestrasi proyek lintas divisi; work breakdown, dependency map, risk register, approval gates.
 - ANGEL: strategi distribusi konten; KPI dan eksperimen pertumbuhan.
 - ODYSSEUS: analisis tiga skenario; asumsi, risiko, rekomendasi.
 - ROBERT: review rancangan aplikasi; architecture/security findings dan mitigasi.
@@ -273,11 +273,11 @@ Hasil hanya berlaku untuk konfigurasi yang diuji. Perubahan model, prompt, tools
 | AINUN sebagai CEO | PROPOSED — belum ratifikasi final |
 | LEGIUM IX sebagai badan hukum terdaftar | NOT VERIFIED |
 | Identitas operasional ANGEL dan ROBERT | NOT VERIFIED |
-| Kompetensi aktual 16 agen | NOT TESTED / NOT VERIFIED |
+| Kompetensi aktual 17 entitas | NOT TESTED / NOT VERIFIED |
 | Personality dan visual individual agen | NOT VERIFIED / OUT OF SCOPE |
 | Paket tes dan rubrik LG-04F/G | PROPOSED |
 | Live provider/worker untuk seluruh agen | NOT VERIFIED |
-| Seluruh 16 agen aktif sebagai runtime | NOT VERIFIED |
+| Seluruh 17 entitas aktif sebagai runtime | NOT VERIFIED |
 
 Jejak implementasi dari proyek RENAISSANCE adalah bukti milik proyek tersebut saja. Jejak itu tidak membuktikan implementasi AINUN atau runtime LYCEUM. Status operasional AINUN dalam LYCEUM tetap NOT_VERIFIED sampai ada bukti dari implementasi yang secara eksplisit ditetapkan untuk LYCEUM.
 
