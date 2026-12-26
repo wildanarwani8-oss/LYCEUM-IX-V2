@@ -1,14 +1,22 @@
-# LYCEUM | IX — Visual & Technical Master Blueprint
+# LYCEUM | IX FABER LUDENS — Institutional & Master Blueprint
 
-> **Dokumen induk visi produk, identitas visual, arsitektur mesin, integrasi, dan rencana MVP.**
+> **Dokumen induk identitas, filosofi, tata kelola, pengalaman, arsitektur konseptual, dan roadmap LYCEUM | IX FABER LUDENS.**
 
-LYCEUM | IX FABER LUDENS RENAISSANCE adalah ekosistem pembelajaran, kreativitas, produksi pengetahuan, dan orkestrasi AI yang dibangun secara modular. Dokumen ini menjelaskan *apa yang dibangun, bagaimana tampilannya, bagaimana mesinnya bekerja, dan bagaimana implementasinya dilakukan*.
+LYCEUM | IX FABER LUDENS adalah ekosistem pengetahuan, pendidikan, penelitian, kreativitas, dan penciptaan karya. Blueprint ini menjelaskan identitas, filosofi, tata kelola, pengalaman, rancangan arsitektur, serta tahapan pengembangannya. RENAISSANCE adalah proyek rekayasa perangkat lunak independen dan bukan nama, unit, fondasi teknis, atau identitas LYCEUM.
 
 ## Repository boundaries
 
 - **Repository ini:** pusat dokumentasi arsitektur, visual, keputusan, dan roadmap.
-- **[RENAISSANCE](https://github.com/wildanarwani8-oss/RENAISSANCE):** engineering repository dan sumber utama kode aplikasi.
+- **RENAISSANCE:** proyek rekayasa perangkat lunak independen dengan repository dan jalur pengembangannya sendiri. Keberadaannya tidak menyatakan afiliasi, kepemilikan, atau ketergantungan terhadap LYCEUM maupun LEGIUM IX.
 - Blueprint tidak menggantikan source code, bukti pengujian, atau keputusan CEO.
+
+## Aturan pemisahan identitas
+
+- Identitas resmi ekosistem: **LYCEUM | IX FABER LUDENS**.
+- **RENAISSANCE** adalah proyek perangkat lunak independen; bukan bagian dari nama, organisasi, produk, arsitektur, atau roadmap LYCEUM.
+- **LEGIUM IX CORPORATION** adalah rancangan payung korporasi; hubungan kepemilikan/afiliasi proyek belum ditetapkan.
+- Bukti kode, pengujian, dan deployment dari proyek lain tidak dapat dipakai sebagai bukti implementasi LYCEUM.
+- Istilah **Cosmic Renaissance** pada dokumen visual hanya menyebut arah estetika, bukan proyek RENAISSANCE.
 
 ## Mulai membaca
 
@@ -28,6 +36,7 @@ LYCEUM | IX FABER LUDENS RENAISSANCE adalah ekosistem pembelajaran, kreativitas,
 13. [Verification & Decision Register](docs/11-VERIFICATION-DECISIONS.md)
 14. [MVP 30 Hari — COME BACK STRONGER Architecture Map](docs/12-MVP-COME-BACK-STRONGER-ARCHITECTURE-MAP.md)
 15. [Institutional Governance & Living Agents — LG-02 sampai LG-04G](docs/14-INSTITUTIONAL-GOVERNANCE-AND-LIVING-AGENTS.md)
+16. [Identity Separation & Repository Boundaries](docs/15-IDENTITY-SEPARATION-AND-REPOSITORY-BOUNDARIES.md)
 
 ## Status vocabulary
 
