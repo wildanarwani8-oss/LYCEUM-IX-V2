@@ -1,25 +1,25 @@
 # 11 — Verification & Decision Register
 
-## 1. Evidence baseline (repository inspection)
+## 1. LYCEUM evidence baseline
 
-Source inspected: `wildanarwani8-oss/RENAISSANCE`, default branch `main`, architecture documents and README.
+Scope: this repository, `wildanarwani8-oss/LYCEUM-IX-V2`, and the documentation available within it. This is a conceptual blueprint repository; it does not contain evidence sufficient to claim that the proposed LYCEUM application, engines, database, AI runtime, or deployment are implemented.
+
+Evidence from the independent `wildanarwani8-oss/RENAISSANCE` project is excluded from LYCEUM verification. It may be studied separately, but cannot establish LYCEUM implementation status.
 
 | Area | Current evidence | Status |
 |---|---|---|
-| Next.js + TypeScript application baseline | Stated in RENAISSANCE README/build foundation | VERIFIED as documented baseline |
-| Modular monolith/module contracts | Architecture records | VERIFIED as documented approach |
-| B3 application shell | B7 record describes responsive dashboard/navigation | VERIFIED as documented implementation |
-| B4 identity/security | Provider-neutral contracts and fail-closed policy evaluator | PARTIALLY_VERIFIED: no live provider/session lifecycle |
-| B5 data/API | PostgreSQL/Drizzle schema, lazy adapter, ownership/API contracts | PARTIALLY_VERIFIED: no live DB provisioning/migration |
-| B6 AINUN | Task/run contracts and fail-closed capability/approval guard | PARTIALLY_VERIFIED: no live agent provider/worker/persistent approval store |
-| Learning catalog/player | B10 record; read-only sample catalog | VERIFIED as documented preview feature |
-| Learning progress persistence | B11 record; authenticated API/repository contract | PARTIALLY_VERIFIED: no real identity provider or provisioned DB |
-| Android Kotlin/Compose stack | Product target/context, not established by inspected web repo docs | PROPOSED / NOT VERIFIED |
+| LYCEUM application shell | No LYCEUM-owned application source or runtime evidence inspected in this blueprint repository | NOT_VERIFIED |
+| LYCEUM identity/security implementation | No LYCEUM-owned identity provider/session lifecycle evidence | NOT_VERIFIED |
+| LYCEUM data/API implementation | No LYCEUM-owned provisioned database/schema migration evidence | NOT_VERIFIED |
+| LYCEUM AINUN runtime | No LYCEUM-owned live model/provider/worker/approval store evidence | NOT_VERIFIED |
+| Cordova knowledge experience | Conceptual product specification only | PROPOSED |
+| Learning/research progress persistence | No LYCEUM-owned implementation evidence | NOT_VERIFIED |
+| Android Kotlin/Compose stack | Candidate product direction; no LYCEUM-owned client evidence inspected | PROPOSED / NOT VERIFIED |
 | Audio/TTS and subtitle engine | Reported in project context; fresh runtime proof absent here | NOT_VERIFIED in this audit |
 | Kokoro/Piper runtime | No runtime evidence inspected | NOT_VERIFIED |
 | Video Composer segment/browser export | Reported capability; no verified MP4 artifact inspected | PARTIALLY_VERIFIED at most |
 | Repeatable MP4 export | No real output/playback evidence inspected | NOT_VERIFIED |
-| Production deployment | RENAISSANCE foundation docs explicitly exclude it | NOT_RUN / OUT OF SCOPE |
+| LYCEUM production deployment | No LYCEUM deployment evidence inspected | NOT_RUN / NOT VERIFIED |
 
 ## 2. Open decisions
 
@@ -41,7 +41,8 @@ Source inspected: `wildanarwani8-oss/RENAISSANCE`, default branch `main`, archit
 
 ## 4. Source of truth
 
-- Code and implementation evidence: [RENAISSANCE engineering repository](https://github.com/wildanarwani8-oss/RENAISSANCE).
-- Product/architecture blueprint: this repository.
+- LYCEUM product, institutional, and architecture blueprint: this repository.
+- LYCEUM implementation evidence: must be linked only when a LYCEUM-owned implementation repository is explicitly identified and verified.
+- Independent projects, including RENAISSANCE, maintain separate source-of-truth repositories and evidence registers; their results are not LYCEUM evidence.
 - CEO approvals: explicit decision records.
 - A statement in this blueprint does not supersede newer code, tests, or CEO decisions. Reconcile conflicts before implementation.
