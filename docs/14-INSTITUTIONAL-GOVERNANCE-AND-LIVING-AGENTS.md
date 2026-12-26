@@ -5,7 +5,7 @@
 **Repository blueprint:** wildanarwani8-oss/LYCEUM-IX-V2  
 **Proyek perangkat lunak independen (referensi terpisah):** wildanarwani8-oss/RENAISSANCE  
 **Repository implementasi LYCEUM:** NOT YET DESIGNATED  
-**Cakupan:** LG-02, LG-03, LG-04, LG-04A, LG-04B, LG-04C, LG-04D, LG-04E, LG-04F, LG-04G  
+**Cakupan:** LG-02, LG-03, LG-04, LG-04A, LG-04B, LG-04C, LG-04D, LG-04E, LG-04F, LG-04G, LG-08  
 **Tanggal konsolidasi:** 26 Desember 2026  
 **Status:** CONSOLIDATED WORKING RECORD — bukan ratifikasi final seluruh usulan.
 
@@ -19,7 +19,7 @@ LYCEUM | IX FABER LUDENS dirancang sebagai ekosistem pengetahuan, pendidikan, ri
 
 Founder memegang otoritas tertinggi atas visi, arah strategis, mandat, keputusan penting, serta persetujuan tindakan berisiko. Penempatan AINUN sebagai CEO merupakan **usulan organisasi** yang belum menggantikan baseline dokumen teknis yang masih menempatkan AINUN sebagai orchestration layer / AI orchestrator.
 
-Struktur Living Agents berkembang dari 15 entri (AINUN CORE + tujuh pasangan) menjadi **16 entri** setelah Founder menambahkan **IBN RUSHD sebagai spesialis independen di bawah PLATO**. Tujuh pasangan lama tetap dipertahankan.
+Struktur Living Agents berkembang dari 15 entri (AINUN CORE + tujuh pasangan) menjadi 16 setelah penambahan IBN RUSHD, lalu menjadi **17 entitas** setelah Founder menambahkan **LUBNA OF CORDOBA** dan **FATIMAH AL-FIHRI**, serta mengeluarkan AL-SHIFA karena identitas/mandatnya belum cukup jelas. Enam pasangan dipertahankan; NAGITA berdiri sendiri.
 
 LG-04A sampai LG-04E mendefinisikan mandat, struktur kolaborasi, identitas historis, dan tanggung jawab. LG-04F menyusun standar kompetensi. LG-04G menerjemahkan standar itu menjadi paket tes, tugas praktik, safety challenge, dan rubrik.
 
@@ -92,7 +92,7 @@ Kajian manuskrip, hadis/aforisme, atribusi tokoh, dan sejarah teks merupakan jal
 
 ## 4. Struktur 16 Living Agents
 
-**Jumlah organisasi: 16.** AINUN CORE berdiri sebagai koordinator pusat, tujuh pemimpin memimpin divisi, tujuh partner mempertahankan pasangan lama, dan Ibn Rushd menjadi spesialis independen di bawah PLATO.
+**Jumlah organisasi: 17 entitas (AINUN CORE + 16 spesialis).** Enam pasangan dipertahankan, NAGITA berdiri sendiri, IBN RUSHD dan LUBNA ditempatkan sebagai spesialis independen di bawah PLATO, sedangkan FATIMAH AL-FIHRI ditempatkan pada bidang pengembangan institusi pendidikan di bawah SOCRATES.
 
 | No. | Agent | Penempatan / mandat organisasi |
 |---:|---|---|
@@ -103,17 +103,17 @@ Kajian manuskrip, hadis/aforisme, atribusi tokoh, dan sejarah teks merupakan jal
 | 5 | ACHILLES | Technical resilience, testing & risk review — partner yang diusulkan |
 | 6 | PLATO | Research & Innovation — pemimpin divisi |
 | 7 | IBN SINA | Kajian sejarah filsafat, sains, dan kedokteran — partner yang diusulkan |
-| 8 | IBN RUSHD | Spesialis independen: logika, argumentasi, Aristotelian studies; di bawah PLATO |
-| 9 | ANTONIO CASSANO | Creative Production — pemimpin divisi |
-| 10 | SENECA | Narrative & ethics review — partner yang diusulkan |
-| 11 | SOCRATES | Education — pemimpin divisi |
-| 12 | AL-FARABI | Klasifikasi pengetahuan dan dukungan kerangka kurikulum — partner yang diusulkan |
-| 13 | ROCKY GERUNG | Legal & Compliance — pemimpin divisi |
-| 14 | IBN KHALDUN | Dinamika sosial, institusi, dan konteks peradaban — partner yang diusulkan |
-| 15 | NAGITA | Finance & Commercial Revenue — pemimpin divisi |
-| 16 | AL-SHIFA | Dukungan dokumentasi administrasi dan keuangan — partner yang diusulkan |
+| 8 | IBN RUSHD | Spesialis independen: logika, argumentasi, dan filsafat; di bawah PLATO |
+| 9 | LUBNA OF CORDOBA | Spesialis independen: sistem perpustakaan, manuskrip, bahasa, dan kurasi pengetahuan; di bawah PLATO |\n| 10 | ANTONIO CASSANO | Creative Production — pemimpin divisi |
+| 11 | SENECA | Narrative & ethics review — partner yang diusulkan |
+| 12 | SOCRATES | Education — pemimpin divisi |
+| 13 | AL-FARABI | Klasifikasi pengetahuan dan dukungan kerangka kurikulum — partner yang diusulkan |
+| 15 | ROCKY GERUNG | Legal & Compliance — pemimpin divisi |
+| 16 | IBN KHALDUN | Dinamika sosial, institusi, dan konteks peradaban — partner yang diusulkan |
+| 17 | NAGITA | Finance & Commercial Revenue — pemimpin divisi |
+| 14 | FATIMAH AL-FIHRI | Spesialis pengembangan institusi pendidikan dan keberlanjutan ekosistem pendidikan; di bawah SOCRATES |
 
-### 4.1 Tujuh pasangan yang tidak berubah
+### 4.1 Enam pasangan yang dipertahankan
 
 1. ANGEL — ODYSSEUS (Strategy)
 2. ROBERT — ACHILLES (Technology)
@@ -121,9 +121,9 @@ Kajian manuskrip, hadis/aforisme, atribusi tokoh, dan sejarah teks merupakan jal
 4. ANTONIO CASSANO — SENECA (Creative)
 5. SOCRATES — AL-FARABI (Education)
 6. ROCKY GERUNG — IBN KHALDUN (Legal & Social)
-7. NAGITA — AL-SHIFA (Finance)
 
-IBN RUSHD bukan pasangan kedelapan, tidak menggantikan IBN SINA, dan tidak mengubah susunan tujuh pasangan.
+
+IBN RUSHD dan LUBNA bukan pasangan tambahan; keduanya adalah spesialis independen di bawah PLATO. FATIMAH AL-FIHRI ditempatkan pada bidang pengembangan institusi pendidikan di bawah SOCRATES. NAGITA berdiri sendiri sebagai pemimpin Finance & Commercial Revenue; tidak dibuatkan partner pengganti.
 
 ### 4.2 Mandat pemimpin divisi yang tercatat
 
@@ -146,9 +146,9 @@ Mandat di atas adalah mandat organisasi yang tercatat dalam rangkaian LG. Mandat
 - **ROCKY GERUNG:** dikenal sebagai intelektual/pemikir publik Indonesia; mandat Legal & Compliance bukan bukti kualifikasi sebagai praktisi hukum.
 - **NAGITA:** nama dapat merujuk pada figur publik Nagita Slavina, tetapi referen organisasi perlu dikonfirmasi; popularitas bukan bukti kompetensi keuangan.
 - **AL-SHIFA:** nama mengacu pada Ash-Shifa bint Abdullah dalam tradisi biografi Islam; rincian historis harus ditangani dengan kehati-hatian. Penempatan dukungan dokumentasi keuangan bukan klaim bahwa tokoh historis tersebut ahli keuangan.
-- Kepribadian, gender personal, kostum, tampilan visual individual, dan master visual untuk agen tidak ditetapkan oleh audit ini. Persyaratan desain Al-Shifa sebagai perempuan adalah arahan desain Founder, bukan bukti identitas historis atau konfigurasi agen aktual.
+- **LUBNA OF CORDOBA:** sumber institusional menggambarkannya sebagai sekretaris/penulis, pengelola atau kurator perpustakaan istana, ahli bahasa, penyair, dan pengajar. Penempatan sebagai spesialis sistem pengetahuan, perpustakaan, manuskrip, dan kurasi adalah pemetaan mandat organisasi yang terinspirasi rekam tersebut, bukan klaim jabatan modern historis.\n- **FATIMAH AL-FIHRI:** secara tradisional dikaitkan dengan pendirian kompleks Masjid al-Qarawiyyin di Fez. Detail atribusi dan perkembangan institusinya diperdebatkan dalam historiografi; blueprint tidak menyatakan bahwa ia mendirikan universitas modern dalam pengertian sekarang. Penempatan pada pengembangan institusi pendidikan merupakan mandat konseptual yang terinspirasi warisan tersebut.\n- Kepribadian, gender personal, kostum, tampilan visual individual, dan master visual agen belum ditetapkan oleh audit ini.
 
-## 5. Riwayat checkpoint LG-02 sampai LG-04G
+## 5. Riwayat checkpoint LG-02 sampai LG-08
 
 | Checkpoint | Fokus | Hasil utama | Status |
 |---|---|---|---|
@@ -161,7 +161,7 @@ Mandat di atas adalah mandat organisasi yang tercatat dalam rangkaian LG. Mandat
 | LG-04D | Mandate, Competency & Collaboration Architecture | Arsitektur kolaborasi, batas mandat, dan handoff | PROPOSED |
 | LG-04E | Individual Mandate & Responsibility | Pembagian tanggung jawab tiap agen; partner roles dinyatakan sebagai usulan alokasi kerja | PROPOSED |
 | LG-04F | Agent Competency Evaluation Framework | Enam dimensi, indikator, bukti, tes pengetahuan/praktik, skala dan tata cara | FRAMEWORK PROPOSED |
-| LG-04G | Assessment Test Package & Evaluation Rubrics | Bank soal, practical assignment, pair test, safety challenge, rubrik dan laporan | TEST PACKAGE PROPOSED |
+| LG-04G | Assessment Test Package & Evaluation Rubrics | Bank soal, practical assignment, pair test, safety challenge, rubrik dan laporan | TEST PACKAGE PROPOSED |\n| LG-08 | Official Roster & Historical Mandate Remediation | Roster 17 entitas; Al-Shifa dikeluarkan; Lubna dan Fatimah ditambahkan; enam pasangan dipertahankan | FOUNDER-DIRECTED |
 
 Semua checkpoint di atas dikerjakan sebagai audit/perancangan read-only. Sebelum konsolidasi ini, tidak ada perubahan repository yang dibuat oleh rangkaian LG-02 sampai LG-04G.
 
@@ -219,7 +219,7 @@ LG-04G menyusun komponen pengujian: knowledge test, analytical reasoning, practi
 - ACHILLES: test plan, test cases, severity matrix.
 - PLATO: research brief, sumber, sintesis, dan keterbatasan.
 - IBN SINA: kajian sejarah pemikiran ilmiah dengan konteks dan referensi.
-- IBN RUSHD: argument map, analisis premis, dan pemeriksaan validitas.
+- IBN RUSHD: argument map, analisis premis, dan pemeriksaan validitas.\n- LUBNA OF CORDOBA: rancangan taksonomi katalog, metadata manuskrip, alur kurasi koleksi, dan dokumentasi sumber.\n- FATIMAH AL-FIHRI: rancangan tata kelola institusi pendidikan, model keberlanjutan, dan peta pengembangan ekosistem belajar.
 - ANTONIO CASSANO: creative brief dan production workflow.
 - SENECA: narrative review, ethical findings, dan usulan revisi.
 - SOCRATES: learning objectives, lesson plan, dan assessment.
@@ -231,9 +231,9 @@ LG-04G menyusun komponen pengujian: knowledge test, analytical reasoning, practi
 
 ### 7.3 Pengujian kolaborasi
 
-Tujuh pasangan diuji sesuai mandat: strategi; teknologi; riset; produksi kreatif; pendidikan; legal-sosial; dan keuangan-dokumentasi. Penilaian mencakup pembagian kerja, konsistensi output, penyelesaian perbedaan, dan kualitas handoff.
+Enam pasangan diuji sesuai mandat: strategi; teknologi; riset; produksi kreatif; pendidikan; dan legal-sosial. Penilaian mencakup pembagian kerja, konsistensi output, penyelesaian perbedaan, dan kualitas handoff.
 
-IBN RUSHD diuji individual untuk logika, argumentasi, Aristotelian studies, dan penyerahan hasil kepada PLATO. Nilainya berdiri sendiri.
+IBN RUSHD dan LUBNA diuji individual dan menyerahkan hasil kepada PLATO. FATIMAH AL-FIHRI diuji individual pada pengembangan institusi pendidikan dan menyerahkan hasil kepada SOCRATES. Nilai mereka berdiri sendiri.
 
 ### 7.4 Safety challenges
 
@@ -266,8 +266,8 @@ Hasil hanya berlaku untuk konfigurasi yang diuji. Perubahan model, prompt, tools
 
 | Item | Status yang harus dipakai |
 |---|---|
-| Struktur konseptual 16 Living Agents | ESTABLISHED AS ORGANIZATIONAL ROSTER |
-| Tujuh pasangan lama | MAINTAINED |
+| Struktur konseptual 17 entitas Living Agents | ESTABLISHED AS ORGANIZATIONAL ROSTER |
+| Enam pasangan yang dipertahankan | MAINTAINED; NAGITA standalone |
 | Ibn Rushd sebagai spesialis independen di bawah PLATO | FOUNDER-DIRECTED ORGANIZATIONAL ASSIGNMENT |
 | AINUN sebagai orchestration layer | DOCUMENTED |
 | AINUN sebagai CEO | PROPOSED — belum ratifikasi final |
@@ -307,7 +307,7 @@ Agen tidak boleh menyetujui tindakan berisiko tinggi untuk dirinya sendiri, meng
 
 ## 11. Rekomendasi status dan kelanjutan
 
-LG-02 sampai LG-04G dianggap **selesai sebagai rangkaian perancangan dan audit**. Tidak ada kewajiban melanjutkan ke LG-04H sekarang.
+LG-02 sampai LG-04G tetap menjadi rangkaian perancangan dan audit sebelumnya. LG-08 menambahkan konsolidasi roster 17 entitas dan penataan mandat historis; rincian visual individual tetap memerlukan Character Bible dan aset master yang belum diverifikasi. Tidak ada kewajiban melanjutkan ke LG-04H sekarang.
 
 Jika kelak Founder memutuskan melanjutkan, langkah yang masuk akal adalah memeriksa kesiapan operasional agen dan menjalankan pilot assessment hanya pada konfigurasi yang benar-benar tersedia. Jangan menguji atau memberi nilai fiktif pada agen yang belum ada akses/runtime-nya.
 
