@@ -1,6 +1,6 @@
 # Mulai di Sini | LYCEUM — Panduan Pembaca
 
-Selamat datang di blueprint **LYCEUM | IX FABER LUDENS**.
+Selamat datang di blueprint **LYCEUM | IX FABER LUDENS**, bagian dari ekosistem di bawah payung **LEGIUM IX CORPORATION**.
 
 Dokumen ini dibuat agar kolaborator baru dapat memahami visi, pengalaman produk, identitas visual, rancangan mesin, dan jalur pengembangan tanpa harus membaca seluruh riwayat percakapan atau audit proyek.
 
@@ -74,9 +74,10 @@ Jangan menyalin kode aplikasi ke repository dokumentasi. Perubahan implementasi 
 
 ## 7. Batas identitas dan repository
 
-- LYCEUM | IX FABER LUDENS adalah identitas ekosistem dalam blueprint ini.
-- RENAISSANCE adalah proyek perangkat lunak independen, bukan bagian dari LYCEUM.
-- LEGIUM IX CORPORATION masih berupa rancangan payung; afiliasi/kepemilikan proyek tidak boleh diasumsikan.
+- LEGIUM IX CORPORATION adalah payung organisasi induk yang ditetapkan Founder untuk seluruh proyek dan entitas LYCEUM.
+- LYCEUM | IX FABER LUDENS adalah ekosistem institusional di dalam payung tersebut.
+- Semua proyek, program, divisi, unit, dan entitas yang merupakan bagian dari LYCEUM berada di bawah LEGIUM IX CORPORATION.
+- RENAISSANCE adalah proyek perangkat lunak independen di luar LYCEUM dan di luar struktur LEGIUM IX.
 - Status implementasi LYCEUM hanya boleh didasarkan pada bukti dari implementasi yang secara eksplisit dimiliki dan ditetapkan untuk LYCEUM.
 
 ## 8. Prinsip kolaborasi
