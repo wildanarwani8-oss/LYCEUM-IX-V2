@@ -1,7 +1,7 @@
 # Institutional Governance & Living Agents
 ## Consolidated Record — LG-02 sampai LG-04G
 
-**Organisasi/ekosistem:** LYCEUM | IX FABER LUDENS  
+**Organisasi/ekosistem:** LEGIUM IX CORPORATION → LYCEUM | IX FABER LUDENS  
 **Repository blueprint:** wildanarwani8-oss/LYCEUM-IX-V2  
 **Proyek perangkat lunak independen (referensi terpisah):** wildanarwani8-oss/RENAISSANCE  
 **Repository implementasi LYCEUM:** NOT YET DESIGNATED  
@@ -29,13 +29,13 @@ LG-04A sampai LG-04E mendefinisikan mandat, struktur kolaborasi, identitas histo
 
 ### 2.1 Hubungan konseptual
 
-1. **LEGIUM IX CORPORATION** — konsep payung korporasi yang direncanakan menaungi ekosistem. Status pendaftaran dan keberadaan badan hukum belum diverifikasi dalam rangkaian audit ini.
+1. **LEGIUM IX CORPORATION** — payung korporasi/organisasi induk yang ditetapkan Founder untuk menaungi seluruh proyek, program, unit, divisi, dan entitas LYCEUM. Ini adalah keputusan struktur organisasi; status pendaftaran badan hukum dan dokumen kepemilikan legal tetap perlu diverifikasi secara terpisah.
 2. **LYCEUM | IX FABER LUDENS** — identitas ekosistem/institusi yang menaungi ruang pengetahuan, penciptaan, produksi, dan orkestrasi.
 3. **AINUN CORE** — lapisan orkestrasi dan koordinasi AI di dalam ekosistem; bukan pengganti identitas LYCEUM.
 4. **RENAISSANCE** — proyek rekayasa perangkat lunak independen dengan repository, identitas, dan jalur pengembangan sendiri; bukan bagian dari LYCEUM.
 5. **LYCEUM-IX-V2** — repository blueprint yang menjadi pusat dokumentasi visi, arsitektur, visual, keputusan, dan rencana kerja.
 
-Hubungan LEGIUM IX → LYCEUM → AINUN adalah rancangan tata kelola internal. Jangan menyatakannya sebagai struktur badan hukum yang sudah terdaftar atau menganggap AINUN memiliki kewenangan hukum sebagai Direksi perusahaan.
+Hubungan organisasi yang ditetapkan adalah **LEGIUM IX CORPORATION → seluruh ekosistem dan entitas LYCEUM → unit/divisi/proyek di dalamnya**. AINUN CORE berada di dalam arsitektur LYCEUM sebagai lapisan orkestrasi, bukan badan hukum atau Direksi perusahaan. Struktur organisasi ini tidak dengan sendirinya membuktikan status badan hukum atau kepemilikan saham yang telah terdaftar.
 
 ### 2.2 Kepemimpinan
 
