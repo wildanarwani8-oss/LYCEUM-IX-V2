@@ -1,14 +1,14 @@
 # Mulai di Sini | LYCEUM — Panduan Pembaca
 
-Selamat datang di blueprint **LYCEUM | IX FABER LUDENS RENAISSANCE**.
+Selamat datang di blueprint **LYCEUM | IX FABER LUDENS**.
 
 Dokumen ini dibuat agar kolaborator baru dapat memahami visi, pengalaman produk, identitas visual, rancangan mesin, dan jalur pengembangan tanpa harus membaca seluruh riwayat percakapan atau audit proyek.
 
 ## 1. Apa itu LYCEUM?
 
-LYCEUM adalah ekosistem digital terpadu untuk belajar, berkarya, memproduksi pengetahuan, dan mengorkestrasi bantuan AI. RENAISSANCE adalah proyek engineering yang membangun fondasi aplikasinya.
+LYCEUM | IX FABER LUDENS adalah ekosistem pengetahuan, pendidikan, penelitian, kreativitas, dan penciptaan karya. RENAISSANCE adalah proyek rekayasa perangkat lunak independen dan bukan fondasi aplikasi, unit, atau identitas LYCEUM.
 
-**MVP 30 hari bukan produk terpisah.** MVP adalah prototipe awal ekosistem terpadu yang ditargetkan memberi hasil nyata secepat mungkin dan membuka jalur pendapatan awal. Content Studio / Kelas Santai Pak Guru Aidan merupakan salah satu modul awal untuk mendukung tujuan tersebut, bukan keseluruhan produk.
+**MVP 30 hari bukan identitas institusi terpisah.** MVP adalah use case/prototipe awal yang dikembangkan dalam konteks LYCEUM untuk menguji alur kerja yang bernilai. MVP ini tidak bergantung pada atau menyatakan hubungan dengan proyek RENAISSANCE. Content Studio / Kelas Santai Pak Guru Aidan merupakan salah satu modul awal untuk mendukung tujuan tersebut, bukan keseluruhan produk.
 
 ## 2. Cara membaca blueprint
 
@@ -68,11 +68,18 @@ Contoh penting: target Android-first dan rancangan engine media tidak otomatis m
 ## 6. Di mana kode berada?
 
 - **Dokumentasi dan keputusan arsitektur:** repository ini, LYCEUM-IX-V2.
-- **Implementasi aplikasi:** [repository RENAISSANCE](https://github.com/wildanarwani8-oss/RENAISSANCE).
+- **Implementasi LYCEUM:** repository dan pemilik implementasi belum ditetapkan dalam blueprint ini. Jangan menganggap repository proyek lain sebagai sumber kode LYCEUM.
 
 Jangan menyalin kode aplikasi ke repository dokumentasi. Perubahan implementasi harus dilakukan pada repository engineering yang sesuai dan mengikuti otorisasi proyek.
 
-## 7. Prinsip kolaborasi
+## 7. Batas identitas dan repository
+
+- LYCEUM | IX FABER LUDENS adalah identitas ekosistem dalam blueprint ini.
+- RENAISSANCE adalah proyek perangkat lunak independen, bukan bagian dari LYCEUM.
+- LEGIUM IX CORPORATION masih berupa rancangan payung; afiliasi/kepemilikan proyek tidak boleh diasumsikan.
+- Status implementasi LYCEUM hanya boleh didasarkan pada bukti dari implementasi yang secara eksplisit dimiliki dan ditetapkan untuk LYCEUM.
+
+## 8. Prinsip kolaborasi
 
 1. FREE-FIRST dan open-source sejauh layak; hindari ketergantungan wajib pada layanan berbayar.
 2. Bangun berdasarkan kontrak modul yang jelas; jangan membuat integrasi tersembunyi.
