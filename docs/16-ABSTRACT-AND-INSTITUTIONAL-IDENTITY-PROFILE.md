@@ -11,7 +11,7 @@
 
 ## 1. Abstract
 
-**LEGIUM IX CORPORATION** dirancang sebagai payung induk organisasi yang menaungi seluruh inisiatif, proyek, program, divisi, unit, dan entitas dalam ekosistem **LYCEUM | IX FABER LUDENS**. Di bawah naungan tersebut, LYCEUM dikembangkan sebagai ekosistem terpadu untuk pengembangan pengetahuan, riset, pendidikan, penciptaan, eksperimen, serta produksi dan diseminasi karya. Kerangka ini memadukan tradisi keilmuan lintas peradaban dengan pendekatan kreatif yang menempatkan manusia sebagai pencipta sekaligus pelaku eksplorasi. Struktur pengalaman LYCEUM mencakup Cordova sebagai ruang pengetahuan dan peradaban, Faber Ludens sebagai ruang penciptaan dan eksperimen, Studio sebagai ruang produksi kreatif, serta AINUN CORE sebagai lapisan orkestrasi kecerdasan dan koordinasi sistem. Inisiatif seperti ARUNIKA dan MVP COME BACK STRONGER diposisikan sebagai program atau proyek di dalam ekosistem LYCEUM, sehingga secara organisatoris berada di bawah LEGIUM IX CORPORATION. Tata identitas ini menetapkan batas yang tegas antara ekosistem LYCEUM dan proyek perangkat lunak **RENAISSANCE**, yang tetap independen serta bukan bagian, fondasi implementasi, maupun entitas LEGIUM IX atau LYCEUM. Dokumen ini merupakan pernyataan identitas dan rancangan tata kelola konseptual; status badan hukum, kepemilikan saham, registrasi, serta pelaksanaan operasional setiap unit memerlukan bukti dan formalitas tersendiri.
+**LEGIUM IX CORPORATION** ditetapkan sebagai payung organisasi induk bagi seluruh proyek, program, divisi, unit, dan entitas dalam ekosistem **LYCEUM | IX FABER LUDENS**. LYCEUM merupakan ekosistem pembelajaran, penelitian, penciptaan, kolaborasi, dan inovasi multidisipliner. Identitasnya terdiri atas empat unsur: LYCEUM sebagai ekosistem; IX sebagai identitas simbolis LEGION terbaik yang membawa nilai disiplin, keberanian, kehormatan, loyalitas, solidaritas, dan ketangguhan; FABER LUDENS sebagai sintesis konseptual Homo Faber dan Homo Ludens dengan rujukan Henri Bergson serta Johan Huizinga; dan RENAISSANCE sebagai keseluruhan sintesis serta semangat pemersatu seluruh unsur platform. RENAISSANCE bukan divisi atau tahapan akhir, melainkan identitas yang menghimpun wahyu, filsafat, ilmu pengetahuan, teknologi, seni, pendidikan, sejarah, kebudayaan, kreativitas, dan kehidupan sosial ke dalam satu ekosistem yang terus berkembang. Inspirasi LYCEUM mencakup tradisi Aristoteles, peradaban ilmu Cordoba, visi Pajajaran Anyar di Lebak Cawene, serta etika pembaruan Jaddidis-Safinah. Ruang konseptualnya mencakup Home/Command Center, Learning, Faber Ludens, Studio, dan AINUN CORE sebagai CEO sekaligus lapisan orkestrasi kecerdasan. ARUNIKA dan MVP COME BACK STRONGER ditempatkan sebagai inisiatif di dalam LYCEUM. Repository teknis bernama RENAISSANCE tetap dipisahkan sebagai proyek rekayasa tersendiri; pemisahan repository ini tidak mengubah kedudukan RENAISSANCE sebagai identitas filosofis LYCEUM dan tidak memindahkan bukti implementasi antar-repository. Dokumen ini merupakan rancangan identitas dan tata kelola konseptual; status badan hukum dan kesiapan operasional memerlukan bukti tersendiri.
 
 **Kata kunci:** LEGIUM IX CORPORATION; LYCEUM; IX FABER LUDENS; ekosistem pengetahuan; tata kelola organisasi; AINUN CORE; Cordova; Faber Ludens.
 
@@ -19,7 +19,7 @@
 
 ## 2. Institutional Abstract (English)
 
-**LEGIUM IX CORPORATION** is designated as the parent organizational umbrella for every initiative, project, program, division, unit, and entity belonging to the **LYCEUM | IX FABER LUDENS** ecosystem. LYCEUM is conceived as an integrated environment for knowledge development, research, education, creative practice, experimentation, and the production and dissemination of knowledge. Its conceptual structure includes Cordova, a domain for knowledge and civilization; Faber Ludens, a domain for making and experimentation; Studio, a creative production domain; and AINUN CORE, a proposed intelligence-orchestration and coordination layer. Initiatives such as ARUNIKA and the COME BACK STRONGER MVP are positioned as LYCEUM projects and therefore fall under LEGIUM IX CORPORATION. **RENAISSANCE is explicitly independent** and is neither a LYCEUM nor a LEGIUM IX entity, nor an implementation foundation for the ecosystem. This profile records the Founder-designated institutional identity and conceptual organizational boundaries. It does not, by itself, establish legal incorporation, shareholding, statutory governance, or verified operational capacity.
+**LEGIUM IX CORPORATION** is the Founder-designated parent organizational umbrella for all LYCEUM projects, programs, divisions, units, and entities. LYCEUM is a multidisciplinary ecosystem for learning, research, creation, collaboration, and innovation. Its identity has four complementary elements: LYCEUM as the ecosystem; IX as the Founder-defined symbolic identity of the best LEGION and its ideals of discipline, courage, honor, loyalty, solidarity, and resilience; FABER LUDENS as LYCEUM's conceptual synthesis of Homo Faber and Homo Ludens, drawing on Henri Bergson and Johan Huizinga; and RENAISSANCE as the comprehensive synthesis and unifying spirit of the entire platform. RENAISSANCE is not a division or final stage. It integrates revelation, philosophy, science, technology, art, education, history, culture, creativity, and social life. LYCEUM's inspirations include Aristotle's intellectual tradition, Córdoba's knowledge civilization, Pajajaran Anyar in Lebak Cawene, and the renewal ethic of Jaddidis-Safinah. Its conceptual spaces include Home/Command Center, Learning, Faber Ludens, Studio, and AINUN CORE as CEO and intelligence-orchestration layer. ARUNIKA and COME BACK STRONGER are initiatives within LYCEUM. The separately named RENAISSANCE engineering repository remains technically distinct; this repository boundary does not change RENAISSANCE's philosophical role within LYCEUM or transfer implementation evidence between repositories. This profile records conceptual identity and governance design, not legal incorporation or verified operational capacity.
 
 **Keywords:** LEGIUM IX CORPORATION; LYCEUM; IX FABER LUDENS; knowledge ecosystem; organizational identity; institutional governance.
 
@@ -57,27 +57,29 @@ Ruang lingkup LYCEUM meliputi:
 | Ruang / unit | Mandat konseptual |
 |---|---|
 | **Home / Command Center** | Titik kendali pengalaman, orientasi, dan akses lintas ruang LYCEUM. |
-| **Cordova** | Ruang pengetahuan dan peradaban: riset, manuskrip, literasi, ilmu, seni, sejarah, dan pertukaran gagasan. |
-| **Faber Ludens** | Ruang penciptaan, eksplorasi, eksperimen, dan pengembangan gagasan menjadi karya. |
+| **Learning** | Ruang pendidikan, literasi, riset, manuskrip, kurasi pengetahuan, sejarah, seni, dan pertukaran gagasan. Inspirasi peradaban Cordoba menjadi salah satu landasan isinya. |
+| **Faber Ludens** | Ruang penciptaan, eksplorasi, eksperimen, permainan intelektual, dan pengembangan gagasan menjadi karya. |
 | **Studio** | Ruang produksi kreatif, konten, media, publikasi, dan karya audiovisual. |
 | **AINUN CORE** | Lapisan orkestrasi dan koordinasi kecerdasan yang dirancang untuk membantu menghubungkan proses dan agen; bukan otoritas persetujuan mandiri. |
 
 Nama ruang di atas merupakan arsitektur konseptual. Tingkat implementasi teknis, ketersediaan layanan, dan kesiapan operasional masing-masing ruang harus dinilai melalui bukti tersendiri.
 
-### 4.1 Prinsip Faber Ludens
+### 4.1 Prinsip FABER LUDENS
 
-Faber Ludens merupakan sintesis konseptual tentang manusia sebagai pembuat sekaligus pelaku eksplorasi. Gagasan ini menghubungkan penciptaan, permainan, rasa ingin tahu, eksperimen, dan pembelajaran. Istilah tersebut digunakan sebagai rumusan identitas LYCEUM, bukan sebagai kutipan historis yang diklaim berasal langsung dari satu tokoh tertentu.
+FABER LUDENS merupakan sintesis konseptual yang diadopsi LYCEUM, bukan istilah yang diklaim diciptakan oleh satu tokoh.
 
-### 4.2 Fondasi nilai dan inspirasi
+- **Homo Faber — Henri Bergson:** rujukan filosofis penting mengenai manusia sebagai pembuat/pencipta, terutama *L'Évolution créatrice* (1907; terjemahan Inggris *Creative Evolution*, 1911).
+- **Homo Ludens — Johan Huizinga:** manusia sebagai makhluk bermain dan peran unsur permainan dalam kebudayaan, terutama *Homo Ludens: A Study of the Play-Element in Culture* (1938).
 
-LYCEUM mengembangkan orientasi nilai melalui:
-- Tradisi keilmuan lintas peradaban, termasuk inspirasi Cordova dan Al-Andalus sebagai ruang pertukaran ilmu.
-- Semangat penyelidikan, argumentasi, dan pengujian gagasan.
-- Pajajaran Anyar sebagai simbol pembaruan peradaban, bukan klaim kesinambungan politik atau historis.
-- Lebak Cawene sebagai simbol ruang tumbuh, pembaruan, gagasan, dan generasi baru.
-- Prinsip Faber Ludens sebagai dorongan untuk mencipta, bereksperimen, dan mengeksplorasi.
+Sintesis ini menggambarkan manusia yang belajar dan mencipta melalui eksplorasi, permainan intelektual, imajinasi, eksperimen, serta karya. Formulasi gabungan FABER LUDENS merupakan pengembangan konseptual LYCEUM.
 
-Inspirasi filosofis dan historis tersebut harus dibedakan dari bukti sejarah, sumber primer, dan klaim kesinambungan institusional.
+### 4.2 IX — identitas LEGION
+
+IX merupakan identitas simbolis **LEGION terbaik** sebagaimana ditetapkan Founder. Ia membawa nilai ideal disiplin, keberanian, kehormatan, loyalitas, solidaritas, dan ketangguhan. Ini adalah pilihan identitas kontemporer LYCEUM; bukan klaim bahwa LYCEUM merupakan penerus Legio IX Hispana atau unit militer Romawi tertentu.
+
+### 4.3 Fondasi nilai dan inspirasi
+
+LYCEUM mengembangkan orientasi nilai melalui tradisi Aristoteles, inspirasi peradaban ilmu Cordoba, visi Pajajaran Anyar di Lebak Cawene yang berakar pada identitas Nusantara, serta etika pembaruan Jaddidis-Safinah. RENAISSANCE menyatukan seluruh inspirasi dan disiplin tersebut, bukan satu modul atau tahap akhir.
 
 ---
 
@@ -85,11 +87,7 @@ Inspirasi filosofis dan historis tersebut harus dibedakan dari bukti sejarah, su
 
 AINUN CORE dirancang sebagai lapisan orkestrasi kecerdasan di dalam LYCEUM. Fungsinya mencakup koordinasi tugas, penghubung proses, dukungan analisis, dan fasilitasi kolaborasi agen. AINUN CORE tidak memiliki kewenangan untuk menyetujui tindakan berisiko tinggi, perubahan tata kelola, atau keputusan Founder secara mandiri.
 
-Roster konseptual saat ini terdiri atas **16 Living Agents**:
-- **1 AINUN CORE** sebagai lapisan orkestrasi.
-- **7 pemimpin divisi:** ANGEL, ROBERT, PLATO, ANTONIO CASSANO, SOCRATES, ROCKY GERUNG, dan NAGITA.
-- **7 mitra spesialis berpasangan:** ODYSSEUS, ACHILLES, IBN SINA, SENECA, AL-FARABI, IBN KHALDUN, dan AL-SHIFA.
-- **1 spesialis independen:** IBN RUSHD, berada di bawah divisi Research & Innovation yang dipimpin PLATO, dengan fokus pada logika, argumentasi, interpretasi Aristotelian, dan penalaran filosofis.
+Roster konseptual saat ini terdiri atas **17 Living Agents**, termasuk AINUN CORE sebagai CEO: ANGEL, ODYSSEUS, ROBERT, ACHILLES, PLATO, IBN SINA, IBN RUSHD, LUBNA OF CORDOBA, ANTONIO CASSANO, SENECA, SOCRATES, AL-FARABI, FATIMAH AL-FIHRI, ROCKY GERUNG, IBN KHALDUN, NAGITA, dan AINUN CORE. Tiga karakter Trio Kelas Santai — Pak Guru Aidan, Kristoper si Oren, dan Asep si Tengkorak — merupakan kelompok karakter edukasi tersendiri, bukan Living Agents. Ini adalah rancangan roster, bukan bukti bahwa seluruh agen telah dibangun atau beroperasi.
 
 Daftar tersebut adalah rancangan mandat dan komposisi agen. Ia tidak membuktikan bahwa seluruh agen telah dibangun, diuji, atau memiliki kompetensi operasional terverifikasi. Penilaian kemampuan harus mengikuti kerangka evaluasi dan hasil pengujian yang terdokumentasi.
 
@@ -107,15 +105,11 @@ Pencantuman suatu proyek dalam profil ini menunjukkan posisi konseptual dan afil
 
 ---
 
-## 7. Batas identitas: RENAISSANCE
+## 7. RENAISSANCE dan batas repository teknis
 
-**RENAISSANCE adalah proyek perangkat lunak independen.** RENAISSANCE:
-- Bukan proyek, program, divisi, unit, produk, atau entitas LYCEUM.
-- Bukan bagian dari LEGIUM IX CORPORATION.
-- Bukan fondasi implementasi, repositori implementasi, atau bukti teknis bagi LYCEUM.
-- Tidak boleh digabungkan dengan identitas, struktur organisasi, roadmap, maupun klaim implementasi LYCEUM dalam blueprint institusional.
+**RENAISSANCE adalah identitas dan semangat pemersatu seluruh LYCEUM.** Ia menyatukan landasan spiritual, filsafat, ilmu pengetahuan, teknologi, seni, pendidikan, sejarah, kebudayaan, kreativitas, serta seluruh ruang dan program platform. RENAISSANCE bukan divisi, produk terpisah, atau tahapan terakhir.
 
-Kesamaan gagasan, penggunaan teknologi, diskusi, atau inspirasi tidak mengubah afiliasi, kepemilikan, identitas, maupun bukti implementasi kedua proyek. Repositori dan jalur pengembangan RENAISSANCE harus tetap dipisahkan dari repositori blueprint LYCEUM.
+Repository teknis bernama **`wildanarwani8-oss/RENAISSANCE`** tetap merupakan jalur rekayasa perangkat lunak tersendiri. Pemisahan teknis ini menjaga batas source of truth dan bukti implementasi; hal tersebut tidak mengubah kedudukan RENAISSANCE sebagai identitas filosofis LYCEUM. Kode, pengujian, database, infrastruktur, dan deployment dari repository teknis tersebut tidak boleh diklaim sebagai bukti implementasi LYCEUM tanpa penetapan dan verifikasi terpisah.
 
 ---
 
