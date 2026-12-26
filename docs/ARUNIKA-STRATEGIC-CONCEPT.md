@@ -1,7 +1,7 @@
 # ARUNIKA — Strategic Concept & Collaboration Brief
 
 > **Status:** PROPOSED — strategic concept for discussion and review  
-> **Parent ecosystem:** LYCEUM | IX FABER LUDENS RENAISSANCE  
+> **Context:** ARUNIKA is a strategic concept associated with LYCEUM | IX FABER LUDENS; it is not the LYCEUM institutional identity.  
 > **Purpose:** Give collaborators a clear, honest overview of ARUNIKA without implying that planned capabilities are already implemented.
 
 ---
@@ -18,20 +18,20 @@ ARUNIKA is intended to connect three things:
 
 ARUNIKA is not a replacement for LYCEUM, not a separate engineering runtime, and not a claim that all planned products or revenue streams already exist. It is a strategic layer for deciding what to build, validating it, and developing viable offerings on top of the ecosystem.
 
-## 2. Relationship to LYCEUM and RENAISSANCE
+## 2. Relationship to LYCEUM and project boundaries
 
 | Element | Role |
 |---|---|
 | **ARUNIKA** | Strategic business, innovation, product validation, and value-development framework. |
-| **LYCEUM | IX** | The broader digital ecosystem for learning, creativity, knowledge production, and AI orchestration. |
-| **AINUN CORE** | The intelligence and orchestration foundation intended to coordinate approved tasks, agents, and tools. |
-| **RENAISSANCE** | The engineering repository where the application and its technical foundations are implemented. |
-| **MVP 30 Hari** | A focused prototype path to validate a practical workflow and demonstrate useful output. |
+| **LYCEUM | IX FABER LUDENS** | The knowledge, research, education, creativity, and knowledge-production ecosystem. |
+| **AINUN CORE** | The proposed intelligence and orchestration layer within the LYCEUM concept, governed by explicit permissions. |
+| **MVP 30 Hari** | A focused LYCEUM use case to validate a practical workflow and demonstrate useful output. |
+| **RENAISSANCE** | An independent software-engineering project. It is not a LYCEUM component, foundation, implementation repository, or assumed affiliate. |
 
 **Repository boundaries**
 
 - Product, architecture, strategy, and collaboration documentation: [LYCEUM-IX-V2](https://github.com/wildanarwani8-oss/LYCEUM-IX-V2).
-- Application engineering and implementation: [RENAISSANCE](https://github.com/wildanarwani8-oss/RENAISSANCE).
+- LYCEUM implementation ownership and repository destination: **NOT YET DESIGNATED** in this blueprint. Do not assume another project's repository is the implementation home.
 
 The ARUNIKA concept belongs in the LYCEUM blueprint repository. Engineering work remains in the engineering repository and follows its own approval and verification process.
 
@@ -158,7 +158,7 @@ A friend or reviewer can contribute valuable feedback without needing access to 
 Suggested review questions:
 
 - Is the purpose of ARUNIKA understandable?
-- Is the distinction between ARUNIKA, LYCEUM, AINUN CORE, and RENAISSANCE clear?
+- Is the distinction between ARUNIKA, LYCEUM, and AINUN CORE clear? RENAISSANCE is a separate independent project and is outside this concept's institutional boundary.
 - Do MIA, LIA, and VIA describe useful and non-overlapping capability areas?
 - Is the first MVP narrow enough to demonstrate a real outcome?
 - What is the biggest technical, operational, or business assumption that needs proof?
