@@ -27,6 +27,7 @@ LYCEUM | IX FABER LUDENS RENAISSANCE adalah ekosistem pembelajaran, kreativitas,
 12. [Work Packages & Acceptance](docs/10-WORK-PACKAGES-ACCEPTANCE.md)
 13. [Verification & Decision Register](docs/11-VERIFICATION-DECISIONS.md)
 14. [MVP 30 Hari — COME BACK STRONGER Architecture Map](docs/12-MVP-COME-BACK-STRONGER-ARCHITECTURE-MAP.md)
+15. [Institutional Governance & Living Agents — LG-02 sampai LG-04G](docs/14-INSTITUTIONAL-GOVERNANCE-AND-LIVING-AGENTS.md)
 
 ## Status vocabulary
 
