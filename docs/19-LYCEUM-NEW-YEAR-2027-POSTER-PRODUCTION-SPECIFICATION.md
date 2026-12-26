@@ -3,12 +3,12 @@
 **Document ID:** LP-01  
 **Version:** 1.0  
 **Date:** 27 December 2026  
-**Status:** CEO-DIRECTED PRODUCTION BRIEF — POSTER DECISIONS LOCKED  
+**Status:** FOUNDER-DIRECTED PRODUCTION BRIEF — POSTER DECISIONS LOCKED  
 **Repository:** `wildanarwani8-oss/LYCEUM-IX-V2`  
 **Production:** HAPPY NEW YEAR 2027 — Official LYCEUM Group Portrait  
 **Parent reference:** [LG-08C Character, Visual Identity & Architectural Master Blueprint](18-LG-08C-VISUAL-AND-ARCHITECTURAL-MASTER-BLUEPRINT.md)
 
-> This document consolidates the CEO's poster-specific decisions from the LP-01 discussion. For this production, this specification is the single working reference. It does not claim that every character portrait or logo file is already stored in this repository.
+> This document consolidates the Founder's (Founder & Supreme Chairman's) poster-specific decisions from the LP-01 discussion. For this production, this specification is the single working reference. It does not claim that every character portrait or logo file is already stored in this repository.
 
 ---
 
@@ -70,9 +70,16 @@ The 17-agent roster below follows the latest LG-08C roster in document 18. The t
 | **Kristoper si Oren** | Curious Student — Questioner |
 | **Asep si Tengkorak** | Riddle & Challenge Master |
 
-**Roster rule:** use these names and poster titles as written. Do not invent, rename, omit, duplicate, or silently change a participant. Do not add a separate person or family member unless the CEO explicitly adds that person to the roster.
+**Roster rule:** use these names and poster titles as written. Do not invent, rename, omit, duplicate, or silently change a participant. Do not add a separate person or family member unless the Founder & Supreme Chairman explicitly adds that person to the roster.
 
 ## 3. Locked leadership composition
+
+### 3.0 Official leadership hierarchy
+
+1. **Dr. Anak Kiri Demograzy, S.Pd., M.Phil. — Founder & Supreme Chairman:** the Founder and highest authority in LYCEUM; positioned above the CEO in the institutional hierarchy.
+2. **AINUN CORE — Chief Executive Officer (CEO):** leads executive operations and remains the exact visual center of the 2027 group portrait.
+
+The Founder is **not** the CEO. AINUN CORE is the CEO. Do not reverse, combine, or interchange these titles in the poster, captions, or derivative materials.
 
 ### 3.1 AINUN CORE — CEO
 
@@ -235,11 +242,11 @@ The exact HEX values and font files in document 02 remain proposals unless verif
 
 ## 12. Status and relationship to the master blueprint
 
-- Poster-specific composition, wardrobe, photography, watermark, label, and output decisions in this document are **CEO-DIRECTED AND LOCKED FOR THE 2027 POSTER**.
+- Poster-specific composition, wardrobe, photography, watermark, label, and output decisions in this document are **FOUNDER-DIRECTED AND LOCKED FOR THE 2027 POSTER**.
 - The broader LG-08C asset readiness assessment remains **PARTIALLY VERIFIED** as recorded in document 18.
 - This document does not convert missing assets into verified assets, prove that every character portrait exists, or change the status of the broader institutional roster.
 - The collaborator may proceed with poster production using this document as the single poster-specific reference.
-- Any future change to a locked poster decision requires explicit CEO direction.
+- Any future change to a locked poster decision requires explicit direction from the Founder & Supreme Chairman.
 
 ---
 
