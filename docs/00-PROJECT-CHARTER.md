@@ -2,7 +2,7 @@
 
 ## 1. North star
 
-LYCEUM | IX FABER LUDENS is an independent knowledge-and-creation ecosystem for research, education, creativity, publishing, and governed AI assistance. It should help individuals and collaborators explore knowledge, create useful work, and develop sustainable initiatives without fragmenting its institutional identity.
+LYCEUM | IX FABER LUDENS is the core knowledge-and-creation ecosystem within **LEGIUM IX CORPORATION**, the Founder-designated parent umbrella for all LYCEUM projects, programs, divisions, and entities. It supports research, education, creativity, publishing, and governed AI assistance.
 
 ## 2. Outcomes
 
@@ -30,6 +30,8 @@ The Content Studio / **Kelas Santai Pak Guru Aidan** is an initial revenue-orien
 - AI agents are bounded workers, not owners of the product or decision authority.
 
 ## 5. Governance
+
+LEGIUM IX CORPORATION is the parent organizational umbrella for every LYCEUM project and entity. LYCEUM | IX FABER LUDENS is the ecosystem identity operating within that umbrella. This is the approved organizational design; legal incorporation and ownership records must be verified separately.
 
 The CEO is the final decision-maker for consequential product scope and production outcomes. Analysis, architecture, specification, coding, and local verification may be delegated within an explicit scope. Commit, push, merge, deployment, production migration, external spending, and destructive operations require explicit authorization.
 
