@@ -1,7 +1,7 @@
 # Institutional Governance & Living Agents
 ## Consolidated Record — LG-02 sampai LG-04G
 
-**Organisasi/ekosistem:** LYCEUM | IX FABER LUDENS RENAISSANCE  
+**Organisasi/ekosistem:** LYCEUM | IX FABER LUDENS  
 **Repository blueprint:** wildanarwani8-oss/LYCEUM-IX-V2  
 **Repository engineering:** wildanarwani8-oss/RENAISSANCE  
 **Cakupan:** LG-02, LG-03, LG-04, LG-04A, LG-04B, LG-04C, LG-04D, LG-04E, LG-04F, LG-04G  
@@ -14,7 +14,7 @@
 
 ## 1. Ringkasan eksekutif
 
-LYCEUM | IX FABER LUDENS RENAISSANCE dirancang sebagai ekosistem pengetahuan, pendidikan, riset, kreativitas, produksi, dan orkestrasi AI. Ekosistem ini berada dalam konsep payung korporasi **LEGIUM IX CORPORATION**. AINUN CORE dirancang sebagai lapisan orkestrasi yang mengoordinasikan pekerjaan lintas divisi dan agen.
+LYCEUM | IX FABER LUDENS dirancang sebagai ekosistem pengetahuan, pendidikan, riset, kreativitas, produksi, dan orkestrasi AI. Ekosistem ini berada dalam konsep payung korporasi **LEGIUM IX CORPORATION**. AINUN CORE dirancang sebagai lapisan orkestrasi yang mengoordinasikan pekerjaan lintas divisi dan agen.
 
 Founder memegang otoritas tertinggi atas visi, arah strategis, mandat, keputusan penting, serta persetujuan tindakan berisiko. Penempatan AINUN sebagai CEO merupakan **usulan organisasi** yang belum menggantikan baseline dokumen teknis yang masih menempatkan AINUN sebagai orchestration layer / AI orchestrator.
 
@@ -29,9 +29,9 @@ LG-04A sampai LG-04E mendefinisikan mandat, struktur kolaborasi, identitas histo
 ### 2.1 Hubungan konseptual
 
 1. **LEGIUM IX CORPORATION** — konsep payung korporasi yang direncanakan menaungi ekosistem. Status pendaftaran dan keberadaan badan hukum belum diverifikasi dalam rangkaian audit ini.
-2. **LYCEUM | IX FABER LUDENS RENAISSANCE** — identitas ekosistem/institusi yang menaungi ruang pengetahuan, penciptaan, produksi, dan orkestrasi.
+2. **LYCEUM | IX FABER LUDENS** — identitas ekosistem/institusi yang menaungi ruang pengetahuan, penciptaan, produksi, dan orkestrasi.
 3. **AINUN CORE** — lapisan orkestrasi dan koordinasi AI di dalam ekosistem; bukan pengganti identitas LYCEUM.
-4. **RENAISSANCE** — repository engineering yang menjadi tempat implementasi kode aplikasi dan fondasi teknis.
+4. **RENAISSANCE** — proyek rekayasa perangkat lunak independen dengan repository, identitas, dan jalur pengembangan sendiri; bukan bagian dari LYCEUM.
 5. **LYCEUM-IX-V2** — repository blueprint yang menjadi pusat dokumentasi visi, arsitektur, visual, keputusan, dan rencana kerja.
 
 Hubungan LEGIUM IX → LYCEUM → AINUN adalah rancangan tata kelola internal. Jangan menyatakannya sebagai struktur badan hukum yang sudah terdaftar atau menganggap AINUN memiliki kewenangan hukum sebagai Direksi perusahaan.
@@ -62,8 +62,8 @@ Usulan transisi dari Chief of Staff / AI Orchestrator menjadi CEO internal ekosi
 
 ### 3.1 Identitas dan arah visual
 
-- Nama: **LYCEUM | IX FABER LUDENS RENAISSANCE**.
-- Arah visual: **Cosmic Renaissance**, Midnight Blue + Imperial Gold.
+- Nama: **LYCEUM | IX FABER LUDENS**.
+- Arah visual: **Cosmic Renaissance** sebagai istilah estetika visual saja (bukan proyek RENAISSANCE), Midnight Blue + Imperial Gold.
 - Lambang utama LYCEUM: elang putih-biru dengan bingkai biru-emas dan tulisan “AINUN CORE INSIDE”.
 - Emblem AINUN CORE: lambang Nun putih-emas yang terpisah; elemen “AI” menjadi penanda pada bagian titik Nun sesuai koreksi Founder. Emblem AINUN bukan pengganti logo LYCEUM.
 - Konsep visual LEGIUM IX memiliki identitas terpisah dengan arah helm prajurit bergaya Sparta; jangan mencampurkannya dengan lambang elang LYCEUM.
@@ -278,12 +278,12 @@ Hasil hanya berlaku untuk konfigurasi yang diuji. Perubahan model, prompt, tools
 | Live provider/worker untuk seluruh agen | NOT VERIFIED |
 | Seluruh 16 agen aktif sebagai runtime | NOT VERIFIED |
 
-Jejak repository RENAISSANCE sebelumnya menunjukkan fondasi kontrak task/run dan guard AINUN, tetapi live model/provider, worker, dan approval/audit store persisten belum dibuktikan terhubung dalam dokumen blueprint yang diaudit. Jangan menyamakan kontrak dan rancangan dengan sistem runtime yang sudah berjalan.
+Jejak implementasi dari proyek RENAISSANCE adalah bukti milik proyek tersebut saja. Jejak itu tidak membuktikan implementasi AINUN atau runtime LYCEUM. Status operasional AINUN dalam LYCEUM tetap NOT_VERIFIED sampai ada bukti dari implementasi yang secara eksplisit ditetapkan untuk LYCEUM.
 
 ## 9. Batas repository dan kolaborasi prototype
 
 - **LYCEUM-IX-V2:** dokumentasi, visi, brand, arsitektur, keputusan, governance, dan roadmap.
-- **RENAISSANCE:** kode aplikasi, engineering, tests, dan implementasi.
+- **RENAISSANCE:** proyek perangkat lunak independen; bukti kode, pengujian, dan implementasinya tidak menjadi bukti implementasi LYCEUM.
 - **Prototype teman/kolaborator:** tetap dipertahankan. Jangan dibuat ulang, ditimpa, atau dipindahkan hanya karena blueprint ini diperbarui.
 - Blueprint ini membantu menjelaskan konteks dan kontrak yang diinginkan; implementasi prototype harus dibandingkan dengan blueprint, bukan dipaksa mengikuti asumsi yang belum disahkan.
 - Temuan atau saran dari pembuat prototype dicatat sebagai masukan untuk Founder; tidak otomatis menjadi perubahan arsitektur.
