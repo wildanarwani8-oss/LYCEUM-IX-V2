@@ -69,7 +69,7 @@ The wording “يا أبا ذر جدد السفينة فإن البحر عميق
 | LYCEUM eagle / Aquila | Approved institutional emblem and visual identity. | No unsupported claim of Roman legionary descent. |
 | AINUN Nun-AI | Separate AINUN CORE emblem, with AI as the visual mark above/replacing the Nun dot, per Founder direction. | Not a replacement for LYCEUM's eagle; not Qur'anic exegesis. |
 | Midnight Blue + Imperial Gold | Approved visual direction. | Exact HEX values, typography, and asset provenance remain unverified until documented. |
-| Cosmic Renaissance | Aesthetic/art-direction descriptor only. | No technical or organizational relationship to the independent RENAISSANCE project. |
+| Cosmic Renaissance | Aesthetic/art-direction descriptor aligned with LYCEUM's Renaissance identity. | Does not establish implementation evidence or technical linkage to the separately maintained RENAISSANCE engineering repository. |
 
 ## 5. Research and citation protocol
 
