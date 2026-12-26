@@ -15,7 +15,7 @@
 **Related visual modes:**
 1. Imperial Command Center — operational dashboard, task status, orchestration.
 2. Cosmic Renaissance Intelligence — default visual atmosphere and general experience.
-3. Neo-Classical Digital Academy — learning, knowledge, and classroom surfaces.
+3. Neo-Classical Cordova — knowledge, research, and intellectual-civilization surfaces.
 
 These are visual modes within one design system, not separate products.
 
@@ -67,7 +67,7 @@ Exact HEX values, typography, spacing units, and responsive breakpoints are **PR
 │ AINUN WORKFLOW                  │
 │ 2 tasks · 1 needs review        │
 ├────────────────────────────────┤
-│ Home   Learn   Create   Studio  │
+│ Home   Cordova   Create   Studio│
 └────────────────────────────────┘
 ```
 
