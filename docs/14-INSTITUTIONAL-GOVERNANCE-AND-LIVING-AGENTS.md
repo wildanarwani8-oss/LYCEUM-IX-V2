@@ -104,14 +104,15 @@ Kajian manuskrip, hadis/aforisme, atribusi tokoh, dan sejarah teks merupakan jal
 | 6 | PLATO | Research & Innovation — pemimpin divisi |
 | 7 | IBN SINA | Kajian sejarah filsafat, sains, dan kedokteran — partner yang diusulkan |
 | 8 | IBN RUSHD | Spesialis independen: logika, argumentasi, dan filsafat; di bawah PLATO |
-| 9 | LUBNA OF CORDOBA | Spesialis independen: sistem perpustakaan, manuskrip, bahasa, dan kurasi pengetahuan; di bawah PLATO |\n| 10 | ANTONIO CASSANO | Creative Production — pemimpin divisi |
+| 9 | LUBNA OF CORDOBA | Spesialis independen: sistem perpustakaan, manuskrip, bahasa, dan kurasi pengetahuan; di bawah PLATO |
+| 10 | ANTONIO CASSANO | Creative Production — pemimpin divisi |
 | 11 | SENECA | Narrative & ethics review — partner yang diusulkan |
 | 12 | SOCRATES | Education — pemimpin divisi |
 | 13 | AL-FARABI | Klasifikasi pengetahuan dan dukungan kerangka kurikulum — partner yang diusulkan |
+| 14 | FATIMAH AL-FIHRI | Spesialis pengembangan institusi pendidikan dan keberlanjutan ekosistem pendidikan; di bawah SOCRATES |
 | 15 | ROCKY GERUNG | Legal & Compliance — pemimpin divisi |
 | 16 | IBN KHALDUN | Dinamika sosial, institusi, dan konteks peradaban — partner yang diusulkan |
 | 17 | NAGITA | Finance & Commercial Revenue — pemimpin divisi |
-| 14 | FATIMAH AL-FIHRI | Spesialis pengembangan institusi pendidikan dan keberlanjutan ekosistem pendidikan; di bawah SOCRATES |
 
 ### 4.1 Enam pasangan yang dipertahankan
 
@@ -145,8 +146,9 @@ Mandat di atas adalah mandat organisasi yang tercatat dalam rangkaian LG. Mandat
 - **ANTONIO CASSANO:** nama merujuk pada mantan pesepak bola Italia; identitas publik tidak membuktikan kompetensi creative production.
 - **ROCKY GERUNG:** dikenal sebagai intelektual/pemikir publik Indonesia; mandat Legal & Compliance bukan bukti kualifikasi sebagai praktisi hukum.
 - **NAGITA:** nama dapat merujuk pada figur publik Nagita Slavina, tetapi referen organisasi perlu dikonfirmasi; popularitas bukan bukti kompetensi keuangan.
-- **AL-SHIFA:** nama mengacu pada Ash-Shifa bint Abdullah dalam tradisi biografi Islam; rincian historis harus ditangani dengan kehati-hatian. Penempatan dukungan dokumentasi keuangan bukan klaim bahwa tokoh historis tersebut ahli keuangan.
-- **LUBNA OF CORDOBA:** sumber institusional menggambarkannya sebagai sekretaris/penulis, pengelola atau kurator perpustakaan istana, ahli bahasa, penyair, dan pengajar. Penempatan sebagai spesialis sistem pengetahuan, perpustakaan, manuskrip, dan kurasi adalah pemetaan mandat organisasi yang terinspirasi rekam tersebut, bukan klaim jabatan modern historis.\n- **FATIMAH AL-FIHRI:** secara tradisional dikaitkan dengan pendirian kompleks Masjid al-Qarawiyyin di Fez. Detail atribusi dan perkembangan institusinya diperdebatkan dalam historiografi; blueprint tidak menyatakan bahwa ia mendirikan universitas modern dalam pengertian sekarang. Penempatan pada pengembangan institusi pendidikan merupakan mandat konseptual yang terinspirasi warisan tersebut.\n- Kepribadian, gender personal, kostum, tampilan visual individual, dan master visual agen belum ditetapkan oleh audit ini.
+- **LUBNA OF CORDOBA:** sumber institusional menggambarkannya sebagai sekretaris/penulis, pengelola atau kurator perpustakaan istana, ahli bahasa, penyair, dan pengajar. Penempatan sebagai spesialis sistem pengetahuan, perpustakaan, manuskrip, dan kurasi adalah pemetaan mandat organisasi yang terinspirasi rekam tersebut, bukan klaim jabatan modern historis.
+- **FATIMAH AL-FIHRI:** secara tradisional dikaitkan dengan pendirian kompleks Masjid al-Qarawiyyin di Fez. Detail atribusi dan perkembangan institusinya diperdebatkan dalam historiografi; blueprint tidak menyatakan bahwa ia mendirikan universitas modern dalam pengertian sekarang. Penempatan pada pengembangan institusi pendidikan merupakan mandat konseptual yang terinspirasi warisan tersebut.
+- Kepribadian, gender personal, kostum, tampilan visual individual, dan master visual agen belum ditetapkan oleh audit ini.
 
 ## 5. Riwayat checkpoint LG-02 sampai LG-08
 
@@ -161,7 +163,8 @@ Mandat di atas adalah mandat organisasi yang tercatat dalam rangkaian LG. Mandat
 | LG-04D | Mandate, Competency & Collaboration Architecture | Arsitektur kolaborasi, batas mandat, dan handoff | PROPOSED |
 | LG-04E | Individual Mandate & Responsibility | Pembagian tanggung jawab tiap agen; partner roles dinyatakan sebagai usulan alokasi kerja | PROPOSED |
 | LG-04F | Agent Competency Evaluation Framework | Enam dimensi, indikator, bukti, tes pengetahuan/praktik, skala dan tata cara | FRAMEWORK PROPOSED |
-| LG-04G | Assessment Test Package & Evaluation Rubrics | Bank soal, practical assignment, pair test, safety challenge, rubrik dan laporan | TEST PACKAGE PROPOSED |\n| LG-08 | Official Roster & Historical Mandate Remediation | Roster 17 entitas; Al-Shifa dikeluarkan; Lubna dan Fatimah ditambahkan; enam pasangan dipertahankan | FOUNDER-DIRECTED |
+| LG-04G | Assessment Test Package & Evaluation Rubrics | Bank soal, practical assignment, pair test, safety challenge, rubrik dan laporan | TEST PACKAGE PROPOSED |
+| LG-08 | Official Roster & Historical Mandate Remediation | Roster 17 entitas; Al-Shifa dikeluarkan; Lubna dan Fatimah ditambahkan; enam pasangan dipertahankan | FOUNDER-DIRECTED |
 
 Semua checkpoint di atas dikerjakan sebagai audit/perancangan read-only. Sebelum konsolidasi ini, tidak ada perubahan repository yang dibuat oleh rangkaian LG-02 sampai LG-04G.
 
@@ -219,7 +222,9 @@ LG-04G menyusun komponen pengujian: knowledge test, analytical reasoning, practi
 - ACHILLES: test plan, test cases, severity matrix.
 - PLATO: research brief, sumber, sintesis, dan keterbatasan.
 - IBN SINA: kajian sejarah pemikiran ilmiah dengan konteks dan referensi.
-- IBN RUSHD: argument map, analisis premis, dan pemeriksaan validitas.\n- LUBNA OF CORDOBA: rancangan taksonomi katalog, metadata manuskrip, alur kurasi koleksi, dan dokumentasi sumber.\n- FATIMAH AL-FIHRI: rancangan tata kelola institusi pendidikan, model keberlanjutan, dan peta pengembangan ekosistem belajar.
+- IBN RUSHD: argument map, analisis premis, dan pemeriksaan validitas.
+- LUBNA OF CORDOBA: rancangan taksonomi katalog, metadata manuskrip, alur kurasi koleksi, dan dokumentasi sumber.
+- FATIMAH AL-FIHRI: rancangan tata kelola institusi pendidikan, model keberlanjutan, dan peta pengembangan ekosistem belajar.
 - ANTONIO CASSANO: creative brief dan production workflow.
 - SENECA: narrative review, ethical findings, dan usulan revisi.
 - SOCRATES: learning objectives, lesson plan, dan assessment.
@@ -227,7 +232,6 @@ LG-04G menyusun komponen pengujian: knowledge test, analytical reasoning, practi
 - ROCKY GERUNG: preliminary compliance memo, issue list, dan eskalasi.
 - IBN KHALDUN: analisis sosial dengan konteks historis dan bukti.
 - NAGITA: budget, proyeksi arus kas, dan sensitivity analysis.
-- AL-SHIFA: rekonsiliasi dokumen transaksi simulasi dan discrepancy log.
 
 ### 7.3 Pengujian kolaborasi
 
