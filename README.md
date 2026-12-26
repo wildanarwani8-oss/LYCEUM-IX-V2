@@ -7,14 +7,15 @@ LYCEUM | IX FABER LUDENS adalah ekosistem pengetahuan, pendidikan, penelitian, k
 ## Repository boundaries
 
 - **Repository ini:** pusat dokumentasi arsitektur, visual, keputusan, dan roadmap.
-- **RENAISSANCE:** proyek rekayasa perangkat lunak independen dengan repository dan jalur pengembangannya sendiri. Keberadaannya tidak menyatakan afiliasi, kepemilikan, atau ketergantungan terhadap LYCEUM maupun LEGIUM IX.
+- **LEGIUM IX CORPORATION:** payung organisasi induk yang ditetapkan Founder untuk seluruh proyek dan entitas LYCEUM.
+- **RENAISSANCE:** proyek rekayasa perangkat lunak independen di luar LYCEUM dan di luar struktur LEGIUM IX; repository serta jalur pengembangannya tetap terpisah.
 - Blueprint tidak menggantikan source code, bukti pengujian, atau keputusan CEO.
 
 ## Aturan pemisahan identitas
 
 - Identitas resmi ekosistem: **LYCEUM | IX FABER LUDENS**.
 - **RENAISSANCE** adalah proyek perangkat lunak independen; bukan bagian dari nama, organisasi, produk, arsitektur, atau roadmap LYCEUM.
-- **LEGIUM IX CORPORATION** adalah rancangan payung korporasi; hubungan kepemilikan/afiliasi proyek belum ditetapkan.
+- **LEGIUM IX CORPORATION** adalah payung organisasi induk yang ditetapkan Founder bagi seluruh proyek dan entitas LYCEUM. Status badan hukum/registrasi tetap perlu dibuktikan secara terpisah.
 - Bukti kode, pengujian, dan deployment dari proyek lain tidak dapat dipakai sebagai bukti implementasi LYCEUM.
 - Istilah **Cosmic Renaissance** pada dokumen visual hanya menyebut arah estetika, bukan proyek RENAISSANCE.
 
