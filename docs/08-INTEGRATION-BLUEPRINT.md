@@ -13,7 +13,7 @@
 
 | Producer | Consumer | Contract / payload | Guard |
 |---|---|---|---|
-| Learning | Progress store | experience ID, step, status | Verified principal + owner scope |
+| Cordova | Progress store | experience ID, step, status | Verified principal + owner scope |
 | Content Intelligence | Studio | brief, outline, script, citations | User review before production |
 | Studio | Audio/TTS | approved narration + voice settings | Provider capability/quota |
 | Audio/TTS | Subtitle | audio + script/timing | Asset ownership |

@@ -4,14 +4,14 @@
 
 ## 1. MVP outcome
 
-A first integrated LYCEUM prototype that demonstrates the ecosystem's core value and can be used to create and review a short learning/content asset. The first revenue path is Kelas Santai Pak Guru Aidan inside Studio, connected to the broader Learning experience.
+A first integrated LYCEUM prototype that demonstrates the ecosystem's core value and can be used to create and review a short learning/content asset. The first revenue path is Kelas Santai Pak Guru Aidan inside Studio, connected to the broader Cordova experience.
 
 ## 2. Suggested phases
 
 | Window | Focus | Demonstrable outcome |
 |---|---|---|
 | Days 1–3 | Baseline and scope lock | Confirm current repo/runtime, select first user journey, acceptance criteria |
-| Days 4–7 | Usable app shell | Navigate Home, Learning, Faber Ludens, Studio; clear preview states |
+| Days 4–7 | Usable app shell | Navigate Home, Cordova, Faber Ludens, Studio; clear preview states |
 | Days 8–12 | Content workflow | Brief → research/outline → script → human review |
 | Days 13–17 | Audio and subtitles | Produce/review audio and caption assets using a verified runtime |
 | Days 18–22 | Composer and export | Compose scenes, verify actual output path and playback |

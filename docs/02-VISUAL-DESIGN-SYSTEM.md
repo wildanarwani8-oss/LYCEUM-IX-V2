@@ -4,7 +4,7 @@
 
 ## 1. Art direction
 
-**Primary theme:** Renaissance Cosmic Intelligence.
+**Primary theme:** Cosmic Renaissance Intelligence (visual art direction only; not a reference to the independent RENAISSANCE software project).
 
 **Core palette:**
 - Midnight Blue — primary dark canvas and navigation surfaces.
@@ -14,8 +14,8 @@
 
 **Related visual modes:**
 1. Imperial Command Center — operational dashboard, task status, orchestration.
-2. Renaissance Cosmic Intelligence — default ecosystem identity and general experience.
-3. Neo-Classical Digital Academy — learning, knowledge, and classroom surfaces.
+2. Cosmic Renaissance Intelligence — default visual atmosphere and general experience.
+3. Neo-Classical Cordova — knowledge, research, and intellectual-civilization surfaces.
 
 These are visual modes within one design system, not separate products.
 
@@ -54,20 +54,20 @@ Exact HEX values, typography, spacing units, and responsive breakpoints are **PR
 ```text
 ┌────────────────────────────────┐
 │ LYCEUM IX              [Profile]│
-│ Renaissance Cosmic Intelligence│
+│ Cosmic Renaissance Intelligence│
 ├────────────────────────────────┤
 │ Continue                        │
 │ [ Current project / lesson ]    │
 ├────────────────────────────────┤
 │ YOUR SPACES                     │
-│ [ Academic & Learning       > ] │
+│ [ Cordova                   > ] │
 │ [ Faber Ludens              > ] │
-│ [ Studio & Virtual Classroom> ] │
+│ [ Studio                    > ] │
 ├────────────────────────────────┤
 │ AINUN WORKFLOW                  │
 │ 2 tasks · 1 needs review        │
 ├────────────────────────────────┤
-│ Home   Learn   Create   Studio  │
+│ Home   Cordova   Create   Studio│
 └────────────────────────────────┘
 ```
 
@@ -86,6 +86,7 @@ Exact HEX values, typography, spacing units, and responsive breakpoints are **PR
 ├────────────────────────────────┤
 │ Preview                         │
 │ [Visual] [Audio] [Captions]     │
+│ [Virtual Classroom feature]     │
 ├────────────────────────────────┤
 │ [Save draft]      [Review next] │
 └────────────────────────────────┘
@@ -107,6 +108,6 @@ These are structural wireframes, not final pixel-perfect screens.
 - Approved logo and usage variants.
 - Token sheet with exact color values and typography.
 - Component inventory with states.
-- Home, Learning, Faber Ludens, Studio, and AINUN screens.
+- Home / Command Center, Cordova, Faber Ludens, Studio, and AINUN screens.
 - Responsive variants for Android and Web.
 - Exportable design reference and asset license/source register.

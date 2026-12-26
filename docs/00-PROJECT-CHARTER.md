@@ -2,7 +2,7 @@
 
 ## 1. North star
 
-LYCEUM | IX FABER LUDENS RENAISSANCE is an integrated ecosystem for learning, making, publishing, and coordinating intelligent workflows. It should help an individual begin locally, grow into collaborative learning/creative spaces, and add institutional or commercial capabilities without fragmenting the core.
+LYCEUM | IX FABER LUDENS is the core knowledge-and-creation ecosystem within **LEGIUM IX CORPORATION**, the Founder-designated parent umbrella for all LYCEUM projects, programs, divisions, and entities. It supports research, education, creativity, publishing, and governed AI assistance.
 
 ## 2. Outcomes
 
@@ -14,7 +14,7 @@ LYCEUM | IX FABER LUDENS RENAISSANCE is an integrated ecosystem for learning, ma
 
 ## 3. MVP definition
 
-**MVP 30 hari is the first integrated prototype of the wider LYCEUM | RENAISSANCE ecosystem.** Thirty days is the maximum planning envelope, not a reason to wait until day 30. The first usable result should be pursued earlier.
+**MVP 30 hari is a focused early prototype/use case within the LYCEUM | IX FABER LUDENS initiative.** It validates a practical content-production workflow; it is not a separate institutional identity and does not depend on or establish a relationship with the independent RENAISSANCE software project. Thirty days is the maximum planning envelope, not a reason to wait until day 30.
 
 The Content Studio / **Kelas Santai Pak Guru Aidan** is an initial revenue-oriented module inside the ecosystem. It is not a separate standalone product and does not replace the wider architecture.
 
@@ -30,6 +30,8 @@ The Content Studio / **Kelas Santai Pak Guru Aidan** is an initial revenue-orien
 - AI agents are bounded workers, not owners of the product or decision authority.
 
 ## 5. Governance
+
+LEGIUM IX CORPORATION is the parent organizational umbrella for every LYCEUM project and entity. LYCEUM | IX FABER LUDENS is the ecosystem identity operating within that umbrella. This is the approved organizational design; legal incorporation and ownership records must be verified separately.
 
 The CEO is the final decision-maker for consequential product scope and production outcomes. Analysis, architecture, specification, coding, and local verification may be delegated within an explicit scope. Commit, push, merge, deployment, production migration, external spending, and destructive operations require explicit authorization.
 
