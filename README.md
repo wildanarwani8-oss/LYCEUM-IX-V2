@@ -40,6 +40,8 @@ LYCEUM | IX FABER LUDENS adalah ekosistem pengetahuan, pendidikan, penelitian, k
 16. [LG-05 — Abstract & Institutional Identity Profile](docs/16-ABSTRACT-AND-INSTITUTIONAL-IDENTITY-PROFILE.md)
 17. [LG07-01 — Philosophy & Source Provenance Register](docs/17-PHILOSOPHY-AND-SOURCE-PROVENANCE-REGISTER.md)
 18. [Identity Separation & Repository Boundaries](docs/15-IDENTITY-SEPARATION-AND-REPOSITORY-BOUNDARIES.md)
+19. [LG-08C — Character, Visual Identity & Architectural Master Blueprint](docs/18-LG-08C-VISUAL-AND-ARCHITECTURAL-MASTER-BLUEPRINT.md)
+20. [LP-01 — LYCEUM New Year 2027 Poster Production Specification](docs/19-LYCEUM-NEW-YEAR-2027-POSTER-PRODUCTION-SPECIFICATION.md)
 
 ## Status vocabulary
 
@@ -54,4 +56,4 @@ LYCEUM | IX FABER LUDENS adalah ekosistem pengetahuan, pendidikan, penelitian, k
 
 Mobile-first; Indonesian-first; local-first where practical; FREE-FIRST; modular monolith with explicit contracts; secure by default; no fabricated live capability; no silent data overwrite; CEO approval for consequential scope and production actions.
 
-**Current document status:** initial consolidated blueprint, baseline 1.0. It is a living specification, not a claim that every described engine is already implemented.
+**Current document status:** consolidated institutional baseline 1.0 plus LG-08C visual and architectural master blueprint. These are living specifications, not claims that every described engine or visual asset is already implemented.
