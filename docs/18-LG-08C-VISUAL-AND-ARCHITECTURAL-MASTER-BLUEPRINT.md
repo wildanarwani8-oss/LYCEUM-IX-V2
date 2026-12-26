@@ -236,7 +236,7 @@ Contoh file yang pernah diperiksa:
 - `Emblem Nun-AI AINUN CORE.png` — referensi emblem AINUN CORE.
 - `Lembar Konsep Akademi Lyceum Navy-Emas` — concept board.
 - `Gerbang Megah Akademi Kekaisaran`, `Akademi Imperial Persib dan Penjaga Harimau.png`, `Akademi Imperium dan Penjaga Biru.png`, dan `Gerbang Kekaisaran Lyceum IX.png` — konsep lama, **bukan master**; beberapa memuat nama “Imperial Academy”, anak harimau/harimau pedestal, atau teks pedestal yang keliru.
-- `TRIO-CHARACTER-ANIMATION.md` — proyek terpisah Pak Guru Aidan/RENAISSANCE; karakter anak harimau di dalamnya bukan harimau Siberia putih dewasa untuk taman LYCEUM.
+- `TRIO-CHARACTER-ANIMATION.md` — referensi karakter/animasi Trio Kelas Santai yang terkait dengan use case edukasi LYCEUM; karakter anak harimau di dalamnya bukan harimau Siberia putih dewasa untuk taman LYCEUM.
 
 Daftar di atas adalah hasil audit Library sebelumnya, bukan pernyataan bahwa semua file tersebut telah dipindahkan atau disalin ke repository GitHub. File Library tetap terpisah dari aset repository.
 
@@ -299,4 +299,4 @@ LG-08C-11 menyimpulkan bahwa aset belum siap untuk produksi visual final. Belum 
 
 ---
 
-**Batas perubahan:** konsolidasi ini hanya mengubah dokumentasi pada repository LYCEUM-IX-V2. Tidak ada perubahan pada RENAISSANCE, kode aplikasi, database, dependency, aset Library, atau deployment.
+**Batas perubahan:** konsolidasi ini hanya mengubah dokumentasi pada repository LYCEUM-IX-V2. Tidak ada perubahan pada repository teknis RENAISSANCE, kode aplikasi, database, dependency, aset Library, atau deployment.
