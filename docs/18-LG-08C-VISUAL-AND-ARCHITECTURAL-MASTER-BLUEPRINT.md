@@ -4,7 +4,7 @@
 **Tanggal konsolidasi:** 26 Desember 2026  
 **Status:** CONSOLIDATED DESIGN BASELINE — PARTIALLY VERIFIED  
 **Repository:** `wildanarwani8-oss/LYCEUM-IX-V2`  
-**Pemilik keputusan:** CEO / Founder LYCEUM  
+**Pemilik keputusan:** Founder & Supreme Chairman; CEO LYCEUM: AINUN CORE  
 **Jenis dokumen:** blueprint visual, arsitektur konseptual, tata kelola aset, dan audit kesiapan produksi
 
 > Dokumen ini mengonsolidasikan keputusan CEO, rekomendasi desain yang telah diterima secara konseptual, serta temuan audit aset. Dokumen ini bukan bukti bahwa seluruh aset final telah tersedia atau bahwa desain telah diproduksi. Status setiap hal dibedakan secara eksplisit.
@@ -30,10 +30,20 @@ Urutan otoritas:
 
 - Nama institusi: **LYCEUM | IX FABER LUDENS**.
 - AINUN CORE adalah lapisan kecerdasan/orchestration internal LYCEUM; bukan pengganti identitas atau logo LYCEUM.
-- RENAISSANCE tetap merupakan proyek rekayasa perangkat lunak independen dan tidak menjadi identitas, fondasi teknis, atau unit LYCEUM.
+- RENAISSANCE merupakan identitas dan semangat pemersatu seluruh LYCEUM; ia bukan divisi atau tahapan akhir. Repository teknis bernama `RENAISSANCE` tetap dipisahkan sebagai proyek rekayasa tersendiri, dan bukti implementasinya tidak otomatis menjadi bukti LYCEUM.
 - LEGIUM IX CORPORATION adalah payung organisasi yang ditetapkan Founder; status badan hukum tetap memerlukan verifikasi legal tersendiri.
 
-### 2.2 Aset logo
+#### 2.2 Identitas konseptual LYCEUM
+
+Empat unsur identitas harus dibaca sebagai satu kesatuan:
+- **LYCEUM:** ekosistem pembelajaran, penelitian, penciptaan, kolaborasi, dan inovasi.
+- **IX:** identitas simbolis LEGION terbaik sebagaimana ditetapkan Founder; nilai idealnya disiplin, keberanian, kehormatan, loyalitas, solidaritas, dan ketangguhan. Ini bukan klaim bahwa LYCEUM merupakan penerus Legio IX Hispana atau legion Romawi tertentu.
+- **FABER LUDENS:** sintesis konseptual Homo Faber dan Homo Ludens, dengan rujukan Henri Bergson (*L'Évolution créatrice*, 1907) dan Johan Huizinga (*Homo Ludens*, 1938). Gabungan istilah FABER LUDENS merupakan formulasi konseptual LYCEUM, bukan istilah yang diklaim diciptakan kedua tokoh.
+- **RENAISSANCE:** keseluruhan sintesis dan semangat pemersatu seluruh landasan, disiplin, ruang, program, dan praktik LYCEUM; bukan divisi atau tahap akhir.
+
+**LEGIUM IX CORPORATION** adalah payung organisasi induk LYCEUM. **Founder & Supreme Chairman** memegang keputusan akhir institusional, sedangkan **AINUN CORE** menjalankan peran CEO. Keduanya tidak boleh tertukar.
+
+## 2.3 Aset logo
 
 **Lambang LYCEUM**
 - Master identity: elang putih-biru, bingkai biru-emas, tulisan **LYCEUM IX FABER LUDENS** dan **AINUN CORE INSIDE**.
@@ -243,7 +253,7 @@ LG-08C-11 menyimpulkan bahwa aset belum siap untuk produksi visual final. Belum 
 - Anak harimau, harimau di pedestal, atau patung harimau tidak memenuhi kebutuhan harimau hidup dewasa di taman.
 - Einstein harus berupa patung berdiri full-body, bukan duduk.
 - Logo AINUN CORE tidak menggantikan logo LYCEUM.
-- Cosmic Renaissance adalah bahasa estetika visual, bukan hubungan dengan proyek software RENAISSANCE.
+- RENAISSANCE adalah identitas pemersatu LYCEUM; repository teknis bernama RENAISSANCE tetap dipisahkan sebagai sumber bukti implementasi. Cosmic Renaissance dapat digunakan sebagai arah estetika visual yang selaras dengan identitas tersebut.
 - Aset lama yang memuat tulisan/pedestal yang keliru tidak menjadi master.
 
 ### 9.2 Hal yang masih terbuka
