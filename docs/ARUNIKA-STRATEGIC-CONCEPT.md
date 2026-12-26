@@ -1,6 +1,6 @@
 # ARUNIKA — Strategic Concept & Collaboration Brief
 
-> **Status:** PROPOSED — strategic concept for discussion and review  
+> **Status:** Founder-reviewed strategic concept within the LEGIUM IX umbrella  
 > **Context:** ARUNIKA is a strategic concept associated with LYCEUM | IX FABER LUDENS; it is not the LYCEUM institutional identity.  
 > **Purpose:** Give collaborators a clear, honest overview of ARUNIKA without implying that planned capabilities are already implemented.
 
@@ -8,7 +8,7 @@
 
 ## 1. Executive summary
 
-**ARUNIKA is a strategic business and innovation framework** for turning ideas, AI capabilities, education, and creative production into useful products and services with measurable value.
+**ARUNIKA is a strategic business and innovation framework within the LYCEUM ecosystem and therefore sits under the LEGIUM IX CORPORATION organizational umbrella.** It turns ideas, AI capabilities, education, and creative production into useful products and services with measurable value.
 
 ARUNIKA is intended to connect three things:
 
@@ -22,7 +22,8 @@ ARUNIKA is not a replacement for LYCEUM, not a separate engineering runtime, and
 
 | Element | Role |
 |---|---|
-| **ARUNIKA** | Strategic business, innovation, product validation, and value-development framework. |
+| **LEGIUM IX CORPORATION** | Founder-designated parent umbrella for all LYCEUM projects and entities. |
+| **ARUNIKA** | Strategic business, innovation, product validation, and value-development framework within LYCEUM. |
 | **LYCEUM | IX FABER LUDENS** | The knowledge, research, education, creativity, and knowledge-production ecosystem. |
 | **AINUN CORE** | The proposed intelligence and orchestration layer within the LYCEUM concept, governed by explicit permissions. |
 | **MVP 30 Hari** | A focused LYCEUM use case to validate a practical workflow and demonstrate useful output. |
