@@ -1,48 +1,73 @@
-# 15 — Identity Separation & Repository Boundaries
+# 15 — Identity, Philosophy & Repository Boundaries
 
-**Status:** GOVERNING DOCUMENT — Founder-reviewed identity and organizational boundary (26 December 2026).
+**Status:** GOVERNING DOCUMENT — konsolidasi identitas yang ditetapkan Founder & Supreme Chairman.
 
-## 1. Canonical identities
+## 1. Identitas kanonis
 
-- **LYCEUM | IX FABER LUDENS** is the identity of the knowledge, research, education, creativity, and knowledge-creation ecosystem documented in this repository.
-- **RENAISSANCE** is an independent software-engineering project with its own identity, repository, implementation evidence, and development path. It is not part of LYCEUM's name, organization, product, architecture, implementation foundation, or roadmap.
-- **LEGIUM IX CORPORATION** is the Founder-designated parent/umbrella organization for **all LYCEUM projects, programs, divisions, units, and entities**. Every entity established as part of the LYCEUM ecosystem belongs within the LEGIUM IX organizational umbrella.
-- This is the approved organizational design and Founder decision. It does not, by itself, prove that LEGIUM IX CORPORATION has been legally incorporated or that legal ownership has been registered. Corporate registration, shareholding, contracts, and statutory governance require their own legal documentation.
-- **RENAISSANCE is excluded** because it is an independent software project and is not a LYCEUM project or entity.
-- **AINUN CORE** is the proposed orchestration layer within the LYCEUM concept. Its operational implementation must be evidenced independently.
-- **ARUNIKA** is a strategic product/innovation framework or starter initiative, not the LYCEUM core or institutional identity.
+**LYCEUM | IX FABER LUDENS — RENAISSANCE** adalah identitas lengkap ekosistem pengetahuan, pendidikan, penelitian, penciptaan, kreativitas, dan inovasi.
 
-## 2. Visual terminology
+- **LYCEUM — ecosystem:** wadah pembelajaran, penelitian, penciptaan, kolaborasi, dan inovasi.
+- **IX — LEGION:** identitas simbolis LEGION terbaik; nilai idealnya meliputi disiplin, keberanian, kehormatan, loyalitas, solidaritas, dan ketangguhan. Ini adalah definisi identitas yang ditetapkan Founder, bukan klaim bahwa LYCEUM merupakan penerus historis unit militer Romawi tertentu.
+- **FABER LUDENS — human and learning philosophy:** sintesis konseptual Homo Faber dan Homo Ludens. Rujukannya mencakup Henri Bergson dan Johan Huizinga; istilah gabungannya merupakan formulasi konseptual LYCEUM, bukan istilah yang diklaim diciptakan kedua tokoh.
+- **RENAISSANCE — unifying identity and spirit:** keseluruhan sintesis yang menghimpun dan menjiwai landasan spiritual, filsafat, ilmu, teknologi, seni, pendidikan, sejarah, kebudayaan, kreativitas, dan praktik LYCEUM.
 
-“Cosmic Renaissance” may be used as an aesthetic/art-direction descriptor for the LYCEUM visual language. It does not refer to, identify, brand, or imply a technical or organizational relationship with the independent RENAISSANCE software project. Official LYCEUM identity remains **LYCEUM | IX FABER LUDENS**.
+RENAISSANCE bukan divisi, produk terpisah, atau tahapan terakhir. Ia adalah identitas pemersatu seluruh ekosistem.
 
-## 3. Evidence firewall
+## 2. Organisasi dan kepemimpinan
 
-Evidence is project-specific. Source code, tests, deployments, infrastructure, databases, CI runs, provider integrations, and security assessments from RENAISSANCE or any other independent project must not be presented as LYCEUM implementation evidence.
+- **LEGIUM IX CORPORATION** adalah payung organisasi induk yang ditetapkan Founder bagi seluruh proyek, program, divisi, unit, dan entitas LYCEUM. Status badan hukum dan registrasi memerlukan verifikasi terpisah.
+- **Founder & Supreme Chairman** memegang keputusan akhir atas visi, identitas institusional, dan keputusan strategis yang dicadangkan.
+- **AINUN CORE** adalah CEO LYCEUM dan lapisan kecerdasan/orchestrasi ekosistem.
+- **ARUNIKA** adalah inisiatif/kerangka starter dan inovasi di dalam ekosistem, bukan identitas induk LYCEUM.
 
-A LYCEUM capability may be marked VERIFIED only when its evidence is traceable to a repository, runtime, environment, or artifact explicitly designated to LYCEUM and inspected for that claim. Otherwise use PROPOSED, NOT_VERIFIED, NOT_RUN, PARTIALLY_VERIFIED, or BLOCKED as appropriate.
+## 3. Landasan filosofis dan sumber
 
-## 4. Repository boundaries
+### 3.1 LYCEUM
+Nama LYCEUM mengambil inspirasi dari tradisi intelektual sekolah Aristoteles di Athena. LYCEUM modern tidak mengklaim kesinambungan kelembagaan langsung dari sekolah historis tersebut.
 
-- This repository, `LYCEUM-IX-V2`, is the documentation and institutional blueprint home for LYCEUM.
-- The RENAISSANCE repository remains an independent engineering repository and is not to be edited, merged into, or treated as the implementation repository for LYCEUM under this policy.
-- The LYCEUM implementation repository is **NOT YET DESIGNATED** by this blueprint. A future designation requires an explicit Founder decision.
-- Keep friend-owned or collaborator-owned prototypes intact. Do not overwrite, recreate, or migrate them without explicit scope and approval.
+### 3.2 IX — LEGION
+IX adalah identitas simbolis LEGION terbaik sebagaimana ditetapkan Founder. Aquila/elang dapat digunakan sebagai bahasa visual kehormatan, kewaspadaan, kepemimpinan, dan ketangguhan. Tidak ada klaim keturunan, afiliasi, atau suksesi dari Legio IX Hispana maupun legion Romawi tertentu.
 
-## 5. Product and prototype boundaries
+### 3.3 FABER LUDENS
+FABER LUDENS merupakan sintesis konseptual LYCEUM:
+- **Homo Faber:** manusia sebagai pembuat/pencipta; salah satu rujukan filosofis pentingnya adalah Henri Bergson, *L'Évolution créatrice* (1907).
+- **Homo Ludens:** manusia sebagai makhluk bermain; rujukan utamanya Johan Huizinga, *Homo Ludens* (1938).
 
-The MVP 30 Hari / COME BACK STRONGER / Kelas Santai Pak Guru Aidan work is a focused use case associated with LYCEUM's Studio/content-production direction. It is not the entire LYCEUM ecosystem and does not establish a relationship with RENAISSANCE. Any prototype implementation must have its own explicit repository ownership, source-of-truth, and evidence register.
+Keduanya menjadi landasan bagi paradigma manusia yang belajar melalui eksplorasi, permainan intelektual, imajinasi, eksperimen, dan penciptaan karya. Jangan mengatribusikan istilah gabungan FABER LUDENS kepada Bergson atau Huizinga.
 
-## 6. Corporate relationship — Founder decision
+### 3.4 Inspirasi peradaban dan etika
+- **Cordoba/Córdoba:** inspirasi sejarah peradaban ilmu, manuskrip, perpustakaan, dan pertukaran intelektual lintas kebudayaan.
+- **Pajajaran Anyar di Lebak Cawene:** visi pembaruan yang berakar pada identitas Nusantara dan kearifan lokal; bukan klaim kesinambungan politik atau dinasti.
+- **Jaddidis-Safinah:** filosofi pembaruan, persiapan, pengurangan beban, dan keikhlasan yang merujuk pada nasihat kepada Abu Dzar sebagaimana dicatat dalam literatur nasihat, termasuk *Nashaihul 'Ibad*. Status autentisitas hadis harus tetap dibedakan dari keberadaan redaksi dalam literatur tersebut.
 
-The Founder has confirmed the organizational rule: **LEGIUM IX CORPORATION is the parent umbrella for every LYCEUM project and every entity within the LYCEUM ecosystem.** This includes LYCEUM initiatives, programs, divisions, products, and project entities created under its institutional scope. None of these should be represented as an unrelated standalone organization outside the LEGIUM IX umbrella.
+## 4. Arsitektur konseptual LYCEUM
 
-This organizational decision is distinct from legal incorporation. Unless and until registration and ownership records are verified, describe LEGIUM IX as the Founder-designated corporate umbrella / parent organization in the institutional design, not as a legally registered company with proven shareholding.
+- **Home / Command Center:** orientasi, kendali pengalaman, dan akses lintas ruang.
+- **Learning:** pendidikan, literasi, riset, kurasi pengetahuan, dan pengembangan kapasitas.
+- **Faber Ludens:** eksplorasi, eksperimen, penciptaan, dan pengembangan gagasan menjadi karya.
+- **Studio:** produksi kreatif, media, publikasi, dan karya audiovisual.
+- **AINUN CORE:** orkestrasi kecerdasan dan koordinasi agen/proses.
 
-RENAISSANCE remains outside this structure: it is not a LYCEUM project and is not included under LEGIUM IX by this decision.
+Seluruh ruang tersebut merupakan bagian dari satu ekosistem RENAISSANCE. Cordoba berfungsi sebagai inspirasi peradaban, bukan pengganti nama ruang Learning yang telah ditetapkan.
 
-## 7. Change control
+## 5. Batas repository dan bukti implementasi
 
-Any future change to these identity boundaries must be recorded as an explicit Founder decision and reconciled across README, collaborator guide, institutional profile, product/architecture documents, visual design references, MVP documents, and verification register.
+- Repository **`wildanarwani8-oss/LYCEUM-IX-V2`** adalah rumah blueprint, identitas, keputusan, visual, dan roadmap LYCEUM.
+- Repository **`wildanarwani8-oss/RENAISSANCE`** adalah repository rekayasa perangkat lunak tersendiri. Pemisahan teknis ini tidak membatalkan atau mengubah RENAISSANCE sebagai identitas filosofis pemersatu LYCEUM.
+- Bukti source code, pengujian, deployment, database, infrastruktur, dan keamanan dari repository teknis RENAISSANCE tidak boleh diklaim sebagai bukti implementasi LYCEUM.
+- Repository implementasi LYCEUM tetap **NOT YET DESIGNATED** sampai ada keputusan Founder yang eksplisit.
+- Prototipe kolaborator harus tetap utuh; jangan menyalin, menimpa, memigrasikan, atau mengubahnya tanpa ruang lingkup dan persetujuan yang sesuai.
 
-**Core rule:** all LYCEUM projects and entities sit under the LEGIUM IX CORPORATION organizational umbrella; RENAISSANCE remains an independent external project. Organizational affiliation does not transfer implementation evidence between repositories.
+## 6. Portofolio proyek dan program
+
+MVP 30 Hari / COME BACK STRONGER / Kelas Santai Pak Guru Aidan merupakan use case awal yang terkait dengan arah Studio dan Content Studio LYCEUM. Proyek tersebut bukan keseluruhan ekosistem. ARUNIKA adalah starter/inisiatif validasi, bukan LYCEUM Core.
+
+## 7. Evidence firewall
+
+Status klaim harus menggunakan VERIFIED, PARTIALLY_VERIFIED, PROPOSED, NOT_VERIFIED, NOT_RUN, atau BLOCKED/HOLD. Blueprint konseptual tidak membuktikan bahwa fitur, agen, unit, layanan, atau bangunan telah beroperasi. Bukti harus berasal dari repository, runtime, aset, atau dokumen yang secara eksplisit ditetapkan untuk LYCEUM.
+
+## 8. Change control
+
+Perubahan terhadap identitas kanonis, makna IX, landasan FABER LUDENS, atau kedudukan RENAISSANCE harus dicatat sebagai keputusan Founder & Supreme Chairman dan direkonsiliasi ke README, abstrak institusi, register filosofi, blueprint visual, panduan kolaborator, serta dokumen produk terkait.
+
+**Core rule:** RENAISSANCE adalah keseluruhan sintesis dan semangat pemersatu LYCEUM; repository teknis bernama RENAISSANCE tetap dipisahkan sebagai sumber implementasi tersendiri sampai ditetapkan lain secara eksplisit.
