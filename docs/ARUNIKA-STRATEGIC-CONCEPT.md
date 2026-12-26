@@ -33,7 +33,7 @@ ARUNIKA is not a replacement for LYCEUM, not a separate engineering runtime, and
 - Product, architecture, strategy, and collaboration documentation: [LYCEUM-IX-V2](https://github.com/wildanarwani8-oss/LYCEUM-IX-V2).
 - LYCEUM implementation ownership and repository destination: **NOT YET DESIGNATED** in this blueprint. Do not assume another project's repository is the implementation home.
 
-The ARUNIKA concept belongs in the LYCEUM blueprint repository. Engineering work remains in the engineering repository and follows its own approval and verification process.
+The ARUNIKA concept belongs in the LYCEUM blueprint repository. Any RENAISSANCE engineering work remains solely within that independent project's repository and approval process; it is not implementation work for LYCEUM.
 
 ## 3. Conceptual capability pillars: MIA, LIA, and VIA
 
