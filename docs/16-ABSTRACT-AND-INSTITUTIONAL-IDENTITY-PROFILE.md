@@ -143,8 +143,8 @@ Hal-hal berikut tetap memerlukan verifikasi dan dokumentasi terpisah:
 |---|---|
 | LEGIUM IX CORPORATION ditetapkan sebagai payung induk LYCEUM oleh Founder | **VERIFIED — keputusan Founder dalam riwayat proyek** |
 | Seluruh proyek dan entitas LYCEUM berada di bawah LEGIUM IX | **VERIFIED — aturan identitas yang ditetapkan Founder** |
-| RENAISSANCE independen dan terpisah dari LYCEUM/LEGIUM IX | **VERIFIED — batas identitas yang ditetapkan Founder** |
-| Komposisi konseptual 16 Living Agents | **PROPOSED / DESIGN BASELINE** |
+| RENAISSANCE merupakan identitas pemersatu seluruh LYCEUM | **FOUNDER-DEFINED IDENTITY — keputusan Founder** |
+| Komposisi konseptual 17 Living Agents | **PROPOSED / DESIGN BASELINE** |
 | Seluruh agen telah diimplementasikan dan lulus evaluasi | **NOT_VERIFIED** |
 | LEGIUM IX CORPORATION telah terdaftar sebagai badan hukum | **NOT_VERIFIED** |
 | Semua unit LYCEUM telah beroperasi | **NOT_VERIFIED** |
@@ -154,7 +154,7 @@ Hal-hal berikut tetap memerlukan verifikasi dan dokumentasi terpisah:
 
 ## 10. Pernyataan identitas resmi
 
-> **LEGIUM IX CORPORATION adalah payung induk organisasi bagi seluruh proyek, program, divisi, unit, dan entitas LYCEUM. LYCEUM | IX FABER LUDENS adalah ekosistem pengetahuan, riset, pendidikan, penciptaan, dan produksi pengetahuan yang berada di bawah naungan LEGIUM IX CORPORATION. RENAISSANCE merupakan proyek independen dan berada di luar struktur, afiliasi, serta batas implementasi LYCEUM dan LEGIUM IX CORPORATION.**
+> **LEGIUM IX CORPORATION adalah payung induk organisasi bagi seluruh proyek, program, divisi, unit, dan entitas LYCEUM. LYCEUM | IX FABER LUDENS — RENAISSANCE adalah ekosistem pengetahuan, riset, pendidikan, penciptaan, dan inovasi di bawah naungan LEGIUM IX CORPORATION. IX merepresentasikan identitas LEGION terbaik; FABER LUDENS adalah sintesis konseptual Homo Faber dan Homo Ludens; sedangkan RENAISSANCE merupakan keseluruhan sintesis dan semangat pemersatu seluruh unsur LYCEUM. Repository teknis bernama RENAISSANCE tetap dipisahkan sebagai jalur rekayasa dan sumber bukti implementasi tersendiri.**
 
 Pernyataan ini menjadi acuan konsistensi untuk blueprint, profil institusi, dokumen kolaborator, roadmap, dan dokumentasi proyek LYCEUM selanjutnya.
 
