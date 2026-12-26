@@ -18,12 +18,13 @@
 |---|---|---|---|
 | Lyceum of Aristotle | Aristotle returned to Athens in 335 BCE and established a school at a public exercise area dedicated to Apollo Lykeios; the name Lyceum derives from that place. The modern LYCEUM does not claim institutional succession. | VERIFIED REFERENCE | Stanford Encyclopedia of Philosophy, “Aristotle,” section 1. |
 | Cordova / Córdoba | Umayyad Córdoba was a major political and cultural center in tenth-century al-Andalus. Scholarly coverage documents its court, chronicles, literature, scientific activity, arts, and plural social contexts. LYCEUM uses Cordova as inspiration for knowledge exchange, not as a claim of historical continuation. | VERIFIED REFERENCE | Eduardo Manzano Moreno, *The Court of the Caliphate of al-Andalus* (Edinburgh University Press, 2023); Smithsonian Libraries, *A Companion to Late Antique and Medieval Islamic Cordoba* (2023). |
-| Homo Ludens | Johan Huizinga's *Homo Ludens: A Study of the Play-Element in Culture* is a documented work, first published in 1938; later English editions are catalogued by libraries and publishers. | VERIFIED REFERENCE | Huizinga, *Homo Ludens*; bibliographic records at Google Books and Wellcome Collection. |
-| Homo Faber | The concept has a documented philosophical history, including Henri Bergson's formulation in *Creative Evolution* (1911) and later philosophical scholarship. | VERIFIED REFERENCE | Don Ihde & Lambros Malafouris, “Homo faber Revisited,” *Philosophy & Technology* 32 (2019), DOI: 10.1007/s13347-018-0321-7. |
-| Faber Ludens | LYCEUM's phrase is a Founder-defined synthesis joining making/creating (Homo Faber) with play/exploration (Homo Ludens). It is not presented as a historical phrase coined by Huizinga, Bergson, or another named thinker. | INTERPRETIVE SYNTHESIS | Institutional interpretation; source concepts listed above. |
-| Pajajaran Anyar | A Founder-defined symbol of civilizational renewal. It is not a claim of political succession, dynastic continuity, or a verified historical institution under that exact contemporary meaning. | FOUNDER-DEFINED SYMBOL | Founder decision; any future historical claim requires separate Sundanese primary-source research. |
+| Homo Faber | Henri Bergson discusses the human as Homo faber in *L'Évolution créatrice* (1907; English translation *Creative Evolution*, 1911). The broader concept has a longer philosophical history and should not be treated as Bergson's exclusive invention. | VERIFIED REFERENCE | Bergson, *L'Évolution créatrice*; Ihde & Malafouris, “Homo faber Revisited” (2019), DOI: 10.1007/s13347-018-0321-7. |
+| Homo Ludens | Johan Huizinga's *Homo Ludens: A Study of the Play-Element in Culture* was first published in 1938. | VERIFIED REFERENCE | Huizinga, *Homo Ludens* (1938); bibliographic records at Google Books and Wellcome Collection. |
+| Faber Ludens | LYCEUM's phrase is a Founder-defined synthesis joining making/creating (Homo Faber) with play/exploration (Homo Ludens). The conceptual references include Bergson and Huizinga; neither is claimed to have coined the combined phrase. | INTERPRETIVE SYNTHESIS | Institutional interpretation; source concepts listed above. |
+| Pajajaran Anyar | A Founder-defined symbol of civilizational renewal rooted in Nusantara identity and local wisdom. It is not a claim of political succession, dynastic continuity, or a verified historical institution under that exact contemporary meaning. | FOUNDER-DEFINED SYMBOL | Founder decision; any future historical claim requires separate Sundanese primary-source research. |
+| RENAISSANCE (LYCEUM identity) | The comprehensive synthesis and unifying spirit of all LYCEUM elements, disciplines, inspirations, and practices. It is not a division or final stage. The separately named engineering repository remains a technical evidence boundary, not the definition of the LYCEUM identity. | FOUNDER-DEFINED INSTITUTIONAL IDENTITY | Founder decision; distinguish philosophical identity from repository-specific implementation evidence. |
 | Lebak Cawene | A Founder-defined symbol for a space of growth, renewal, ideas, and new generations. It is not presented as an established historical institution or quotation. | FOUNDER-DEFINED SYMBOL | Founder decision; historical/etymological claims require separate source work. |
-| IX / Aquila | Used as institutional visual symbolism. This register makes no claim that LYCEUM descends from, represents, or is affiliated with Legio IX Hispana or any Roman military unit. | FOUNDER-DEFINED SYMBOL | Visual identity decision; no lineage claim permitted without separate evidence. |
+| IX / LEGION / Aquila | IX is the Founder-defined symbolic identity of the best LEGION, expressing discipline, courage, honor, loyalty, solidarity, and resilience. Aquila/eagle is an institutional visual symbol. No descent from, affiliation with, or representation of Legio IX Hispana or any specific Roman military unit is asserted. | FOUNDER-DEFINED SYMBOL | Institutional identity decision; no historical lineage claim. |
 
 ## 3. Scriptural and religious-text references
 
@@ -50,7 +51,7 @@ The saying commonly rendered “Whoever seeks the world should pursue knowledge;
 
 ### 3.3 “Jaddid al-safīnah fa-inna al-baḥra ʿamīq…”
 
-The wording “يا أبا ذر جدد السفينة فإن البحر عميق…” is recorded in al-Daylami's *Musnad al-Firdaws* under the report indexed as no. 8368 (vol. 5, p. 339) and is repeated in later devotional/admonitory literature. The available references are not, by themselves, a complete critical hadith assessment.
+The wording “يا أبا ذر جدد السفينة فإن البحر عميق…” is cited in the LYCEUM source tradition as a nasihat addressed to Abu Dharr and is recorded in later devotional/admonitory literature, including Syekh Nawawi al-Bantani's *Nashaihul 'Ibad*. A related textual occurrence is catalogued in al-Daylami's *Musnad al-Firdaws*, report 8368 (vol. 5, p. 339). These references establish reported textual circulation, not by themselves the report's Prophetic authenticity or a complete critical hadith assessment.
 
 **Permitted wording:** “A report/saying transmitted in sources including al-Daylami's *al-Firdaws*, attributed in those sources to a Prophetic address to Abu Dharr; authenticity requires specialist takhrij.”  
 **Not permitted:** presenting it as an established ṣaḥīḥ hadith or asserting a definitive author without further evidence.
@@ -98,6 +99,7 @@ A web snippet, social post, decorative quotation site, or unattributed image is 
 9. Islamweb, fatwa 336292 on the saying attributed to al-Shafi'i: https://islamweb.net/ar/fatwa/print.php?id=336292
 10. Muqbil al-Wadi'i, fatwa 1388 on whether the saying is a hadith: https://www.muqbel.net/fatwa.php?fatwa_id=1388
 11. al-Daylami, *Musnad al-Firdaws*, vol. 5, p. 339, report 8368 (searchable catalogue transcription): https://scribetools.com/en/library/hadith/%D9%85%D8%B3%D9%86%D8%AF-%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/fmk5-b0a90193/text/0017
+12. Syekh Nawawi al-Bantani, *Nashaihul 'Ibad* — devotional/admonitory literature cited for the Abu Dharr nasihat; exact edition/page and critical takhrij should be appended when verified.
 
 ---
 
