@@ -62,7 +62,7 @@ Exact HEX values, typography, spacing units, and responsive breakpoints are **PR
 │ YOUR SPACES                     │
 │ [ Cordova                   > ] │
 │ [ Faber Ludens              > ] │
-│ [ Studio & Virtual Classroom> ] │
+│ [ Studio                    > ] │
 ├────────────────────────────────┤
 │ AINUN WORKFLOW                  │
 │ 2 tasks · 1 needs review        │
@@ -86,6 +86,7 @@ Exact HEX values, typography, spacing units, and responsive breakpoints are **PR
 ├────────────────────────────────┤
 │ Preview                         │
 │ [Visual] [Audio] [Captions]     │
+│ [Virtual Classroom feature]     │
 ├────────────────────────────────┤
 │ [Save draft]      [Review next] │
 └────────────────────────────────┘
