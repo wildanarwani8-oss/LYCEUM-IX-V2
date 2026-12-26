@@ -1,15 +1,15 @@
 # Institutional Governance & Living Agents
-## Consolidated Record — LG-02 sampai LG-04G
+## Consolidated Record — LG-02 sampai LG-04G, LG-08, dan referensi LG-08C
 
 **Organisasi/ekosistem:** LEGIUM IX CORPORATION → LYCEUM | IX FABER LUDENS  
 **Repository blueprint:** wildanarwani8-oss/LYCEUM-IX-V2  
 **Proyek perangkat lunak independen (referensi terpisah):** wildanarwani8-oss/RENAISSANCE  
 **Repository implementasi LYCEUM:** NOT YET DESIGNATED  
-**Cakupan:** LG-02, LG-03, LG-04, LG-04A, LG-04B, LG-04C, LG-04D, LG-04E, LG-04F, LG-04G, LG-08  
+**Cakupan:** LG-02, LG-03, LG-04, LG-04A, LG-04B, LG-04C, LG-04D, LG-04E, LG-04F, LG-04G, LG-08. Rincian visual dan arsitektur LG-08C berada di dokumen 18.  
 **Tanggal konsolidasi:** 26 Desember 2026  
 **Status:** CONSOLIDATED WORKING RECORD — bukan ratifikasi final seluruh usulan.
 
-> Dokumen ini menyatukan keputusan, mandat, struktur, batas bukti, dan rancangan evaluasi LG-02 sampai LG-04G. Dokumen ini tidak menyatakan bahwa seluruh jabatan, badan hukum, atau 16 agen sudah aktif secara operasional.
+> Dokumen ini menyatukan keputusan, mandat, struktur, batas bukti, dan rancangan evaluasi LG-02 sampai LG-04G serta hasil roster LG-08. Rincian Character Bible, identitas visual, arsitektur akademi, dan audit aset LG-08C dirujuk ke dokumen 18. Dokumen ini tidak menyatakan bahwa seluruh jabatan, badan hukum, atau 17 entitas sudah aktif secara operasional.
 
 ---
 
