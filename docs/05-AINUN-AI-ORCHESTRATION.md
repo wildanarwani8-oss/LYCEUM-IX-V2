@@ -4,16 +4,11 @@
 
 AINUN is the LYCEUM orchestration layer. It receives objectives, coordinates approved agents/tools, tracks run state, and returns results. It is not the CEO, does not own product data, and cannot grant itself additional privileges.
 
-## 2. Implemented foundation (RENAISSANCE evidence)
+## 2. LYCEUM implementation status
 
-The RENAISSANCE architecture record documents:
-- Provider-neutral task/run contracts with stable IDs and lifecycle states.
-- Provider-neutral `AgentRuntime` contract.
-- Explicit capability grants scoped to agent, tool, action, resource, and expiry.
-- Fail-closed authorization gate.
-- Elevated-risk actions require trusted CEO approval bound to the exact run, agent, tool, action, resource, and request ID.
+The items in this document are **PROPOSED architecture and governance requirements**, not proof of a working runtime. No code, provider, agent worker, persistent approval/audit store, or production integration is VERIFIED here solely by reference to another project's repository. Any prior implementation evidence from RENAISSANCE belongs to that independent project and must not be attributed to LYCEUM.
 
-**Not yet connected:** live model/provider, agent execution adapter, persistent approval/audit store, background worker, autonomous shell/repository/deployment/payment access.
+LYCEUM acceptance evidence must come from LYCEUM-owned source, tests, configuration, and operational checks. Until such evidence is inspected, AINUN runtime capabilities remain **PROPOSED / NOT_VERIFIED**.
 
 ## 3. Proposed execution sequence
 
