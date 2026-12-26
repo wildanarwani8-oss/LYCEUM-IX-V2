@@ -3,7 +3,8 @@
 
 **Organisasi/ekosistem:** LYCEUM | IX FABER LUDENS  
 **Repository blueprint:** wildanarwani8-oss/LYCEUM-IX-V2  
-**Repository engineering:** wildanarwani8-oss/RENAISSANCE  
+**Proyek perangkat lunak independen (referensi terpisah):** wildanarwani8-oss/RENAISSANCE  
+**Repository implementasi LYCEUM:** NOT YET DESIGNATED  
 **Cakupan:** LG-02, LG-03, LG-04, LG-04A, LG-04B, LG-04C, LG-04D, LG-04E, LG-04F, LG-04G  
 **Tanggal konsolidasi:** 26 Desember 2026  
 **Status:** CONSOLIDATED WORKING RECORD — bukan ratifikasi final seluruh usulan.
