@@ -28,7 +28,7 @@ flowchart TB
 
 1. **Experience:** Android primary surface; Web companion/preview.
 2. **Application:** navigation, view models/controllers, workflow state.
-3. **Domain modules:** learning, creative workspace, studio, identity, content.
+3. **Domain modules:** Cordova, creative workspace, Studio, identity, content.
 4. **Shared contracts:** API envelopes, domain events, module interfaces.
 5. **Orchestration:** AINUN task/run lifecycle and scoped tool authorization.
 6. **Data:** module-owned repositories, local stores, PostgreSQL server persistence.
