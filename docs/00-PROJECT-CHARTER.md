@@ -2,7 +2,7 @@
 
 ## 1. North star
 
-LYCEUM | IX FABER LUDENS RENAISSANCE is an integrated ecosystem for learning, making, publishing, and coordinating intelligent workflows. It should help an individual begin locally, grow into collaborative learning/creative spaces, and add institutional or commercial capabilities without fragmenting the core.
+LYCEUM | IX FABER LUDENS is an independent knowledge-and-creation ecosystem for research, education, creativity, publishing, and governed AI assistance. It should help individuals and collaborators explore knowledge, create useful work, and develop sustainable initiatives without fragmenting its institutional identity.
 
 ## 2. Outcomes
 
@@ -14,7 +14,7 @@ LYCEUM | IX FABER LUDENS RENAISSANCE is an integrated ecosystem for learning, ma
 
 ## 3. MVP definition
 
-**MVP 30 hari is the first integrated prototype of the wider LYCEUM | RENAISSANCE ecosystem.** Thirty days is the maximum planning envelope, not a reason to wait until day 30. The first usable result should be pursued earlier.
+**MVP 30 hari is a focused early prototype/use case within the LYCEUM | IX FABER LUDENS initiative.** It validates a practical content-production workflow; it is not a separate institutional identity and does not depend on or establish a relationship with the independent RENAISSANCE software project. Thirty days is the maximum planning envelope, not a reason to wait until day 30.
 
 The Content Studio / **Kelas Santai Pak Guru Aidan** is an initial revenue-oriented module inside the ecosystem. It is not a separate standalone product and does not replace the wider architecture.
 
