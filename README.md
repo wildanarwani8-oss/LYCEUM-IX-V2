@@ -41,6 +41,7 @@ LYCEUM | IX FABER LUDENS adalah ekosistem pengetahuan, pendidikan, penelitian, k
 17. [LG07-01 — Philosophy & Source Provenance Register](docs/17-PHILOSOPHY-AND-SOURCE-PROVENANCE-REGISTER.md)
 18. [Identity Separation & Repository Boundaries](docs/15-IDENTITY-SEPARATION-AND-REPOSITORY-BOUNDARIES.md)
 19. [LG-08C — Character, Visual Identity & Architectural Master Blueprint](docs/18-LG-08C-VISUAL-AND-ARCHITECTURAL-MASTER-BLUEPRINT.md)
+20. [LP-01 — LYCEUM New Year 2027 Poster Production Specification](docs/19-LYCEUM-NEW-YEAR-2027-POSTER-PRODUCTION-SPECIFICATION.md)
 
 ## Status vocabulary
 
