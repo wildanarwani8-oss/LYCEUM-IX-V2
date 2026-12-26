@@ -14,6 +14,7 @@ LYCEUM adalah ekosistem digital terpadu untuk belajar, berkarya, memproduksi pen
 
 | Jika ingin memahami… | Mulai dari |
 |---|---|
+| Ringkasan institusi, Founder, LEGIUM IX, 16 Living Agents, dan checkpoint LG-02–LG-04G | [Institutional Governance & Living Agents](14-INSTITUTIONAL-GOVERNANCE-AND-LIVING-AGENTS.md) |
 | Visi, tujuan, batas proyek | [Project Charter](00-PROJECT-CHARTER.md) |
 | Produk, pengguna, dan pengalaman | [Product & Experience](01-PRODUCT-AND-EXPERIENCE.md) |
 | Warna, gaya, komponen, dan arah visual | [Visual Design System](02-VISUAL-DESIGN-SYSTEM.md) |
@@ -31,7 +32,7 @@ LYCEUM adalah ekosistem digital terpadu untuk belajar, berkarya, memproduksi pen
 
 Secara konseptual, alurnya adalah:
 
-1. **Experience Layer** — antarmuka untuk Home/Command Center, Learning, Faber Ludens, Studio, dan AINUN.
+1. **Experience Layer** — antarmuka untuk Home/Command Center, Cordova, Faber Ludens, Studio, dan AINUN.
 2. **Application & Module Layer** — modul pembelajaran, konten, identitas, workflow, dan pengelolaan artefak.
 3. **AINUN Orchestration** — menerima tujuan, memecahnya menjadi tugas, memilih kapabilitas yang diizinkan, meminta persetujuan bila diperlukan, lalu melaporkan hasil.
 4. **Production Engines** — riset dan naskah, audio/TTS, subtitle, komposisi visual/video, pemeriksaan mutu, dan ekspor.
@@ -44,7 +45,7 @@ Diagram dan kontrak rinci berada di dokumen arsitektur, spesifikasi engine, orke
 Arah visual blueprint menggunakan **Midnight Blue + Imperial Gold** dengan nuansa Cosmic Renaissance. Area pengalaman utamanya mencakup:
 
 - Home / Imperial Command Center
-- Learning / Digital Academy
+- Cordova / Knowledge & Civilization
 - Faber Ludens
 - Studio / Content Production
 - AINUN / AI Orchestration Center
