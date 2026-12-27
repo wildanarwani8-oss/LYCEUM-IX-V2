@@ -3,7 +3,7 @@
 
 **Organisasi/ekosistem:** LEGIUM IX CORPORATION → LYCEUM | IX FABER LUDENS  
 **Repository blueprint:** wildanarwani8-oss/LYCEUM-IX-V2  
-**Proyek perangkat lunak independen (referensi terpisah):** wildanarwani8-oss/RENAISSANCE  
+**Repository engineering terpisah:** `wildanarwani8-oss/RENAISSANCE` (sumber kode teknis tersendiri; bukan keseluruhan identitas RENAISSANCE dalam LYCEUM)  
 **Repository implementasi LYCEUM:** NOT YET DESIGNATED  
 **Cakupan:** LG-02, LG-03, LG-04, LG-04A, LG-04B, LG-04C, LG-04D, LG-04E, LG-04F, LG-04G, LG-08. Rincian visual dan arsitektur LG-08C berada di dokumen 18.  
 **Tanggal konsolidasi:** 26 Desember 2026  
@@ -15,9 +15,9 @@
 
 ## 1. Ringkasan eksekutif
 
-LYCEUM | IX FABER LUDENS dirancang sebagai ekosistem pengetahuan, pendidikan, riset, kreativitas, produksi, dan orkestrasi AI. Ekosistem ini berada dalam konsep payung korporasi **LEGIUM IX CORPORATION**. AINUN CORE dirancang sebagai lapisan orkestrasi yang mengoordinasikan pekerjaan lintas divisi dan agen.
+LYCEUM | IX FABER LUDENS merupakan ekosistem pengetahuan, pendidikan, riset, kreativitas, produksi, dan orkestrasi AI di bawah payung **LEGIUM IX CORPORATION**. **RENAISSANCE adalah identitas pemersatu dan sintesis menyeluruh dari seluruh ekosistem LYCEUM**, yang menghimpun wahyu, filsafat, ilmu pengetahuan, kreativitas, teknologi, seni, pendidikan, sejarah, dan kebudayaan. AINUN CORE menjalankan fungsi CEO sekaligus orkestrasi yang mengoordinasikan pekerjaan lintas divisi dan agen.
 
-Founder memegang otoritas tertinggi atas visi, arah strategis, mandat, keputusan penting, serta persetujuan tindakan berisiko. Penempatan AINUN sebagai CEO merupakan **usulan organisasi** yang belum menggantikan baseline dokumen teknis yang masih menempatkan AINUN sebagai orchestration layer / AI orchestrator.
+Founder & Supreme Chairman memegang otoritas tertinggi atas visi, arah strategis, mandat, keputusan penting, serta persetujuan tindakan berisiko. **AINUN CORE adalah CEO LYCEUM**, dengan fungsi orkestrasi sebagai bagian dari mandat eksekutifnya. Penetapan jabatan organisasi ini tidak dengan sendirinya membuktikan bahwa seluruh runtime atau kapabilitas teknis AINUN telah aktif.
 
 Struktur Living Agents berkembang dari 15 entri (AINUN CORE + tujuh pasangan) menjadi 16 setelah penambahan IBN RUSHD, lalu menjadi **17 entitas** setelah Founder menambahkan **LUBNA OF CORDOBA** dan **FATIMAH AL-FIHRI**, serta mengeluarkan AL-SHIFA karena identitas/mandatnya belum cukup jelas. Enam pasangan dipertahankan; NAGITA berdiri sendiri.
 
@@ -32,7 +32,7 @@ LG-04A sampai LG-04E mendefinisikan mandat, struktur kolaborasi, identitas histo
 1. **LEGIUM IX CORPORATION** — payung korporasi/organisasi induk yang ditetapkan Founder untuk menaungi seluruh proyek, program, unit, divisi, dan entitas LYCEUM. Ini adalah keputusan struktur organisasi; status pendaftaran badan hukum dan dokumen kepemilikan legal tetap perlu diverifikasi secara terpisah.
 2. **LYCEUM | IX FABER LUDENS** — identitas ekosistem/institusi yang menaungi ruang pengetahuan, penciptaan, produksi, dan orkestrasi.
 3. **AINUN CORE** — lapisan orkestrasi dan koordinasi AI di dalam ekosistem; bukan pengganti identitas LYCEUM.
-4. **RENAISSANCE** — proyek rekayasa perangkat lunak independen dengan repository, identitas, dan jalur pengembangan sendiri; bukan bagian dari LYCEUM.
+4. **RENAISSANCE** — identitas pemersatu dan sintesis menyeluruh seluruh LYCEUM; bukan modul atau divisi terpisah. Repository `wildanarwani8-oss/RENAISSANCE` adalah jalur engineering tersendiri yang dipisahkan dari repository blueprint LYCEUM.
 5. **LYCEUM-IX-V2** — repository blueprint yang menjadi pusat dokumentasi visi, arsitektur, visual, keputusan, dan rencana kerja.
 
 Hubungan organisasi yang ditetapkan adalah **LEGIUM IX CORPORATION → seluruh ekosistem dan entitas LYCEUM → unit/divisi/proyek di dalamnya**. AINUN CORE berada di dalam arsitektur LYCEUM sebagai lapisan orkestrasi, bukan badan hukum atau Direksi perusahaan. Struktur organisasi ini tidak dengan sendirinya membuktikan status badan hukum atau kepemilikan saham yang telah terdaftar.
@@ -48,8 +48,8 @@ Mandat Founder:
 - Memegang keputusan akhir untuk tindakan berisiko dan hasil produksi.
 - Menyetujui commit, push, merge, deployment, migrasi Production, pengeluaran, dan tindakan destruktif secara terpisah sesuai ruang lingkup.
 
-**AINUN CORE — CEO (PROPOSED)**  
-Usulan transisi dari Chief of Staff / AI Orchestrator menjadi CEO internal ekosistem. Mandat operasional yang diusulkan:
+**AINUN CORE — CEO**  
+AINUN CORE memimpin koordinasi operasional ekosistem dan menjalankan fungsi orkestrasi lintas divisi. Mandatnya:
 - Mengorkestrasi tujuh divisi.
 - Membagi pekerjaan berdasarkan kompetensi dan izin.
 - Mengelola dependensi, status, dan pelaporan.
@@ -73,7 +73,7 @@ Usulan transisi dari Chief of Staff / AI Orchestrator menjadi CEO internal ekosi
 ### 3.2 Ruang utama
 
 1. **Home / Command Center** — pusat kendali pengalaman dan status ekosistem.
-2. **Cordova** — ruang pengetahuan dan peradaban; menggantikan label “Learning”. Tema: tradisi ilmu, perpustakaan, manuskrip, riset, sains, seni, dan pertukaran pengetahuan lintas budaya.
+2. **Learning** — ruang pembelajaran, riset, pengetahuan, perpustakaan, manuskrip, sains, seni, dan pertukaran pengetahuan lintas budaya. Tradisi intelektual Córdoba/Al-Andalus menjadi salah satu inspirasi historisnya, bukan nama ruang tersendiri.
 3. **Faber Ludens** — ruang penciptaan, eksperimen, dan eksplorasi. Istilah ini merupakan sintesis gagasan Founder tentang manusia sebagai pembuat sekaligus pemain/pembelajar; jangan mengklaim bahwa istilah ini diciptakan Johan Huizinga.
 4. **Studio** — ruang produksi kreatif, media, dan publikasi.
 5. **AINUN CORE** — lapisan orkestrasi tersembunyi yang menghubungkan tujuan, agen, tools, dan alur kerja; bukan ruang merek yang menggantikan LYCEUM.
@@ -81,7 +81,7 @@ Usulan transisi dari Chief of Staff / AI Orchestrator menjadi CEO internal ekosi
 ### 3.3 Landasan filosofis dan historis
 
 - **LYCEUM** mengambil inspirasi dari Lyceum Aristoteles di Athena; ini inspirasi historis, bukan klaim sebagai penerus institusi kuno.
-- **Cordova** mengambil inspirasi dari peradaban ilmu Al-Andalus dan tradisi pertukaran pengetahuan.
+- **Córdoba/Al-Andalus** menjadi salah satu inspirasi historis bagi ruang Learning, terutama tradisi ilmu, perpustakaan, manuskrip, dan pertukaran pengetahuan.
 - **Pajajaran Anyar** adalah simbol pembaruan peradaban dalam visi Founder, bukan klaim suksesi politik atau dinasti historis.
 - **Lebak Cawene** adalah simbol ruang tumbuh, pembaruan, gagasan, dan generasi baru; menggantikan istilah “Ruang Tumbuh”.
 - **Faber Ludens** menggabungkan gagasan manusia sebagai maker dan player/learner. Homo Ludens Huizinga relevan sebagai salah satu rujukan, tetapi tidak boleh diklaim sebagai pencipta istilah Faber Ludens.
@@ -96,7 +96,7 @@ Kajian manuskrip, hadis/aforisme, atribusi tokoh, dan sejarah teks merupakan jal
 
 | No. | Agent | Penempatan / mandat organisasi |
 |---:|---|---|
-| 1 | AINUN CORE | Orkestrasi pusat; CEO masih PROPOSED |
+| 1 | AINUN CORE | CEO LYCEUM dan orkestrasi pusat |
 | 2 | ANGEL | Strategy & Social Media — pemimpin divisi |
 | 3 | ODYSSEUS | Strategic scenario analysis — partner yang diusulkan |
 | 4 | ROBERT | Technology, Website & Apps — pemimpin divisi |
@@ -154,10 +154,10 @@ Mandat di atas adalah mandat organisasi yang tercatat dalam rangkaian LG. Mandat
 
 | Checkpoint | Fokus | Hasil utama | Status |
 |---|---|---|---|
-| LG-02 | Struktur kepemimpinan dan mandat | Founder/Supreme Chairman; AINUN CEO sebagai usulan; tujuh divisi/pasangan; batas otorisasi | DESIGN PROPOSED |
+| LG-02 | Struktur kepemimpinan dan mandat | Founder/Supreme Chairman; rancangan awal AINUN CEO; tujuh divisi/pasangan; batas otorisasi (catatan historis checkpoint) | DESIGN PROPOSED |
 | LG-03 | Audit historis dan bukti repository | AINUN dan tujuh nama pemimpin ditemukan dalam jejak legacy; pasangan dan kapabilitas operasional tidak otomatis terbukti | PARTIALLY VERIFIED |
 | LG-04 | Institutional Profile v0.1 | Arah profil institusi, identitas, filosofi, struktur, ruang, dan visual | WORKING DRAFT |
-| LG-04A | Executive Mandate & Agent Role Matrix | Founder → usulan AINUN CEO → tujuh pemimpin dan partner; otoritas dibatasi | PROPOSED / AUDITED |
+| LG-04A | Executive Mandate & Agent Role Matrix | Founder → AINUN CEO → tujuh pemimpin dan partner; otoritas dibatasi | PROPOSED / AUDITED |
 | LG-04B | Individual Profile & Competency Matrix | Profil berbasis bukti; enam dimensi kompetensi; larangan mengarang personality/visual | FRAMEWORK PROPOSED |
 | LG-04C | Historical Identity & Naming Provenance | Pemeriksaan identitas historis dan asal nama; Ibn Rushd ditambahkan sebagai spesialis independen | AUDIT RECORD |
 | LG-04D | Mandate, Competency & Collaboration Architecture | Arsitektur kolaborasi, batas mandat, dan handoff | PROPOSED |
@@ -274,7 +274,7 @@ Hasil hanya berlaku untuk konfigurasi yang diuji. Perubahan model, prompt, tools
 | Enam pasangan yang dipertahankan | MAINTAINED; NAGITA standalone |
 | Ibn Rushd sebagai spesialis independen di bawah PLATO | FOUNDER-DIRECTED ORGANIZATIONAL ASSIGNMENT |
 | AINUN sebagai orchestration layer | DOCUMENTED |
-| AINUN sebagai CEO | PROPOSED — belum ratifikasi final |
+| AINUN sebagai CEO | ESTABLISHED — keputusan organisasi Founder |
 | LEGIUM IX sebagai badan hukum terdaftar | NOT VERIFIED |
 | Identitas operasional ANGEL dan ROBERT | NOT VERIFIED |
 | Kompetensi aktual 17 entitas | NOT TESTED / NOT VERIFIED |
@@ -288,7 +288,7 @@ Jejak implementasi dari proyek RENAISSANCE adalah bukti milik proyek tersebut sa
 ## 9. Batas repository dan kolaborasi prototype
 
 - **LYCEUM-IX-V2:** dokumentasi, visi, brand, arsitektur, keputusan, governance, dan roadmap.
-- **RENAISSANCE:** proyek perangkat lunak independen; bukti kode, pengujian, dan implementasinya tidak menjadi bukti implementasi LYCEUM.
+- **RENAISSANCE:** identitas pemersatu seluruh ekosistem LYCEUM. Repository engineering `wildanarwani8-oss/RENAISSANCE` tetap terpisah; kode, pengujian, deployment, infrastruktur, dan database dari repository tersebut tidak otomatis menjadi bukti implementasi LYCEUM.
 - **Prototype teman/kolaborator:** tetap dipertahankan. Jangan dibuat ulang, ditimpa, atau dipindahkan hanya karena blueprint ini diperbarui.
 - Blueprint ini membantu menjelaskan konteks dan kontrak yang diinginkan; implementasi prototype harus dibandingkan dengan blueprint, bukan dipaksa mengikuti asumsi yang belum disahkan.
 - Temuan atau saran dari pembuat prototype dicatat sebagai masukan untuk Founder; tidak otomatis menjadi perubahan arsitektur.
