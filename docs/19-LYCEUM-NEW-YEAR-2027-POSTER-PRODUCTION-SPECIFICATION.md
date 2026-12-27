@@ -238,7 +238,7 @@ The exact HEX values and font files in document 02 remain proposals unless verif
 6. Check all 21 participants, labels, hijabs, likenesses, pose integration, lighting, and spelling.
 7. Export the 16:9 poster at the required resolution.
 
-**Routine production does not require a full blueprint audit or a new approval checkpoint.** Escalate only a genuine contradiction, missing essential source for a locked identity/logo, or a proposed change to a CEO-locked decision.
+**Routine production does not require a full blueprint audit or a new approval checkpoint.** Escalate only a genuine contradiction, missing essential source for a locked identity/logo, or a proposed change to a Founder-locked decision.
 
 ## 12. Status and relationship to the master blueprint
 
