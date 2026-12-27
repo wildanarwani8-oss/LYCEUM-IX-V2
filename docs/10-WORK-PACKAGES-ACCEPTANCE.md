@@ -11,7 +11,7 @@
 | WP-05 | Audio/TTS + subtitles | Reproducible audio and caption assets | Real runtime test |
 | WP-06 | Composer/export | Timeline preview and real media export | Independent playback verification |
 | WP-07 | Persistence/recovery | Save/reopen, versioning, restore/conflict behavior | Data integrity tests |
-| WP-08 | Pilot readiness | Usability, accessibility, release notes, pilot package | CEO acceptance |
+| WP-08 | Pilot readiness | Usability, accessibility, release notes, pilot package | Founder acceptance, informed by AINUN CEO's operational recommendation |
 
 ## 2. Definition of ready
 
@@ -19,7 +19,7 @@
 - Dependencies and risk are known.
 - Acceptance criteria are testable.
 - Data/security implications are reviewed.
-- Required CEO approval is obtained for consequential actions.
+- Required Founder approval is obtained for institutional, reserved, or consequential scope decisions; AINUN CEO approval applies to executive actions within the delegated mandate.
 
 ## 3. Definition of done
 
@@ -43,4 +43,4 @@
 
 ## 5. Governance gates
 
-No commit/push/merge/deploy/production migration without explicit CEO authorization. A work package authorization must specify repository, branch/environment, permitted files/actions, forbidden actions, and verification expected.
+No commit/push/merge/deploy/production migration without explicit Founder authorization or a separately documented delegation covering the exact action. A work package authorization must specify repository, branch/environment, permitted files/actions, forbidden actions, and verification expected.
