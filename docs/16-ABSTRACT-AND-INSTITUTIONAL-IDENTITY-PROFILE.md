@@ -4,7 +4,7 @@
 **Status dokumen:** Institutional identity draft  
 **Checkpoint:** LG-05  
 **Repository:** `wildanarwani8-oss/LYCEUM-IX-V2`  
-**Branch:** `docs/lyceum-renaissance-identity-separation`  
+**Branch:** `docs/renaissance-faber-legion-identity-alignment`  
 **Classification:** Dokumen konseptual dan tata identitas; bukan bukti pendirian badan hukum atau operasional yang telah diverifikasi.
 
 ---
@@ -13,7 +13,7 @@
 
 **LEGIUM IX CORPORATION** ditetapkan sebagai payung organisasi induk bagi seluruh proyek, program, divisi, unit, dan entitas dalam ekosistem **LYCEUM | IX FABER LUDENS**. LYCEUM merupakan ekosistem pembelajaran, penelitian, penciptaan, kolaborasi, dan inovasi multidisipliner. Identitasnya terdiri atas empat unsur: LYCEUM sebagai ekosistem; IX sebagai identitas simbolis LEGION terbaik yang membawa nilai disiplin, keberanian, kehormatan, loyalitas, solidaritas, dan ketangguhan; FABER LUDENS sebagai sintesis konseptual Homo Faber dan Homo Ludens dengan rujukan Henri Bergson serta Johan Huizinga; dan RENAISSANCE sebagai keseluruhan sintesis serta semangat pemersatu seluruh unsur platform. RENAISSANCE bukan divisi atau tahapan akhir, melainkan identitas yang menghimpun wahyu, filsafat, ilmu pengetahuan, teknologi, seni, pendidikan, sejarah, kebudayaan, kreativitas, dan kehidupan sosial ke dalam satu ekosistem yang terus berkembang. Inspirasi LYCEUM mencakup tradisi Aristoteles, peradaban ilmu Cordoba, visi Pajajaran Anyar di Lebak Cawene, serta etika pembaruan Jaddidis-Safinah. Ruang konseptualnya mencakup Home/Command Center, Learning, Faber Ludens, Studio, dan AINUN CORE sebagai CEO sekaligus lapisan orkestrasi kecerdasan. ARUNIKA dan MVP COME BACK STRONGER ditempatkan sebagai inisiatif di dalam LYCEUM. Repository teknis bernama RENAISSANCE tetap dipisahkan sebagai proyek rekayasa tersendiri; pemisahan repository ini tidak mengubah kedudukan RENAISSANCE sebagai identitas filosofis LYCEUM dan tidak memindahkan bukti implementasi antar-repository. Dokumen ini merupakan rancangan identitas dan tata kelola konseptual; status badan hukum dan kesiapan operasional memerlukan bukti tersendiri.
 
-**Kata kunci:** LEGIUM IX CORPORATION; LYCEUM; IX FABER LUDENS; ekosistem pengetahuan; tata kelola organisasi; AINUN CORE; Cordova; Faber Ludens.
+**Kata kunci:** LEGIUM IX CORPORATION; LYCEUM; IX FABER LUDENS; ekosistem pengetahuan; tata kelola organisasi; AINUN CORE; Córdoba; Faber Ludens.
 
 ---
 
