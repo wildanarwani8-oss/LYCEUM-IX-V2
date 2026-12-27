@@ -4,7 +4,7 @@
 
 Scope: this repository, `wildanarwani8-oss/LYCEUM-IX-V2`, and the documentation available within it. This is a conceptual blueprint repository; it does not contain evidence sufficient to claim that the proposed LYCEUM application, engines, database, AI runtime, or deployment are implemented.
 
-Evidence from the independent `wildanarwani8-oss/RENAISSANCE` project is excluded from LYCEUM verification. It may be studied separately, but cannot establish LYCEUM implementation status.
+**RENAISSANCE is LYCEUM's comprehensive synthesis and unifying identity**, integrating the ecosystem's disciplines, spaces, programs, and practices. The separately named `wildanarwani8-oss/RENAISSANCE` engineering repository is a distinct technical project: its code, tests, deployments, and operational evidence are excluded from LYCEUM verification and cannot establish LYCEUM implementation status.
 
 | Area | Current evidence | Status |
 |---|---|---|
@@ -12,7 +12,7 @@ Evidence from the independent `wildanarwani8-oss/RENAISSANCE` project is exclude
 | LYCEUM identity/security implementation | No LYCEUM-owned identity provider/session lifecycle evidence | NOT_VERIFIED |
 | LYCEUM data/API implementation | No LYCEUM-owned provisioned database/schema migration evidence | NOT_VERIFIED |
 | LYCEUM AINUN runtime | No LYCEUM-owned live model/provider/worker/approval store evidence | NOT_VERIFIED |
-| Cordova knowledge experience | Conceptual product specification only | PROPOSED |
+| Learning experience | Conceptual product specification only | PROPOSED |
 | Learning/research progress persistence | No LYCEUM-owned implementation evidence | NOT_VERIFIED |
 | Android Kotlin/Compose stack | Candidate product direction; no LYCEUM-owned client evidence inspected | PROPOSED / NOT VERIFIED |
 | Audio/TTS and subtitle engine | Reported in project context; fresh runtime proof absent here | NOT_VERIFIED in this audit |
@@ -44,5 +44,5 @@ Evidence from the independent `wildanarwani8-oss/RENAISSANCE` project is exclude
 - LYCEUM product, institutional, and architecture blueprint: this repository.
 - LYCEUM implementation evidence: must be linked only when a LYCEUM-owned implementation repository is explicitly identified and verified.
 - Independent projects, including RENAISSANCE, maintain separate source-of-truth repositories and evidence registers; their results are not LYCEUM evidence.
-- CEO approvals: explicit decision records.
+- Founder decisions on institutional identity, reserved matters, and consequential scope: explicit decision records. AINUN CEO executive decisions within the delegated mandate must also be recorded.
 - A statement in this blueprint does not supersede newer code, tests, or CEO decisions. Reconcile conflicts before implementation.
