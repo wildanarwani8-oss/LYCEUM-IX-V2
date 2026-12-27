@@ -108,6 +108,6 @@ These are structural wireframes, not final pixel-perfect screens.
 - Approved logo and usage variants.
 - Token sheet with exact color values and typography.
 - Component inventory with states.
-- Home / Command Center, Cordova, Faber Ludens, Studio, and AINUN screens.
+- Home / Command Center, Learning, Faber Ludens, Studio, and AINUN screens.
 - Responsive variants for Android and Web.
 - Exportable design reference and asset license/source register.
