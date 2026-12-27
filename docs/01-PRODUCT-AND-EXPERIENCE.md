@@ -6,13 +6,13 @@ LYCEUM | IX FABER LUDENS is the identity of this ecosystem. Its proposed experie
 
 | Space | Purpose | Candidate capabilities |
 |---|---|---|
-| Cordova / Knowledge & Civilization | Explore knowledge, learn, research, and preserve intellectual heritage | Knowledge collections, guided study, research notes, learning journeys |
+| Learning | Explore knowledge, learn, research, and preserve intellectual heritage | Knowledge collections, guided study, research notes, learning journeys |
 | Faber Ludens | Create, experiment, build | Creative projects, research, workflows, collaboration |
 | Studio | Produce and deliver creative media and educational content | Content Studio, script, audio, subtitles, video composition, publishing |
 
 **Virtual Classroom** is a feature/capability within Studio, not a separate top-level space or an alternative name for Studio. It may support live or asynchronous teaching, class sessions, participant interaction, and delivery of learning media when those capabilities are designed and verified.
 
-The initial revenue path, Kelas Santai Pak Guru Aidan, belongs within **Studio** and may connect to Cordova / Knowledge & Civilization.
+The initial revenue path, Kelas Santai Pak Guru Aidan, belongs within **Studio** and may connect to the broader Learning space.
 
 ## 2. Main user journey
 
@@ -20,7 +20,7 @@ The initial revenue path, Kelas Santai Pak Guru Aidan, belongs within **Studio**
 flowchart TD
   A[Open LYCEUM] --> B[Choose or resume a space]
   B --> C{User goal}
-  C -->|Explore knowledge| D[Cordova / Knowledge & Civilization]
+  C -->|Explore knowledge| D[Learning]
   C -->|Create| E[Faber Ludens]
   C -->|Produce| F[Studio]
   D --> G[Save progress when identity and storage are available]
@@ -43,10 +43,10 @@ flowchart TD
 ## 4. Screen inventory (proposed target)
 
 1. **Home / Command Center:** welcome, continue task, space shortcuts, system capability status.
-2. **Cordova / Knowledge & Civilization:** knowledge collections, study journeys, research notes, and progress.
+2. **Learning:** knowledge collections, study journeys, research notes, manuscripts, research, and progress.
 3. **Faber Ludens:** projects, idea/research workspace, task board, artifacts.
 4. **Studio:** project brief, script editor, voice/subtitle, timeline, preview, export; Virtual Classroom is a feature within this space.
-5. **AINUN activity:** task queue, agent run status, approvals awaiting CEO, execution history.
+5. **AINUN activity:** task queue, agent run status, approvals awaiting Founder decision where reserved authority applies, alongside delegated executive approvals, execution history.
 6. **Settings:** local data, backup/sync, accessibility, theme, privacy, account when enabled.
 
 ## 5. Interaction model
