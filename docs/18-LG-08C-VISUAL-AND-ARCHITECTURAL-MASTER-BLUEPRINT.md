@@ -7,7 +7,7 @@
 **Pemilik keputusan:** Founder & Supreme Chairman; CEO LYCEUM: AINUN CORE  
 **Jenis dokumen:** blueprint visual, arsitektur konseptual, tata kelola aset, dan audit kesiapan produksi
 
- > Dokumen ini mengonsolidasikan keputusan Founder dan keputusan CEO dalam mandat eksekutifnya, rekomendasi desain yang telah diterima secara konseptual, serta temuan audit aset. Dokumen ini bukan bukti bahwa seluruh aset final telah tersedia atau bahwa desain telah diproduksi. Status setiap hal dibedakan secara eksplisit.
+> Dokumen ini mengonsolidasikan keputusan Founder dan keputusan CEO dalam mandat eksekutifnya, rekomendasi desain yang telah diterima secara konseptual, serta temuan audit aset. Dokumen ini bukan bukti bahwa seluruh aset final telah tersedia atau bahwa desain telah diproduksi. Status setiap hal dibedakan secara eksplisit.
 
 ---
 
