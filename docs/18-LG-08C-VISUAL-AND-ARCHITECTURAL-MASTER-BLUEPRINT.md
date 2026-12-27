@@ -7,7 +7,7 @@
 **Pemilik keputusan:** Founder & Supreme Chairman; CEO LYCEUM: AINUN CORE  
 **Jenis dokumen:** blueprint visual, arsitektur konseptual, tata kelola aset, dan audit kesiapan produksi
 
-> Dokumen ini mengonsolidasikan keputusan CEO, rekomendasi desain yang telah diterima secara konseptual, serta temuan audit aset. Dokumen ini bukan bukti bahwa seluruh aset final telah tersedia atau bahwa desain telah diproduksi. Status setiap hal dibedakan secara eksplisit.
+ > Dokumen ini mengonsolidasikan keputusan Founder dan keputusan CEO dalam mandat eksekutifnya, rekomendasi desain yang telah diterima secara konseptual, serta temuan audit aset. Dokumen ini bukan bukti bahwa seluruh aset final telah tersedia atau bahwa desain telah diproduksi. Status setiap hal dibedakan secara eksplisit.
 
 ---
 
@@ -16,11 +16,12 @@
 Dokumen ini menjadi rujukan induk untuk identitas visual karakter, bahasa desain grafis, konsep arsitektur akademi, dan kesiapan aset visual LYCEUM.
 
 Urutan otoritas:
-1. Keputusan eksplisit CEO yang tercatat dalam dokumen ini.
-2. Aset master resmi yang telah disediakan dan disetujui CEO.
-3. Rekomendasi Anabel yang secara eksplisit telah diterima CEO — berlaku sebagai arah konseptual, bukan otomatis sebagai file master.
-4. Referensi historis/visual eksternal — hanya bahan pembanding, bukan aset resmi.
-5. Konsep lama atau kandidat yang bertentangan — tidak boleh mengalahkan keputusan terbaru.
+1. Keputusan eksplisit Founder & Supreme Chairman untuk identitas institusi, roster, keputusan visual yang dikunci Founder, dan hal-hal yang dicadangkan bagi Founder.
+2. Keputusan CEO yang dibuat dalam mandat eksekutif/operasional yang didelegasikan dan tidak bertentangan dengan keputusan Founder.
+3. Aset master resmi yang telah disediakan dan disetujui oleh otoritas yang berwenang; catatan persetujuan CEO yang sudah terjadi tetap dipertahankan sebagai riwayat persetujuan aset dalam mandatnya.
+4. Rekomendasi Anabel yang secara eksplisit telah diterima Founder atau CEO sesuai kewenangannya — berlaku sebagai arah konseptual, bukan otomatis sebagai file master.
+5. Referensi historis/visual eksternal — hanya bahan pembanding, bukan aset resmi.
+6. Konsep lama atau kandidat yang bertentangan — tidak boleh mengalahkan keputusan terbaru dari otoritas yang berwenang.
 
 **Batas penting:** persetujuan konsep tidak sama dengan persetujuan produksi aset, perubahan logo, perubahan repository, konstruksi fisik, atau implementasi teknis. Setiap perubahan di luar ruang lingkup yang disetujui harus diajukan terpisah.
 
@@ -98,7 +99,7 @@ Penempatan spesialis:
 - FATIMAH AL-FIHRI: di bawah SOCRATES; pengembangan institusi pendidikan dan keberlanjutan ekosistem pendidikan.
 - NAGITA: berdiri sendiri sebagai CFO / Finance & Commercial Revenue.
 
-AL-SHIFA dikeluarkan dari roster karena identitas/mandat belum cukup jelas. Jangan menambah atau mengurangi roster tanpa keputusan CEO.
+AL-SHIFA dikeluarkan dari roster karena identitas/mandat belum cukup jelas. Jangan menambah atau mengurangi roster tanpa keputusan Founder & Supreme Chairman.
 
 ## 4. Primary Graphic Style Reference — LYCEUM v1.0
 
