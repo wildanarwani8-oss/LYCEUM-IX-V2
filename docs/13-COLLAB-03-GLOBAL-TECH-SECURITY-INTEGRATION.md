@@ -1,22 +1,22 @@
-# 13 — Independent Project Boundary Notice
+# 13 — RENAISSANCE Identity & Engineering Repository Boundary
 
-**Status:** IDENTITY BOUNDARY NOTICE — not an architecture or implementation document.
+**Status:** IDENTITY / REPOSITORY BOUNDARY NOTICE — bukan dokumen implementasi.
 
-This file replaces a previously stored technical audit concerning the independent **RENAISSANCE** software project. That audit's technical contents have been removed from the LYCEUM blueprint because they do not belong to LYCEUM's architecture, implementation record, security evidence, roadmap, or delivery history.
+Dokumen ini menetapkan pembedaan antara **RENAISSANCE sebagai identitas pemersatu seluruh ekosistem LYCEUM** dan repository engineering `wildanarwani8-oss/RENAISSANCE` sebagai sumber kode teknis yang terpisah. Audit teknis repository tersebut tidak otomatis menjadi bagian dari arsitektur, catatan implementasi, bukti keamanan, roadmap, atau riwayat delivery LYCEUM.
 
-## Canonical boundary
+## Identitas dan batas repository
 
-- **RENAISSANCE** is an independent software-engineering project with its own repository, ownership context, source of truth, and development path.
-- RENAISSANCE is not a LYCEUM or LEGIUM IX project, product, unit, implementation foundation, or designated implementation repository.
-- No code, test, CI result, deployment, infrastructure, database, security finding, or prototype evidence from RENAISSANCE may be represented as evidence of LYCEUM capability.
-- The RENAISSANCE repository must not be edited, merged into, or used as a substitute for a LYCEUM implementation repository under this blueprint.
-- The LYCEUM implementation repository remains **NOT YET DESIGNATED** until the Founder explicitly decides otherwise.
-- The phrase **Cosmic Renaissance**, when used in LYCEUM visual direction, is an aesthetic descriptor only and does not establish an affiliation.
+- **RENAISSANCE** adalah sintesis multidisipliner dan identitas pemersatu yang menaungi keseluruhan semangat ekosistem LYCEUM, bukan proyek atau modul yang berdiri di luar LYCEUM.
+- Repository engineering bernama `wildanarwani8-oss/RENAISSANCE` memiliki source of truth dan jalur pengembangan teknis tersendiri; keberadaan repository itu tidak mengubah RENAISSANCE sebagai identitas pemersatu LYCEUM.
+- Kode, hasil tes/CI, deployment, infrastruktur, database, temuan keamanan, dan bukti prototype dari repository engineering tersebut tidak boleh dinyatakan sebagai bukti kapabilitas atau implementasi LYCEUM tanpa verifikasi independen pada implementasi LYCEUM yang ditetapkan.
+- Repository engineering RENAISSANCE tidak boleh diedit, digabungkan, atau dijadikan pengganti repository implementasi LYCEUM tanpa keputusan dan otorisasi eksplisit Founder.
+- Repository implementasi LYCEUM tetap **NOT YET DESIGNATED** sampai Founder menetapkannya secara eksplisit.
+- Istilah **RENAISSANCE** dalam LYCEUM bukan sekadar tema estetika; istilah ini menamai sintesis dan semangat pemersatu seluruh ekosistem. **Cosmic Renaissance** adalah salah satu ekspresi arah visualnya.
 
-## Reference handling
+## Penanganan bukti teknis
 
-Any future review of RENAISSANCE must be conducted and retained within its own project context and repository. This LYCEUM blueprint intentionally contains no technical integration design, implementation assessment, or operational status report for that independent project.
+Setiap audit repository engineering `wildanarwani8-oss/RENAISSANCE` harus dicatat pada konteks proyek engineering tersebut. Hasil audit boleh menjadi referensi pembelajaran atau masukan desain, tetapi status implementasi LYCEUM hanya dapat ditetapkan berdasarkan bukti dari repository/runtime LYCEUM yang secara eksplisit ditunjuk.
 
-**Decision:** maintain strict identity, repository, and evidence separation.
+**Keputusan:** pertahankan kesatuan identitas RENAISSANCE dengan LYCEUM, sekaligus pisahkan repository engineering, otorisasi perubahan, dan bukti implementasinya.
 
-**Scope of this notice:** documentation boundary only. It makes no change to the independent RENAISSANCE project.
+**Cakupan:** pembaruan batas identitas dan repository pada dokumentasi saja; tidak ada perubahan pada repository engineering RENAISSANCE.
