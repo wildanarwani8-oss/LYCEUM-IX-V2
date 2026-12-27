@@ -4,11 +4,14 @@
 
 LYCEUM | IX FABER LUDENS is the identity of this ecosystem. Its proposed experience is organized into the following spaces; these are blueprint definitions, not claims about a particular external application's preview shell:
 
-| Space | Purpose | Candidate capabilities |
+| Space / layer | Purpose | Candidate capabilities |
 |---|---|---|
+| Home / Command Center | Orient users and provide the central entry point across LYCEUM | Welcome, continue task, space shortcuts, capability status |
 | Learning | Explore knowledge, learn, research, and preserve intellectual heritage | Knowledge collections, guided study, research notes, learning journeys |
 | Faber Ludens | Create, experiment, build | Creative projects, research, workflows, collaboration |
 | Studio | Produce and deliver creative media and educational content | Content Studio, script, audio, subtitles, video composition, publishing |
+
+**AINUN CORE** is the internal intelligence-orchestration and coordination layer across LYCEUM, not a conventional user-facing product space or a replacement for the LYCEUM identity. Its activity and approval history may be surfaced through the Home/Command Center and dedicated activity views.
 
 **Virtual Classroom** is a feature/capability within Studio, not a separate top-level space or an alternative name for Studio. It may support live or asynchronous teaching, class sessions, participant interaction, and delivery of learning media when those capabilities are designed and verified.
 
