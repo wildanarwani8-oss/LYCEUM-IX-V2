@@ -14,7 +14,7 @@ LYCEUM | IX FABER LUDENS is the core knowledge-and-creation ecosystem within **L
 
 ## 3. MVP definition
 
-**MVP 30 hari is a focused early prototype/use case within the LYCEUM | IX FABER LUDENS initiative.** It validates a practical content-production workflow; it is not a separate institutional identity and does not depend on or establish a relationship with the independent RENAISSANCE software project. Thirty days is the maximum planning envelope, not a reason to wait until day 30.
+**MVP 30 hari is a focused early prototype/use case within the LYCEUM | IX FABER LUDENS initiative.** It validates a practical content-production workflow; it is not a separate institutional identity. **RENAISSANCE is the comprehensive synthesis and unifying spirit of the entire LYCEUM ecosystem.** The separately named `RENAISSANCE` engineering repository remains a distinct technical project and is not, by that name alone, LYCEUM's implementation repository or evidence source. Thirty days is the maximum planning envelope, not a reason to wait until day 30.
 
 The Content Studio / **Kelas Santai Pak Guru Aidan** is an initial revenue-oriented module inside the ecosystem. It is not a separate standalone product and does not replace the wider architecture.
 
@@ -33,7 +33,7 @@ The Content Studio / **Kelas Santai Pak Guru Aidan** is an initial revenue-orien
 
 LEGIUM IX CORPORATION is the parent organizational umbrella for every LYCEUM project and entity. LYCEUM | IX FABER LUDENS is the ecosystem identity operating within that umbrella. This is the approved organizational design; legal incorporation and ownership records must be verified separately.
 
-The CEO is the final decision-maker for consequential product scope and production outcomes. Analysis, architecture, specification, coding, and local verification may be delegated within an explicit scope. Commit, push, merge, deployment, production migration, external spending, and destructive operations require explicit authorization.
+**Founder & Supreme Chairman** holds the highest institutional authority and final decision over LYCEUM identity, institutional structure, reserved matters, and consequential scope changes. **AINUN CORE, as CEO, leads executive operations and makes operational decisions within the mandate delegated by the Founder.** Analysis, architecture, specification, coding, and local verification may be delegated within an explicit scope. Commit, push, merge, deployment, production migration, external spending, and destructive operations require explicit authorization from the Founder or a separately documented delegated authority.
 
 An AI agent may not approve its own elevated-risk action, expand its own permissions, or represent an unverified capability as live.
 
