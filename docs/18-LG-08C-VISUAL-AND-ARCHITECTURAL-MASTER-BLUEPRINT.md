@@ -57,7 +57,7 @@ Empat unsur identitas harus dibaca sebagai satu kesatuan:
 - Penanda huruf **AI** berada di bagian atas/titik Nun sesuai koreksi CEO.
 - Emblem AINUN tidak menggantikan lambang LYCEUM.
 
-**Status:** file identitas dan emblem ditemukan dalam Library pada audit sebelumnya, tetapi beberapa varian elang masih perlu dikunci sebagai satu file kanonis. Master final yang telah dikonfirmasi secara teknis belum dapat dinyatakan lengkap hanya dari keberadaan beberapa varian.
+**Status:** master resmi LYCEUM dan AINUN CORE berstatus VERIFIED berdasarkan dua file master yang tercatat dalam `docs/19-OFFICIAL-IDENTITY-ASSET-REGISTER.md` pada branch `assets/official-identity-masters-2026-12-26`. File master tersebut tersedia pada branch aset khusus dan tidak boleh diubah. Status VERIFIED ini berlaku untuk keberadaan dan penetapan dua file identitas tersebut; tidak berarti seluruh portrait karakter atau aset produksi telah lengkap.
 
 ## 3. Roster 17 Living Agents dan klasifikasi visual
 
@@ -219,8 +219,8 @@ Prinsip wajib:
 
 | Aset | Status | Temuan |
 |---|---|---|
-| Logo LYCEUM | PARTIALLY_VERIFIED | File identitas ada; beberapa varian elang ditemukan dan master kanonis perlu dikunci |
-| Emblem AINUN CORE | PARTIALLY_VERIFIED | File emblem terpisah ditemukan; status master final perlu dipastikan |
+| Logo LYCEUM | VERIFIED | Master resmi `file_0000000016448207b334b579e9206430.png` tercatat pada register aset resmi di branch khusus; gunakan tanpa perubahan |
+| Emblem AINUN CORE | VERIFIED | Master resmi `file_000000006dec82078f4f2997912ab875.webp` tercatat pada register aset resmi di branch khusus; gunakan tanpa perubahan |
 | 17 portrait final | NOT_VERIFIED | 0/17 portrait master final terverifikasi |
 | Referensi historis/kontemporer | PARTIALLY_VERIFIED | Sejumlah sumber terbaik teridentifikasi; provenance dan hak pakai harus tetap dicatat |
 | Master arsitektur | PARTIALLY_VERIFIED | Beberapa concept board ada; belum ada satu master final yang memuat seluruh keputusan terbaru |
@@ -233,8 +233,9 @@ Prinsip wajib:
 Contoh file yang pernah diperiksa:
 - `Papan Konsep Sinematik Lyceum IX.png` — primary graphic style reference yang ditetapkan CEO.
 - `Lembar Identitas Akademi Lyceum Berlapis Emas.png` — referensi identitas.
-- `Emblem Elang Akademi Lyceum.png` — varian emblem elang; perlu penguncian master kanonis.
-- `Emblem Nun-AI AINUN CORE.png` — referensi emblem AINUN CORE.
+- Master resmi LYCEUM: `file_0000000016448207b334b579e9206430.png` pada branch `assets/official-identity-masters-2026-12-26`; sumber kanonis untuk identitas LYCEUM.
+- Master resmi AINUN CORE: `file_000000006dec82078f4f2997912ab875.webp` pada branch yang sama; sumber kanonis untuk emblem AINUN CORE.
+- Varian emblem yang ditemukan di Library tetap berstatus referensi/varian lama dan tidak mengalahkan dua master resmi tersebut.
 - `Lembar Konsep Akademi Lyceum Navy-Emas` — concept board.
 - `Gerbang Megah Akademi Kekaisaran`, `Akademi Imperial Persib dan Penjaga Harimau.png`, `Akademi Imperium dan Penjaga Biru.png`, dan `Gerbang Kekaisaran Lyceum IX.png` — konsep lama, **bukan master**; beberapa memuat nama “Imperial Academy”, anak harimau/harimau pedestal, atau teks pedestal yang keliru.
 - `TRIO-CHARACTER-ANIMATION.md` — referensi karakter/animasi Trio Kelas Santai yang terkait dengan use case edukasi LYCEUM; karakter anak harimau di dalamnya bukan harimau Siberia putih dewasa untuk taman LYCEUM.
@@ -259,8 +260,7 @@ LG-08C-11 menyimpulkan bahwa aset belum siap untuk produksi visual final. Belum 
 
 ### 9.2 Hal yang masih terbuka
 
-- Menetapkan satu file kanonis untuk logo LYCEUM dari varian yang tersedia.
-- Memverifikasi file master emblem AINUN CORE.
+- Menjaga penggunaan dua file master resmi LYCEUM dan AINUN CORE sesuai register aset; tidak mengubah file master.
 - Menetapkan 17 portrait master dan satu referensi visual terbaik per agen.
 - Menemukan referensi harimau Siberia putih dewasa hidup dan patung Einstein berdiri full-body yang layak.
 - Menetapkan token HEX final, font dan lisensinya, grid, template, ukuran minimum logo, dan clear space.
@@ -289,7 +289,7 @@ LG-08C-11 menyimpulkan bahwa aset belum siap untuk produksi visual final. Belum 
 
 - **Keputusan konseptual CEO:** terkonsolidasi dalam dokumen ini.
 - **Rekomendasi Anabel yang diterima:** dicatat sebagai arah desain konseptual, tidak dinaikkan menjadi fakta atau spesifikasi teknis.
-- **Aset master:** belum lengkap dan beberapa file kanonis masih harus ditentukan.
+- **Aset identitas institusi:** dua master resmi LYCEUM dan AINUN CORE berstatus VERIFIED pada branch aset khusus; 17 portrait Living Agents dan aset produksi lain belum lengkap.
 - **Kesiapan produksi:** PARTIALLY VERIFIED; belum siap untuk produksi visual final tanpa penyelesaian gap aset.
 - **Implementasi fisik/teknis:** belum ditetapkan oleh dokumen ini.
 - **Status repository:** dokumen ini adalah blueprint desain, bukan bukti implementasi aplikasi.
