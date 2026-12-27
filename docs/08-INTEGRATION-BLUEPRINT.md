@@ -13,13 +13,13 @@
 
 | Producer | Consumer | Contract / payload | Guard |
 |---|---|---|---|
-| Cordova | Progress store | experience ID, step, status | Verified principal + owner scope |
+| Learning | Progress store | experience ID, step, status | Verified principal + owner scope |
 | Content Intelligence | Studio | brief, outline, script, citations | User review before production |
 | Studio | Audio/TTS | approved narration + voice settings | Provider capability/quota |
 | Audio/TTS | Subtitle | audio + script/timing | Asset ownership |
 | Subtitle + Visual Assets | Composer | caption track + media refs | Type/format validation |
 | Composer | Export | timeline + render profile | Resource/time limits |
-| AINUN | Any tool adapter | scoped invocation | Capability gate + CEO approval where required |
+| AINUN | Any tool adapter | scoped invocation | Capability gate; Founder approval for reserved/high-impact actions; CEO approval only within delegated executive authority |
 | Backup | Local/server repositories | versioned snapshot | Explicit user action + conflict handling |
 
 ## 3. Event and artifact model
