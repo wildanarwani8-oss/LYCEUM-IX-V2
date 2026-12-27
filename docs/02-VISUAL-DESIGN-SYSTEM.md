@@ -4,7 +4,7 @@
 
 ## 1. Art direction
 
-**Primary theme:** Cosmic Renaissance Intelligence (visual art direction only; not a reference to the independent RENAISSANCE software project).
+**Primary theme:** Cosmic Renaissance Intelligence — ekspresi visual dari identitas RENAISSANCE sebagai sintesis dan semangat pemersatu seluruh ekosistem LYCEUM; bukan sekadar nama tema dekoratif.
 
 **Core palette:**
 - Midnight Blue — primary dark canvas and navigation surfaces.
@@ -15,7 +15,7 @@
 **Related visual modes:**
 1. Imperial Command Center — operational dashboard, task status, orchestration.
 2. Cosmic Renaissance Intelligence — default visual atmosphere and general experience.
-3. Neo-Classical Cordova — knowledge, research, and intellectual-civilization surfaces.
+3. Neo-Classical Learning — knowledge, research, and intellectual-civilization surfaces, dengan inspirasi historis Córdoba/Al-Andalus.
 
 These are visual modes within one design system, not separate products.
 
@@ -60,14 +60,14 @@ Exact HEX values, typography, spacing units, and responsive breakpoints are **PR
 │ [ Current project / lesson ]    │
 ├────────────────────────────────┤
 │ YOUR SPACES                     │
-│ [ Cordova                   > ] │
+│ [ Learning                   > ] │
 │ [ Faber Ludens              > ] │
 │ [ Studio                    > ] │
 ├────────────────────────────────┤
 │ AINUN WORKFLOW                  │
 │ 2 tasks · 1 needs review        │
 ├────────────────────────────────┤
-│ Home   Cordova   Create   Studio│
+│ Home   Learning   Create   Studio│
 └────────────────────────────────┘
 ```
 
