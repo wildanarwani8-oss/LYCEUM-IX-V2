@@ -2,7 +2,7 @@
 
 **Checkpoint:** CP-RUI-03B  
 **Date:** 2027-01-01  
-**Status:** VISUAL DIRECTION PROPOSAL — pending Founder visual approval  
+**Status:** VISUAL DIRECTION APPROVED — reference architecture established; implementation still separate  
 **Applies to:** LYCEUM | IX FABER LUDENS (LEBAK CAWENE WORLD), experience ID LIA  
 **Design source:** IX V2 visual system + RENAISSANCE Founder Dashboard Preview (02H / BUILD-34R)
 
@@ -128,8 +128,39 @@ Do not put essential status information only inside the artwork. The map must ha
 6. The layout remains clear with reduced motion and at narrow mobile widths.
 7. Dynamic status and roster elements are either source-backed or visibly marked as unavailable/unknown.
 
-## 9. Approval boundary and next step
+## 9. Approved architectural reference — Gerbang Lebak Cawene
 
-This board establishes a direction for visual exploration only. It does not approve implementation, final art production, logo substitution, new characters, or changes to RENAISSANCE source code.
+**Founder decision — 2027-01-01:** the user-approved reference image supplied in the conversation is the primary architectural reference for Gerbang Lebak Cawene.
 
-**Next checkpoint (CP-RUI-04):** map the seven zones and Founder Desk fields to existing RENAISSANCE routes, APIs, and data contracts. Keep any unsupported status in an explicit unknown/unavailable state.
+Preserve these defining features when translating the reference into the 2D isometric world:
+- Monumental, symmetrical Renaissance / Roman-inspired institutional facade.
+- Broad central staircase and clearly legible central entrance.
+- Strong central pediment, classical columns, arcades, and balanced side wings.
+- Twin domed side structures as part of the gate's recognizable silhouette.
+- Official LYCEUM identity as a central architectural emblem, using the verified official asset rather than a generated substitute.
+- Midnight-blue banners, restrained imperial-gold details, warm pale stone, and a subtle cosmic night-sky atmosphere.
+- The reference's dignified academy character and welcoming approach.
+
+The image is a **style and architectural-language reference**, not a requirement to copy every detail literally. Adapt the composition for the 2D isometric camera, mobile legibility, navigation hit areas, and the wider campus layout.
+
+### Shared language for the other zones
+
+All other zone buildings must feel as though they belong to the same LYCEUM campus. Reuse the reference's material palette, classical proportions, stonework, column/arcade vocabulary, blue-and-gold identity accents, and level of craftsmanship. Give each building a distinct silhouette and functional character; do not clone the main gate across the campus.
+
+The approved gate reference establishes the visual family, while each zone's architecture remains purpose-specific:
+- Bale Pangawasa: authoritative, deliberative, and stewardship-oriented.
+- Pawiyatan Akademi: scholarly, welcoming, and learning-oriented.
+- Faber Studio: creative atelier / production workshop.
+- Perpustakaan: quiet knowledge and archive building.
+- Paseban: open collaborative pavilion.
+- Kebon Pangaweruh: garden-based research and experimentation environment.
+
+### Asset provenance
+
+The reference is a user-supplied image in the CP-RUI conversation dated 2027-01-01. The image itself has not been committed as a binary asset in this repository; this section records the approved design decision and its visual characteristics. Preserve the original source separately if it is later added to the asset library.
+
+## 10. Approval boundary and next step
+
+The architectural direction for Gerbang Lebak Cawene and the shared campus visual language is approved. This does **not** by itself approve implementation, final production assets, logo substitution, new characters, or changes to RENAISSANCE source code.
+
+**Next checkpoint (CP-RUI-06):** define interaction and workspace entry behaviour for each zone, using the approved architectural reference and the route/data constraints recorded in CP-RUI-04 and CP-RUI-05. Keep unsupported status in an explicit unknown/unavailable state.
