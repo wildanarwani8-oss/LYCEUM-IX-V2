@@ -159,6 +159,20 @@ The approved gate reference establishes the visual family, while each zone's arc
 
 The reference is a user-supplied image in the CP-RUI conversation dated 2027-01-01. The image itself has not been committed as a binary asset in this repository; this section records the approved design decision and its visual characteristics. Preserve the original source separately if it is later added to the asset library.
 
+### Official LYCEUM logo — dashboard identity decision
+
+**Founder decision — 2027-01-01:** the newly supplied LYCEUM emblem image is designated as the official logo reference for the LIA / RENAISSANCE dashboard identity. The dashboard brand area must display the **logo artwork itself**, not a plain-text replacement reading “LYCEUM | IX” or a newly typeset imitation.
+
+Usage rules:
+- Use the supplied emblem as an image asset, preserving its original artwork, aspect ratio, and proportions. Do not redraw, crop off the eagle, ring, lettering, or banner, or apply effects that alter the identity.
+- On desktop, place the logo in the primary dashboard identity area / navigation header at a size that remains legible without overpowering navigation.
+- On mobile, use a proportionally scaled compact version; do not replace it with text merely because the viewport is narrower.
+- Provide accessible alternative text such as “LYCEUM | IX FABER LUDENS official emblem”. Visible duplicate brand text is not required beside the logo.
+- Do not use a generated crest, generic eagle icon, text-only wordmark, or the earlier preview placeholder as a substitute.
+- The supplied image is the approved visual reference. Before production integration, add the original image file to the controlled brand-asset location and verify the actual file, transparency/background treatment, resolution, and any responsive variants. Do not fabricate a different source file or claim the binary has already been committed.
+
+This logo decision applies to dashboard identity and brand presentation. It does not require the full emblem to be repeated on every building or every screen; use it at the primary identity point and keep other brand marks restrained.
+
 ## 10. Approval boundary and next step
 
 The architectural direction for Gerbang Lebak Cawene and the shared campus visual language is approved. This does **not** by itself approve implementation, final production assets, logo substitution, new characters, or changes to RENAISSANCE source code.
